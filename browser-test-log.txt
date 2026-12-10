@@ -1,0 +1,36 @@
+Direct file navigation unavailable: Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at file:///mnt/data/NEETScore_Integrated_v0.5/NEETScore/index.html
+Browser method: inlined HTML + actual scripts/styles (simulated storage)
+PASS 13,430 runtime questions
+PASS runtime unique IDs
+PASS Home fits 320px
+PASS Home fits 390px
+PASS Home fits 834px
+PASS Home fits 1440px
+PASS BIO11 chapter list
+PASS topic drilldown
+PASS subtopic to micro-topic drilldown
+PASS micro-topic practice available
+PASS Biology full distractor explanations
+PASS Biology short take
+PASS Biology +4 scoring
+PASS Physics formula and solution
+PASS Numerical omits distractor explanations
+PASS Physics +4 scoring
+PASS SVG question image element
+PASS SVG loads from bundled local asset
+PASS Custom visual selection
+PASS Custom fits 390px
+PASS Custom fits 834px
+PASS Custom fits 1440px
+PASS Custom filtered session begins with visual
+PASS Daily ten-question player
+PASS Previous date Daily available
+PASS Daily answer persists across date switch
+PASS Timed 30-question mixed Mini Mock
+PASS Timed result
+PASS Chapter Insight metrics
+PASS Paginated search <=60 records
+PASS Dark theme setting saved
+PASS Bookmark saved to storage interface
+Real file-origin persistence/reload not tested in inlined harness.
+PASS No uncaught JS errors: []

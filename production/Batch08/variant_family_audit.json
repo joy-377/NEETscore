@@ -1,0 +1,1539 @@
+[
+ {
+  "microtopicId": "PHY11-C01-M01",
+  "micro": "Length and time conversions",
+  "count": 25,
+  "numericalTasks": 4,
+  "variantCounts": {
+   "0": 7,
+   "1": 6,
+   "2": 6,
+   "3": 6
+  },
+  "conceptualChecks": 0
+ },
+ {
+  "microtopicId": "PHY11-C01-M02",
+  "micro": "Mass-volume conversions",
+  "count": 25,
+  "numericalTasks": 4,
+  "variantCounts": {
+   "0": 7,
+   "1": 6,
+   "2": 6,
+   "3": 6
+  },
+  "conceptualChecks": 0
+ },
+ {
+  "microtopicId": "PHY11-C01-M03",
+  "micro": "Speed and acceleration conversions",
+  "count": 25,
+  "numericalTasks": 4,
+  "variantCounts": {
+   "0": 7,
+   "1": 6,
+   "2": 6,
+   "3": 6
+  },
+  "conceptualChecks": 0
+ },
+ {
+  "microtopicId": "PHY11-C01-M04",
+  "micro": "Area and volume scales",
+  "count": 25,
+  "numericalTasks": 4,
+  "variantCounts": {
+   "0": 7,
+   "1": 6,
+   "2": 6,
+   "3": 6
+  },
+  "conceptualChecks": 0
+ },
+ {
+  "microtopicId": "PHY11-C01-M05",
+  "micro": "Dimensions of force and energy products",
+  "count": 25,
+  "numericalTasks": 3,
+  "variantCounts": {
+   "0": 8,
+   "1": 8,
+   "2": 8
+  },
+  "conceptualChecks": 1
+ },
+ {
+  "microtopicId": "PHY11-C01-M06",
+  "micro": "Dimensions of momentum and pressure products",
+  "count": 25,
+  "numericalTasks": 3,
+  "variantCounts": {
+   "0": 9,
+   "1": 8,
+   "2": 8
+  },
+  "conceptualChecks": 0
+ },
+ {
+  "microtopicId": "PHY11-C01-M07",
+  "micro": "Dimensions of power and density products",
+  "count": 25,
+  "numericalTasks": 3,
+  "variantCounts": {
+   "0": 9,
+   "1": 8,
+   "2": 8
+  },
+  "conceptualChecks": 0
+ },
+ {
+  "microtopicId": "PHY11-C01-M08",
+  "micro": "Polynomial in time",
+  "count": 25,
+  "numericalTasks": 3,
+  "variantCounts": {
+   "0": 5,
+   "1": 5,
+   "2": 14
+  },
+  "conceptualChecks": 1
+ },
+ {
+  "microtopicId": "PHY11-C01-M09",
+  "micro": "Scaling of an area-dependent quantity",
+  "count": 25,
+  "numericalTasks": 3,
+  "variantCounts": {
+   "0": 9,
+   "1": 8,
+   "2": 8
+  },
+  "conceptualChecks": 0
+ },
+ {
+  "microtopicId": "PHY11-C01-M10",
+  "micro": "Numerical value under new units",
+  "count": 25,
+  "numericalTasks": 4,
+  "variantCounts": {
+   "0": 7,
+   "1": 6,
+   "2": 6,
+   "3": 6
+  },
+  "conceptualChecks": 0
+ },
+ {
+  "microtopicId": "PHY11-C01-M11",
+  "micro": "Relative errors of measured quantities",
+  "count": 25,
+  "numericalTasks": 4,
+  "variantCounts": {
+   "0": 6,
+   "1": 6,
+   "2": 6,
+   "3": 6
+  },
+  "conceptualChecks": 1
+ },
+ {
+  "microtopicId": "PHY11-C01-M12",
+  "micro": "Sums and differences with absolute errors",
+  "count": 25,
+  "numericalTasks": 4,
+  "variantCounts": {
+   "0": 6,
+   "1": 6,
+   "2": 6,
+   "3": 6
+  },
+  "conceptualChecks": 1
+ },
+ {
+  "microtopicId": "PHY11-C01-M13",
+  "micro": "Product and quotient fractional errors",
+  "count": 25,
+  "numericalTasks": 4,
+  "variantCounts": {
+   "0": 7,
+   "1": 6,
+   "2": 6,
+   "3": 6
+  },
+  "conceptualChecks": 0
+ },
+ {
+  "microtopicId": "PHY11-C01-M14",
+  "micro": "Uncertainty in circular and spherical measurements",
+  "count": 25,
+  "numericalTasks": 4,
+  "variantCounts": {
+   "0": 5,
+   "1": 5,
+   "2": 8,
+   "3": 7
+  },
+  "conceptualChecks": 0
+ },
+ {
+  "microtopicId": "PHY11-C01-M15",
+  "micro": "Mean and spread",
+  "count": 25,
+  "numericalTasks": 3,
+  "variantCounts": {
+   "0": 9,
+   "1": 8,
+   "2": 8
+  },
+  "conceptualChecks": 0
+ },
+ {
+  "microtopicId": "PHY11-C01-M16",
+  "micro": "Scientific notation and significant digits",
+  "count": 25,
+  "numericalTasks": 3,
+  "variantCounts": {
+   "0": 13,
+   "1": 6,
+   "2": 6
+  },
+  "conceptualChecks": 0
+ },
+ {
+  "microtopicId": "PHY11-C01-M17",
+  "micro": "Rounding to instrument resolution",
+  "count": 25,
+  "numericalTasks": 3,
+  "variantCounts": {
+   "0": 21,
+   "1": 2,
+   "2": 2
+  },
+  "conceptualChecks": 0
+ },
+ {
+  "microtopicId": "PHY11-C01-M18",
+  "micro": "Decimal place limits in sums",
+  "count": 25,
+  "numericalTasks": 2,
+  "variantCounts": {
+   "0": 13,
+   "1": 12
+  },
+  "conceptualChecks": 0
+ },
+ {
+  "microtopicId": "PHY11-C01-M19",
+  "micro": "Least count and positive zero error",
+  "count": 25,
+  "numericalTasks": 3,
+  "variantCounts": {
+   "0": 12,
+   "1": 11,
+   "2": 1
+  },
+  "conceptualChecks": 1
+ },
+ {
+  "microtopicId": "PHY11-C01-M20",
+  "micro": "Negative zero error",
+  "count": 25,
+  "numericalTasks": 3,
+  "variantCounts": {
+   "0": 10,
+   "1": 10,
+   "2": 5
+  },
+  "conceptualChecks": 0
+ },
+ {
+  "microtopicId": "PHY11-C01-M21",
+  "micro": "Pitch and circular scale reading",
+  "count": 25,
+  "numericalTasks": 3,
+  "variantCounts": {
+   "0": 12,
+   "1": 11,
+   "2": 1
+  },
+  "conceptualChecks": 1
+ },
+ {
+  "microtopicId": "PHY11-C01-M22",
+  "micro": "Negative zero and wire diameter",
+  "count": 25,
+  "numericalTasks": 3,
+  "variantCounts": {
+   "0": 9,
+   "1": 8,
+   "2": 8
+  },
+  "conceptualChecks": 0
+ },
+ {
+  "microtopicId": "PHY11-C01-M23",
+  "micro": "Mass by balance of moments",
+  "count": 25,
+  "numericalTasks": 3,
+  "variantCounts": {
+   "0": 9,
+   "1": 8,
+   "2": 8
+  },
+  "conceptualChecks": 0
+ },
+ {
+  "microtopicId": "PHY11-C01-M24",
+  "micro": "Amplitude-squared decay data",
+  "count": 25,
+  "numericalTasks": 4,
+  "variantCounts": {
+   "0": 7,
+   "1": 6,
+   "2": 6,
+   "3": 6
+  },
+  "conceptualChecks": 0
+ },
+ {
+  "microtopicId": "PHY11-C02-M01",
+  "micro": "Out-and-back journey",
+  "count": 25,
+  "numericalTasks": 3,
+  "variantCounts": {
+   "0": 8,
+   "1": 8,
+   "2": 8
+  },
+  "conceptualChecks": 1
+ },
+ {
+  "microtopicId": "PHY11-C02-M02",
+  "micro": "Two legs with opposite directions",
+  "count": 25,
+  "numericalTasks": 3,
+  "variantCounts": {
+   "0": 9,
+   "1": 8,
+   "2": 8
+  },
+  "conceptualChecks": 0
+ },
+ {
+  "microtopicId": "PHY11-C02-M03",
+  "micro": "Equal distances at different speeds",
+  "count": 25,
+  "numericalTasks": 3,
+  "variantCounts": {
+   "0": 9,
+   "1": 8,
+   "2": 8
+  },
+  "conceptualChecks": 0
+ },
+ {
+  "microtopicId": "PHY11-C02-M04",
+  "micro": "Equal times at different speeds",
+  "count": 25,
+  "numericalTasks": 3,
+  "variantCounts": {
+   "0": 9,
+   "1": 8,
+   "2": 8
+  },
+  "conceptualChecks": 0
+ },
+ {
+  "microtopicId": "PHY11-C02-M05",
+  "micro": "Slope and intercept of x–t graph",
+  "count": 25,
+  "numericalTasks": 4,
+  "variantCounts": {
+   "0": 7,
+   "1": 6,
+   "2": 6,
+   "3": 6
+  },
+  "conceptualChecks": 0
+ },
+ {
+  "microtopicId": "PHY11-C02-M06",
+  "micro": "Linear velocity graph",
+  "count": 25,
+  "numericalTasks": 4,
+  "variantCounts": {
+   "0": 6,
+   "1": 7,
+   "2": 6,
+   "3": 6
+  },
+  "conceptualChecks": 0
+ },
+ {
+  "microtopicId": "PHY11-C02-M07",
+  "micro": "Signed area with a reversal",
+  "count": 25,
+  "numericalTasks": 4,
+  "variantCounts": {
+   "0": 6,
+   "1": 6,
+   "2": 6,
+   "3": 6
+  },
+  "conceptualChecks": 1
+ },
+ {
+  "microtopicId": "PHY11-C02-M08",
+  "micro": "Two constant acceleration intervals",
+  "count": 25,
+  "numericalTasks": 4,
+  "variantCounts": {
+   "0": 7,
+   "1": 6,
+   "2": 6,
+   "3": 6
+  },
+  "conceptualChecks": 0
+ },
+ {
+  "microtopicId": "PHY11-C02-M09",
+  "micro": "Motion from rest",
+  "count": 25,
+  "numericalTasks": 4,
+  "variantCounts": {
+   "0": 7,
+   "1": 6,
+   "2": 6,
+   "3": 6
+  },
+  "conceptualChecks": 0
+ },
+ {
+  "microtopicId": "PHY11-C02-M10",
+  "micro": "Nonzero initial velocity",
+  "count": 25,
+  "numericalTasks": 4,
+  "variantCounts": {
+   "0": 6,
+   "1": 6,
+   "2": 6,
+   "3": 6
+  },
+  "conceptualChecks": 1
+ },
+ {
+  "microtopicId": "PHY11-C02-M11",
+  "micro": "Stopping under constant deceleration",
+  "count": 25,
+  "numericalTasks": 4,
+  "variantCounts": {
+   "0": 7,
+   "1": 6,
+   "2": 6,
+   "3": 6
+  },
+  "conceptualChecks": 0
+ },
+ {
+  "microtopicId": "PHY11-C02-M12",
+  "micro": "Fall from rest",
+  "count": 25,
+  "numericalTasks": 4,
+  "variantCounts": {
+   "0": 7,
+   "1": 6,
+   "2": 6,
+   "3": 6
+  },
+  "conceptualChecks": 0
+ },
+ {
+  "microtopicId": "PHY11-C02-M13",
+  "micro": "Upward throw returning to launch level",
+  "count": 25,
+  "numericalTasks": 4,
+  "variantCounts": {
+   "0": 6,
+   "1": 6,
+   "2": 6,
+   "3": 6
+  },
+  "conceptualChecks": 1
+ },
+ {
+  "microtopicId": "PHY11-C02-M14",
+  "micro": "Pursuit with constant velocities",
+  "count": 25,
+  "numericalTasks": 4,
+  "variantCounts": {
+   "0": 7,
+   "1": 6,
+   "2": 6,
+   "3": 6
+  },
+  "conceptualChecks": 0
+ },
+ {
+  "microtopicId": "PHY11-C02-M15",
+  "micro": "Meeting from opposite ends",
+  "count": 25,
+  "numericalTasks": 4,
+  "variantCounts": {
+   "0": 7,
+   "1": 6,
+   "2": 6,
+   "3": 6
+  },
+  "conceptualChecks": 0
+ },
+ {
+  "microtopicId": "PHY11-C02-M16",
+  "micro": "Acceleration followed by cruise",
+  "count": 25,
+  "numericalTasks": 4,
+  "variantCounts": {
+   "0": 7,
+   "1": 6,
+   "2": 6,
+   "3": 6
+  },
+  "conceptualChecks": 0
+ },
+ {
+  "microtopicId": "PHY11-C03-M01",
+  "micro": "Vector magnitude and direction ratios",
+  "count": 25,
+  "numericalTasks": 4,
+  "variantCounts": {
+   "0": 6,
+   "1": 6,
+   "2": 6,
+   "3": 6
+  },
+  "conceptualChecks": 1
+ },
+ {
+  "microtopicId": "PHY11-C03-M02",
+  "micro": "Resultant of two perpendicular vectors",
+  "count": 25,
+  "numericalTasks": 3,
+  "variantCounts": {
+   "0": 9,
+   "1": 8,
+   "2": 8
+  },
+  "conceptualChecks": 0
+ },
+ {
+  "microtopicId": "PHY11-C03-M03",
+  "micro": "Two non-parallel vector sums",
+  "count": 25,
+  "numericalTasks": 4,
+  "variantCounts": {
+   "0": 7,
+   "1": 6,
+   "2": 6,
+   "3": 6
+  },
+  "conceptualChecks": 0
+ },
+ {
+  "microtopicId": "PHY11-C03-M04",
+  "micro": "Dot product and projection",
+  "count": 25,
+  "numericalTasks": 3,
+  "variantCounts": {
+   "0": 8,
+   "1": 8,
+   "2": 8
+  },
+  "conceptualChecks": 1
+ },
+ {
+  "microtopicId": "PHY11-C03-M05",
+  "micro": "Cross product in the plane",
+  "count": 25,
+  "numericalTasks": 3,
+  "variantCounts": {
+   "0": 9,
+   "1": 8,
+   "2": 8
+  },
+  "conceptualChecks": 0
+ },
+ {
+  "microtopicId": "PHY11-C03-M06",
+  "micro": "Resolution using 3–4–5 direction",
+  "count": 25,
+  "numericalTasks": 3,
+  "variantCounts": {
+   "0": 9,
+   "1": 8,
+   "2": 8
+  },
+  "conceptualChecks": 0
+ },
+ {
+  "microtopicId": "PHY11-C03-M07",
+  "micro": "Perpendicular initial velocity and acceleration",
+  "count": 25,
+  "numericalTasks": 4,
+  "variantCounts": {
+   "0": 7,
+   "1": 6,
+   "2": 6,
+   "3": 6
+  },
+  "conceptualChecks": 0
+ },
+ {
+  "microtopicId": "PHY11-C03-M08",
+  "micro": "Boat aimed across current",
+  "count": 25,
+  "numericalTasks": 4,
+  "variantCounts": {
+   "0": 6,
+   "1": 6,
+   "2": 6,
+   "3": 6
+  },
+  "conceptualChecks": 1
+ },
+ {
+  "microtopicId": "PHY11-C03-M09",
+  "micro": "Perpendicular moving objects",
+  "count": 25,
+  "numericalTasks": 4,
+  "variantCounts": {
+   "0": 7,
+   "1": 6,
+   "2": 6,
+   "3": 6
+  },
+  "conceptualChecks": 0
+ },
+ {
+  "microtopicId": "PHY11-C03-M10",
+  "micro": "Horizontal launch from elevation",
+  "count": 25,
+  "numericalTasks": 4,
+  "variantCounts": {
+   "0": 7,
+   "1": 6,
+   "2": 6,
+   "3": 6
+  },
+  "conceptualChecks": 0
+ },
+ {
+  "microtopicId": "PHY11-C03-M11",
+  "micro": "Given launch components",
+  "count": 25,
+  "numericalTasks": 4,
+  "variantCounts": {
+   "0": 6,
+   "1": 6,
+   "2": 6,
+   "3": 6
+  },
+  "conceptualChecks": 1
+ },
+ {
+  "microtopicId": "PHY11-C03-M12",
+  "micro": "Projectile path from a plotted trajectory",
+  "count": 25,
+  "numericalTasks": 4,
+  "variantCounts": {
+   "0": 8,
+   "1": 5,
+   "2": 5,
+   "3": 7
+  },
+  "conceptualChecks": 0
+ },
+ {
+  "microtopicId": "PHY11-C03-M13",
+  "micro": "Complementary angles with exchanged components",
+  "count": 25,
+  "numericalTasks": 4,
+  "variantCounts": {
+   "0": 7,
+   "1": 6,
+   "2": 6,
+   "3": 6
+  },
+  "conceptualChecks": 0
+ },
+ {
+  "microtopicId": "PHY11-C03-M14",
+  "micro": "Frequency and period",
+  "count": 25,
+  "numericalTasks": 4,
+  "variantCounts": {
+   "0": 7,
+   "1": 6,
+   "2": 6,
+   "3": 6
+  },
+  "conceptualChecks": 0
+ },
+ {
+  "microtopicId": "PHY11-C03-M15",
+  "micro": "Speed and centripetal acceleration",
+  "count": 25,
+  "numericalTasks": 4,
+  "variantCounts": {
+   "0": 6,
+   "1": 6,
+   "2": 6,
+   "3": 6
+  },
+  "conceptualChecks": 1
+ },
+ {
+  "microtopicId": "PHY11-C03-M16",
+  "micro": "Quarter and half turns",
+  "count": 25,
+  "numericalTasks": 4,
+  "variantCounts": {
+   "0": 7,
+   "1": 6,
+   "2": 6,
+   "3": 6
+  },
+  "conceptualChecks": 0
+ },
+ {
+  "microtopicId": "PHY11-C04-M01",
+  "micro": "Collinear forces on a cart",
+  "count": 25,
+  "numericalTasks": 3,
+  "variantCounts": {
+   "0": 8,
+   "1": 8,
+   "2": 8
+  },
+  "conceptualChecks": 1
+ },
+ {
+  "microtopicId": "PHY11-C04-M02",
+  "micro": "Two perpendicular forces",
+  "count": 25,
+  "numericalTasks": 3,
+  "variantCounts": {
+   "0": 9,
+   "1": 8,
+   "2": 8
+  },
+  "conceptualChecks": 0
+ },
+ {
+  "microtopicId": "PHY11-C04-M03",
+  "micro": "A steady force changes velocity",
+  "count": 25,
+  "numericalTasks": 3,
+  "variantCounts": {
+   "0": 8,
+   "1": 8,
+   "2": 8
+  },
+  "conceptualChecks": 1
+ },
+ {
+  "microtopicId": "PHY11-C04-M04",
+  "micro": "Rebound with change of direction",
+  "count": 25,
+  "numericalTasks": 3,
+  "variantCounts": {
+   "0": 9,
+   "1": 8,
+   "2": 8
+  },
+  "conceptualChecks": 0
+ },
+ {
+  "microtopicId": "PHY11-C04-M05",
+  "micro": "Triangular force-time pulse",
+  "count": 25,
+  "numericalTasks": 3,
+  "variantCounts": {
+   "0": 9,
+   "1": 8,
+   "2": 8
+  },
+  "conceptualChecks": 0
+ },
+ {
+  "microtopicId": "PHY11-C04-M06",
+  "micro": "Piecewise force-time graph",
+  "count": 25,
+  "numericalTasks": 3,
+  "variantCounts": {
+   "0": 9,
+   "1": 8,
+   "2": 8
+  },
+  "conceptualChecks": 0
+ },
+ {
+  "microtopicId": "PHY11-C04-M07",
+  "micro": "Two bodies separate from rest",
+  "count": 25,
+  "numericalTasks": 3,
+  "variantCounts": {
+   "0": 12,
+   "1": 11,
+   "2": 1
+  },
+  "conceptualChecks": 1
+ },
+ {
+  "microtopicId": "PHY11-C04-M08",
+  "micro": "Balancing two perpendicular forces",
+  "count": 25,
+  "numericalTasks": 3,
+  "variantCounts": {
+   "0": 9,
+   "1": 8,
+   "2": 8
+  },
+  "conceptualChecks": 0
+ },
+ {
+  "microtopicId": "PHY11-C04-M09",
+  "micro": "Elevator accelerating upward",
+  "count": 25,
+  "numericalTasks": 3,
+  "variantCounts": {
+   "0": 9,
+   "1": 8,
+   "2": 8
+  },
+  "conceptualChecks": 0
+ },
+ {
+  "microtopicId": "PHY11-C04-M10",
+  "micro": "Elevator accelerating downward",
+  "count": 25,
+  "numericalTasks": 3,
+  "variantCounts": {
+   "0": 8,
+   "1": 8,
+   "2": 8
+  },
+  "conceptualChecks": 1
+ },
+ {
+  "microtopicId": "PHY11-C04-M11",
+  "micro": "Smooth incline with given trigonometry",
+  "count": 25,
+  "numericalTasks": 4,
+  "variantCounts": {
+   "0": 1,
+   "1": 8,
+   "2": 8,
+   "3": 8
+  },
+  "conceptualChecks": 0
+ },
+ {
+  "microtopicId": "PHY11-C04-M12",
+  "micro": "Friction below its limiting value",
+  "count": 25,
+  "numericalTasks": 3,
+  "variantCounts": {
+   "0": 12,
+   "1": 11,
+   "2": 1
+  },
+  "conceptualChecks": 1
+ },
+ {
+  "microtopicId": "PHY11-C04-M13",
+  "micro": "Sliding on a horizontal surface",
+  "count": 25,
+  "numericalTasks": 3,
+  "variantCounts": {
+   "0": 8,
+   "1": 8,
+   "2": 8
+  },
+  "conceptualChecks": 1
+ },
+ {
+  "microtopicId": "PHY11-C04-M14",
+  "micro": "Driven block with kinetic friction",
+  "count": 25,
+  "numericalTasks": 3,
+  "variantCounts": {
+   "0": 10,
+   "1": 9,
+   "2": 6
+  },
+  "conceptualChecks": 0
+ },
+ {
+  "microtopicId": "PHY11-C04-M15",
+  "micro": "Downhill slide on a rough incline",
+  "count": 25,
+  "numericalTasks": 3,
+  "variantCounts": {
+   "0": 10,
+   "1": 5,
+   "2": 10
+  },
+  "conceptualChecks": 0
+ },
+ {
+  "microtopicId": "PHY11-C04-M16",
+  "micro": "Two connected carts",
+  "count": 25,
+  "numericalTasks": 3,
+  "variantCounts": {
+   "0": 7,
+   "1": 9,
+   "2": 9
+  },
+  "conceptualChecks": 0
+ },
+ {
+  "microtopicId": "PHY11-C04-M17",
+  "micro": "Atwood machine with unequal masses",
+  "count": 25,
+  "numericalTasks": 3,
+  "variantCounts": {
+   "0": 8,
+   "1": 8,
+   "2": 8
+  },
+  "conceptualChecks": 1
+ },
+ {
+  "microtopicId": "PHY11-C04-M18",
+  "micro": "Smooth table-pulley system",
+  "count": 25,
+  "numericalTasks": 3,
+  "variantCounts": {
+   "0": 9,
+   "1": 8,
+   "2": 8
+  },
+  "conceptualChecks": 0
+ },
+ {
+  "microtopicId": "PHY11-C04-M19",
+  "micro": "Friction supplies centripetal force",
+  "count": 25,
+  "numericalTasks": 3,
+  "variantCounts": {
+   "0": 8,
+   "1": 8,
+   "2": 8
+  },
+  "conceptualChecks": 1
+ },
+ {
+  "microtopicId": "PHY11-C04-M20",
+  "micro": "Frictionless banked turn",
+  "count": 25,
+  "numericalTasks": 3,
+  "variantCounts": {
+   "0": 9,
+   "1": 7,
+   "2": 9
+  },
+  "conceptualChecks": 0
+ },
+ {
+  "microtopicId": "PHY11-C04-M21",
+  "micro": "Mass on horizontal circular track",
+  "count": 25,
+  "numericalTasks": 3,
+  "variantCounts": {
+   "0": 9,
+   "1": 8,
+   "2": 8
+  },
+  "conceptualChecks": 0
+ },
+ {
+  "microtopicId": "PHY11-C04-M22",
+  "micro": "Average force for a steady stream",
+  "count": 25,
+  "numericalTasks": 3,
+  "variantCounts": {
+   "0": 9,
+   "1": 8,
+   "2": 8
+  },
+  "conceptualChecks": 0
+ },
+ {
+  "microtopicId": "PHY11-C05-M01",
+  "micro": "Oblique constant force",
+  "count": 25,
+  "numericalTasks": 3,
+  "variantCounts": {
+   "0": 8,
+   "1": 8,
+   "2": 8
+  },
+  "conceptualChecks": 1
+ },
+ {
+  "microtopicId": "PHY11-C05-M02",
+  "micro": "Linear force-displacement graph",
+  "count": 25,
+  "numericalTasks": 3,
+  "variantCounts": {
+   "0": 9,
+   "1": 9,
+   "2": 7
+  },
+  "conceptualChecks": 0
+ },
+ {
+  "microtopicId": "PHY11-C05-M03",
+  "micro": "Signed work from force-displacement graph",
+  "count": 25,
+  "numericalTasks": 3,
+  "variantCounts": {
+   "0": 9,
+   "1": 8,
+   "2": 8
+  },
+  "conceptualChecks": 0
+ },
+ {
+  "microtopicId": "PHY11-C05-M04",
+  "micro": "Kinetic energy from mass and momentum",
+  "count": 25,
+  "numericalTasks": 3,
+  "variantCounts": {
+   "0": 8,
+   "1": 8,
+   "2": 8
+  },
+  "conceptualChecks": 1
+ },
+ {
+  "microtopicId": "PHY11-C05-M05",
+  "micro": "Speed increase from net work",
+  "count": 25,
+  "numericalTasks": 3,
+  "variantCounts": {
+   "0": 9,
+   "1": 8,
+   "2": 8
+  },
+  "conceptualChecks": 0
+ },
+ {
+  "microtopicId": "PHY11-C05-M06",
+  "micro": "Braking from work-energy",
+  "count": 25,
+  "numericalTasks": 3,
+  "variantCounts": {
+   "0": 9,
+   "1": 8,
+   "2": 8
+  },
+  "conceptualChecks": 0
+ },
+ {
+  "microtopicId": "PHY11-C05-M07",
+  "micro": "Energy changes with elevation",
+  "count": 25,
+  "numericalTasks": 3,
+  "variantCounts": {
+   "0": 8,
+   "1": 8,
+   "2": 8
+  },
+  "conceptualChecks": 1
+ },
+ {
+  "microtopicId": "PHY11-C05-M08",
+  "micro": "Falling with nonzero initial speed",
+  "count": 25,
+  "numericalTasks": 3,
+  "variantCounts": {
+   "0": 9,
+   "1": 8,
+   "2": 8
+  },
+  "conceptualChecks": 0
+ },
+ {
+  "microtopicId": "PHY11-C05-M09",
+  "micro": "Energy lost to kinetic friction",
+  "count": 25,
+  "numericalTasks": 3,
+  "variantCounts": {
+   "0": 9,
+   "1": 8,
+   "2": 8
+  },
+  "conceptualChecks": 0
+ },
+ {
+  "microtopicId": "PHY11-C05-M10",
+  "micro": "Elastic spring extension",
+  "count": 25,
+  "numericalTasks": 3,
+  "variantCounts": {
+   "0": 9,
+   "1": 8,
+   "2": 8
+  },
+  "conceptualChecks": 0
+ },
+ {
+  "microtopicId": "PHY11-C05-M11",
+  "micro": "Spring launch on a smooth track",
+  "count": 25,
+  "numericalTasks": 3,
+  "variantCounts": {
+   "0": 8,
+   "1": 8,
+   "2": 8
+  },
+  "conceptualChecks": 1
+ },
+ {
+  "microtopicId": "PHY11-C05-M12",
+  "micro": "Work done per time",
+  "count": 25,
+  "numericalTasks": 3,
+  "variantCounts": {
+   "0": 9,
+   "1": 8,
+   "2": 8
+  },
+  "conceptualChecks": 0
+ },
+ {
+  "microtopicId": "PHY11-C05-M13",
+  "micro": "Force at given velocity",
+  "count": 25,
+  "numericalTasks": 3,
+  "variantCounts": {
+   "0": 12,
+   "1": 12,
+   "2": 1
+  },
+  "conceptualChecks": 0
+ },
+ {
+  "microtopicId": "PHY11-C05-M14",
+  "micro": "Minimum-speed loop for a string",
+  "count": 25,
+  "numericalTasks": 3,
+  "variantCounts": {
+   "0": 9,
+   "1": 8,
+   "2": 8
+  },
+  "conceptualChecks": 0
+ },
+ {
+  "microtopicId": "PHY11-C05-M15",
+  "micro": "Sticking collision in one dimension",
+  "count": 25,
+  "numericalTasks": 3,
+  "variantCounts": {
+   "0": 8,
+   "1": 8,
+   "2": 8
+  },
+  "conceptualChecks": 1
+ },
+ {
+  "microtopicId": "PHY11-C05-M16",
+  "micro": "Elastic one-dimensional target at rest",
+  "count": 25,
+  "numericalTasks": 3,
+  "variantCounts": {
+   "0": 9,
+   "1": 8,
+   "2": 8
+  },
+  "conceptualChecks": 0
+ },
+ {
+  "microtopicId": "PHY11-C05-M17",
+  "micro": "Perpendicular momenta merge",
+  "count": 25,
+  "numericalTasks": 3,
+  "variantCounts": {
+   "0": 9,
+   "1": 8,
+   "2": 8
+  },
+  "conceptualChecks": 0
+ },
+ {
+  "microtopicId": "PHY11-C05-M18",
+  "micro": "Force from linear potential slope",
+  "count": 25,
+  "numericalTasks": 3,
+  "variantCounts": {
+   "0": 7,
+   "1": 9,
+   "2": 9
+  },
+  "conceptualChecks": 0
+ },
+ {
+  "microtopicId": "PHY11-C06-M01",
+  "micro": "Two masses on the x-axis",
+  "count": 25,
+  "numericalTasks": 3,
+  "variantCounts": {
+   "0": 8,
+   "1": 8,
+   "2": 8
+  },
+  "conceptualChecks": 1
+ },
+ {
+  "microtopicId": "PHY11-C06-M02",
+  "micro": "Signed centre-of-mass position",
+  "count": 25,
+  "numericalTasks": 3,
+  "variantCounts": {
+   "0": 9,
+   "1": 8,
+   "2": 8
+  },
+  "conceptualChecks": 0
+ },
+ {
+  "microtopicId": "PHY11-C06-M03",
+  "micro": "Three masses at orthogonal locations",
+  "count": 25,
+  "numericalTasks": 3,
+  "variantCounts": {
+   "0": 9,
+   "1": 8,
+   "2": 8
+  },
+  "conceptualChecks": 0
+ },
+ {
+  "microtopicId": "PHY11-C06-M04",
+  "micro": "Two rods sharing an end",
+  "count": 25,
+  "numericalTasks": 3,
+  "variantCounts": {
+   "0": 7,
+   "1": 9,
+   "2": 9
+  },
+  "conceptualChecks": 0
+ },
+ {
+  "microtopicId": "PHY11-C06-M05",
+  "micro": "Velocity and momentum of two bodies",
+  "count": 25,
+  "numericalTasks": 3,
+  "variantCounts": {
+   "0": 9,
+   "1": 8,
+   "2": 8
+  },
+  "conceptualChecks": 0
+ },
+ {
+  "microtopicId": "PHY11-C06-M06",
+  "micro": "Centre-of-mass acceleration",
+  "count": 25,
+  "numericalTasks": 3,
+  "variantCounts": {
+   "0": 8,
+   "1": 8,
+   "2": 8
+  },
+  "conceptualChecks": 1
+ },
+ {
+  "microtopicId": "PHY11-C06-M07",
+  "micro": "Converting angular displacement to arc length",
+  "count": 25,
+  "numericalTasks": 3,
+  "variantCounts": {
+   "0": 9,
+   "1": 8,
+   "2": 8
+  },
+  "conceptualChecks": 0
+ },
+ {
+  "microtopicId": "PHY11-C06-M08",
+  "micro": "Rotational acceleration from rest",
+  "count": 25,
+  "numericalTasks": 4,
+  "variantCounts": {
+   "0": 7,
+   "1": 6,
+   "2": 6,
+   "3": 6
+  },
+  "conceptualChecks": 0
+ },
+ {
+  "microtopicId": "PHY11-C06-M09",
+  "micro": "Nonzero initial angular speed",
+  "count": 25,
+  "numericalTasks": 3,
+  "variantCounts": {
+   "0": 9,
+   "1": 8,
+   "2": 8
+  },
+  "conceptualChecks": 0
+ },
+ {
+  "microtopicId": "PHY11-C06-M10",
+  "micro": "Angular velocity-time graph",
+  "count": 25,
+  "numericalTasks": 3,
+  "variantCounts": {
+   "0": 7,
+   "1": 9,
+   "2": 9
+  },
+  "conceptualChecks": 0
+ },
+ {
+  "microtopicId": "PHY11-C06-M11",
+  "micro": "Perpendicular force on a lever",
+  "count": 25,
+  "numericalTasks": 3,
+  "variantCounts": {
+   "0": 9,
+   "1": 8,
+   "2": 8
+  },
+  "conceptualChecks": 0
+ },
+ {
+  "microtopicId": "PHY11-C06-M12",
+  "micro": "Torque due to oblique force",
+  "count": 25,
+  "numericalTasks": 3,
+  "variantCounts": {
+   "0": 8,
+   "1": 8,
+   "2": 8
+  },
+  "conceptualChecks": 1
+ },
+ {
+  "microtopicId": "PHY11-C06-M13",
+  "micro": "Signed torque about origin",
+  "count": 25,
+  "numericalTasks": 3,
+  "variantCounts": {
+   "0": 9,
+   "1": 8,
+   "2": 8
+  },
+  "conceptualChecks": 0
+ },
+ {
+  "microtopicId": "PHY11-C06-M14",
+  "micro": "Angular momentum from tangential motion",
+  "count": 25,
+  "numericalTasks": 3,
+  "variantCounts": {
+   "0": 9,
+   "1": 8,
+   "2": 8
+  },
+  "conceptualChecks": 0
+ },
+ {
+  "microtopicId": "PHY11-C06-M15",
+  "micro": "Change in inertia at zero external torque",
+  "count": 25,
+  "numericalTasks": 3,
+  "variantCounts": {
+   "0": 10,
+   "1": 10,
+   "2": 4
+  },
+  "conceptualChecks": 1
+ },
+ {
+  "microtopicId": "PHY11-C06-M16",
+  "micro": "Masses balancing a light beam",
+  "count": 25,
+  "numericalTasks": 3,
+  "variantCounts": {
+   "0": 9,
+   "1": 8,
+   "2": 8
+  },
+  "conceptualChecks": 0
+ },
+ {
+  "microtopicId": "PHY11-C06-M17",
+  "micro": "Reactions on a supported beam",
+  "count": 25,
+  "numericalTasks": 3,
+  "variantCounts": {
+   "0": 9,
+   "1": 8,
+   "2": 8
+  },
+  "conceptualChecks": 0
+ },
+ {
+  "microtopicId": "PHY11-C06-M18",
+  "micro": "Point masses on a light rod",
+  "count": 25,
+  "numericalTasks": 3,
+  "variantCounts": {
+   "0": 9,
+   "1": 8,
+   "2": 8
+  },
+  "conceptualChecks": 0
+ },
+ {
+  "microtopicId": "PHY11-C06-M19",
+  "micro": "Thin ring and solid disk",
+  "count": 25,
+  "numericalTasks": 4,
+  "variantCounts": {
+   "0": 7,
+   "1": 6,
+   "2": 6,
+   "3": 6
+  },
+  "conceptualChecks": 0
+ },
+ {
+  "microtopicId": "PHY11-C06-M20",
+  "micro": "Solid sphere and thin spherical shell",
+  "count": 25,
+  "numericalTasks": 3,
+  "variantCounts": {
+   "0": 9,
+   "1": 8,
+   "2": 8
+  },
+  "conceptualChecks": 0
+ },
+ {
+  "microtopicId": "PHY11-C06-M21",
+  "micro": "Uniform rod about centre and end",
+  "count": 25,
+  "numericalTasks": 3,
+  "variantCounts": {
+   "0": 9,
+   "1": 8,
+   "2": 8
+  },
+  "conceptualChecks": 0
+ },
+ {
+  "microtopicId": "PHY11-C06-M22",
+  "micro": "Parallel-axis theorem",
+  "count": 25,
+  "numericalTasks": 3,
+  "variantCounts": {
+   "0": 8,
+   "1": 8,
+   "2": 8
+  },
+  "conceptualChecks": 1
+ },
+ {
+  "microtopicId": "PHY11-C06-M23",
+  "micro": "Perpendicular axes for a lamina",
+  "count": 25,
+  "numericalTasks": 3,
+  "variantCounts": {
+   "0": 8,
+   "1": 8,
+   "2": 8
+  },
+  "conceptualChecks": 1
+ },
+ {
+  "microtopicId": "PHY11-C06-M24",
+  "micro": "Recovering mass, inertia and energy",
+  "count": 25,
+  "numericalTasks": 3,
+  "variantCounts": {
+   "0": 9,
+   "1": 8,
+   "2": 8
+  },
+  "conceptualChecks": 0
+ },
+ {
+  "microtopicId": "PHY11-C06-M25",
+  "micro": "Angular acceleration of a rotor",
+  "count": 25,
+  "numericalTasks": 4,
+  "variantCounts": {
+   "0": 6,
+   "1": 6,
+   "2": 6,
+   "3": 6
+  },
+  "conceptualChecks": 1
+ },
+ {
+  "microtopicId": "PHY11-C06-M26",
+  "micro": "Constant torque doing work",
+  "count": 25,
+  "numericalTasks": 3,
+  "variantCounts": {
+   "0": 9,
+   "1": 8,
+   "2": 8
+  },
+  "conceptualChecks": 0
+ },
+ {
+  "microtopicId": "PHY11-C06-M27",
+  "micro": "Torque-time graph",
+  "count": 25,
+  "numericalTasks": 3,
+  "variantCounts": {
+   "0": 9,
+   "1": 8,
+   "2": 8
+  },
+  "conceptualChecks": 0
+ },
+ {
+  "microtopicId": "PHY11-C06-M28",
+  "micro": "Comparing two rigid rotors",
+  "count": 25,
+  "numericalTasks": 3,
+  "variantCounts": {
+   "0": 10,
+   "1": 10,
+   "2": 5
+  },
+  "conceptualChecks": 0
+ },
+ {
+  "microtopicId": "PHY11-C07-M01",
+  "micro": "Changes of mass and separation",
+  "count": 25,
+  "numericalTasks": 3,
+  "variantCounts": {
+   "0": 8,
+   "1": 8,
+   "2": 8
+  },
+  "conceptualChecks": 1
+ }
+]

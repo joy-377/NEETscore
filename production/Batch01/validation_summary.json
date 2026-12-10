@@ -1,0 +1,40 @@
+{
+  "delivered": 3425,
+  "firstId": "NEET-BIO11-000006",
+  "lastId": "NEET-BIO11-003430",
+  "chapterCounts": {
+    "The Living World": 300,
+    "Biological Classification": 650,
+    "Plant Kingdom": 800,
+    "Animal Kingdom": 1050,
+    "Morphology of Flowering Plants": 625
+  },
+  "difficultyCounts": {
+    "Easy": 1028,
+    "Medium": 1370,
+    "Hard": 753,
+    "Rank Booster": 274
+  },
+  "questionTypeCounts": {
+    "Direct": 1029,
+    "Application": 82,
+    "Statement": 631,
+    "Match": 383,
+    "Assertion-reason": 11,
+    "Numerical": 3,
+    "Paired identification": 643,
+    "Error correction": 643
+  },
+  "correctOptionDistribution": {
+    "B": 856,
+    "A": 857,
+    "C": 856,
+    "D": 856
+  },
+  "microtopicCount": 122,
+  "visualCount": 0,
+  "authoredPriorCount": 210,
+  "structuredGeneratedCount": 3215,
+  "nearDuplicateFlags": 138,
+  "reviewStatus": "Complete numerical target; draft only; structural checks passed; individual source and expert review pending"
+}

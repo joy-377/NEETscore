@@ -1,0 +1,68 @@
+[
+  {
+    "id": "NTA-2026",
+    "title": "Official NEET UG 2026 syllabus listing",
+    "url": "https://neet.nta.nic.in/document/syllabus-for-neet-ug-2026-examination/",
+    "note": "Reference exam-year scope (not a verification of NEET 2027)."
+  },
+  {
+    "id": "NTA-2026-BULLETIN",
+    "title": "NTA NEET UG 2026 information bulletin, Biology Units 2–3",
+    "url": "https://nta.gov.in/cms/uploads/neet_Information_Bulletin_2026_6aee60b758.pdf#page=77",
+    "note": "The named plant families and animal tissues are in scope; NTA FAQ corrects insect (frog) to insect AND frog."
+  },
+  {
+    "id": "NTA-2026-FAQ",
+    "title": "NTA 2026 syllabus FAQ",
+    "url": "https://www.nta.gov.in/uploads/neet_Information_Bulletin_2026_6aee60b758.pdf#page=81",
+    "note": "Insect and frog are both required."
+  },
+  {
+    "id": "NCERT-2026-27-C05",
+    "title": "NCERT XI Biology Ch. 5 — Morphology of Flowering Plants (reprint 2026-27)",
+    "url": "https://ncert.nic.in/textbook/pdf/kebo105.pdf",
+    "note": "Current PDF accessible and representative page inspected; section mapping, not individual page/line or independent validation."
+  },
+  {
+    "id": "NCERT-2026-27-C06",
+    "title": "NCERT XI Biology Ch. 6 — Anatomy of Flowering Plants (reprint 2026-27)",
+    "url": "https://ncert.nic.in/textbook/pdf/kebo106.pdf",
+    "note": "Current PDF accessible and representative page inspected; section mapping, not individual page/line or independent validation."
+  },
+  {
+    "id": "NCERT-2026-27-C07",
+    "title": "NCERT XI Biology Ch. 7 — Structural Organisation in Animals (reprint 2026-27)",
+    "url": "https://ncert.nic.in/textbook/pdf/kebo107.pdf",
+    "note": "Current PDF accessible and representative page inspected; section mapping, not individual page/line or independent validation."
+  },
+  {
+    "id": "NCERT-2026-27-C08",
+    "title": "NCERT XI Biology Ch. 8 — Cell: The Unit of Life (reprint 2026-27)",
+    "url": "https://ncert.nic.in/textbook/pdf/kebo108.pdf",
+    "note": "Current PDF accessible and representative page inspected; section mapping, not individual page/line or independent validation."
+  },
+  {
+    "id": "NCERT-2026-27-C09",
+    "title": "NCERT XI Biology Ch. 9 — Biomolecules (reprint 2026-27)",
+    "url": "https://ncert.nic.in/textbook/pdf/kebo109.pdf",
+    "note": "Current PDF accessible and representative page inspected; section mapping, not individual page/line or independent validation."
+  },
+  {
+    "id": "NCERT-LAB",
+    "title": "NCERT Science Laboratory Manual portal",
+    "url": "https://www.ncert.nic.in/science-laboratory-manual.php",
+    "note": "Supplementary resource for botanical morphology; family-specific claims need review."
+  },
+  {
+    "id": "NCERT-OLDER",
+    "title": "Older NCERT Biology XI copy (reference carried forward from Batch 01)",
+    "url": "https://www.drishtiias.com/images/pdf/NCERT-Class-11-Biology.pdf",
+    "note": "Supplemental animal tissue and insect context; exact edition/page not reverified in Batch 02."
+  },
+  {
+    "id": "NCERT-EXEMPLAR",
+    "title": "NCERT Exemplar portal",
+    "url": "https://www.ncert.nic.in/exemplar-problems.php",
+    "note": "Further reference for reviewer; no exemplar questions copied."
+  }
+]

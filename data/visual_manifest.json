@@ -1,0 +1,3492 @@
+[
+ {
+  "id": "IMG-PHY11-000706",
+  "questionId": "NEET-PHY11-000706",
+  "path": "assets/questions/IMG-PHY11-000706.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "6d97a804f4680abccac357e16c3bc97d63077e4cd956f4d39a28ca007ced8884"
+ },
+ {
+  "id": "IMG-PHY11-000707",
+  "questionId": "NEET-PHY11-000707",
+  "path": "assets/questions/IMG-PHY11-000707.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "f4834c5653a630bd89830fe3c056f97bcbd77446b923ce5bcf69950268610a01"
+ },
+ {
+  "id": "IMG-PHY11-000708",
+  "questionId": "NEET-PHY11-000708",
+  "path": "assets/questions/IMG-PHY11-000708.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "5d281c32dafc6f9503848db25f8a5a1821e5a8b4e0f76e86f31edd8c02d9e0fe"
+ },
+ {
+  "id": "IMG-PHY11-000709",
+  "questionId": "NEET-PHY11-000709",
+  "path": "assets/questions/IMG-PHY11-000709.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "0ad003a04a1e6228a400ec49c2988609adcb25f6a3074c333035dba379acf5b8"
+ },
+ {
+  "id": "IMG-PHY11-000710",
+  "questionId": "NEET-PHY11-000710",
+  "path": "assets/questions/IMG-PHY11-000710.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "2181e3f6ce7359cbcab7455060a353b09b62295a2b816e75fba9010b004b20cd"
+ },
+ {
+  "id": "IMG-PHY11-000711",
+  "questionId": "NEET-PHY11-000711",
+  "path": "assets/questions/IMG-PHY11-000711.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "0d04396c8ea02423c2807440a69fcaee3e76ce93ee4c942bc0dd5bcb206ee00b"
+ },
+ {
+  "id": "IMG-PHY11-000712",
+  "questionId": "NEET-PHY11-000712",
+  "path": "assets/questions/IMG-PHY11-000712.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "e5501cbc1c6d5d4d92e81ba5bba37c61121667bdda7150e2510e2c4f4c3fc930"
+ },
+ {
+  "id": "IMG-PHY11-000713",
+  "questionId": "NEET-PHY11-000713",
+  "path": "assets/questions/IMG-PHY11-000713.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "a67be5eb0a597a71a01e9798f845d31bffbc9978cf2d2307fc9aa6c3f8e269a6"
+ },
+ {
+  "id": "IMG-PHY11-000714",
+  "questionId": "NEET-PHY11-000714",
+  "path": "assets/questions/IMG-PHY11-000714.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "683f9eda6b541b4d5f1529ae151a8a143c7da0bfaa508e9c504ed2e01ad7d1d1"
+ },
+ {
+  "id": "IMG-PHY11-000715",
+  "questionId": "NEET-PHY11-000715",
+  "path": "assets/questions/IMG-PHY11-000715.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "64b96a91216d4fd1cf605eee9ba3f1a6a81dc43f629a038d453b0ecdae777054"
+ },
+ {
+  "id": "IMG-PHY11-000716",
+  "questionId": "NEET-PHY11-000716",
+  "path": "assets/questions/IMG-PHY11-000716.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "2330e6bcba3e678da8eaea3cae2c8f6ba62e6c3924b894de6824ba4ed36ae929"
+ },
+ {
+  "id": "IMG-PHY11-000717",
+  "questionId": "NEET-PHY11-000717",
+  "path": "assets/questions/IMG-PHY11-000717.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "2249be8c93acdbe1c4715df2a43d2d2f0b444667cabec95529069a5ac8bb4766"
+ },
+ {
+  "id": "IMG-PHY11-000718",
+  "questionId": "NEET-PHY11-000718",
+  "path": "assets/questions/IMG-PHY11-000718.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "05e685dac02e9634585aad728de067415cf57fe59a565905183b25bf1b536a62"
+ },
+ {
+  "id": "IMG-PHY11-000719",
+  "questionId": "NEET-PHY11-000719",
+  "path": "assets/questions/IMG-PHY11-000719.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "c01e2eef7c1f4af697bdada1dc705fc30f033fe639f63e73d4e3c37c009af93b"
+ },
+ {
+  "id": "IMG-PHY11-000720",
+  "questionId": "NEET-PHY11-000720",
+  "path": "assets/questions/IMG-PHY11-000720.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "543d0b6ed1140fb396b484265d6890961b2b3a424440877ae8ff22db1292525b"
+ },
+ {
+  "id": "IMG-PHY11-000721",
+  "questionId": "NEET-PHY11-000721",
+  "path": "assets/questions/IMG-PHY11-000721.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "0d04396c8ea02423c2807440a69fcaee3e76ce93ee4c942bc0dd5bcb206ee00b"
+ },
+ {
+  "id": "IMG-PHY11-000722",
+  "questionId": "NEET-PHY11-000722",
+  "path": "assets/questions/IMG-PHY11-000722.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "d65376d76ca99e93f0574332118c8a0e53447846e43e5dab42f87c928be88f0b"
+ },
+ {
+  "id": "IMG-PHY11-000723",
+  "questionId": "NEET-PHY11-000723",
+  "path": "assets/questions/IMG-PHY11-000723.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "5d9d352f415f0975795c7ee6fe3a5fe9649f350b780009e059d8aca510aa8e18"
+ },
+ {
+  "id": "IMG-PHY11-000724",
+  "questionId": "NEET-PHY11-000724",
+  "path": "assets/questions/IMG-PHY11-000724.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "6d0ab44f9cef30d84e52e2f24c3671f46e8d1b00478c67e55a59c5cd15e4a913"
+ },
+ {
+  "id": "IMG-PHY11-000725",
+  "questionId": "NEET-PHY11-000725",
+  "path": "assets/questions/IMG-PHY11-000725.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "248ddc9c7cbb0172a997ce14d96e63f3c48d4faa0f5a9ec3de568b15760d3d11"
+ },
+ {
+  "id": "IMG-PHY11-000726",
+  "questionId": "NEET-PHY11-000726",
+  "path": "assets/questions/IMG-PHY11-000726.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "d1bd643cd302bfd1cd63ecfa12b865e2a00dd97618727edc3d87533df95cf172"
+ },
+ {
+  "id": "IMG-PHY11-000727",
+  "questionId": "NEET-PHY11-000727",
+  "path": "assets/questions/IMG-PHY11-000727.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "47f6d80f027df4c363a69a76eb3b46f26129a8d0839a64a039f970db977a814b"
+ },
+ {
+  "id": "IMG-PHY11-000728",
+  "questionId": "NEET-PHY11-000728",
+  "path": "assets/questions/IMG-PHY11-000728.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "e6fb1e368f9701841b2a59e7dd89fd78505ea94cf646e72be36be4f4c103376f"
+ },
+ {
+  "id": "IMG-PHY11-000729",
+  "questionId": "NEET-PHY11-000729",
+  "path": "assets/questions/IMG-PHY11-000729.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "2b97161b877c9552c91198f859f939f2dd37b5941e67e7b0439baf3a23b01831"
+ },
+ {
+  "id": "IMG-PHY11-000730",
+  "questionId": "NEET-PHY11-000730",
+  "path": "assets/questions/IMG-PHY11-000730.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "cbb83a7c63c188b592f93aed4b49397e277bd282018ba96b1e526aa8f54e0863"
+ },
+ {
+  "id": "IMG-PHY11-000731",
+  "questionId": "NEET-PHY11-000731",
+  "path": "assets/questions/IMG-PHY11-000731.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "22030c9429029772bfaa42c69e6446782ce4d67e1ef6b8e6237e1db0be757b56"
+ },
+ {
+  "id": "IMG-PHY11-000732",
+  "questionId": "NEET-PHY11-000732",
+  "path": "assets/questions/IMG-PHY11-000732.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "7ec8f3de22a7c0a7ebebc46707933cf81da00e221822a53d577971a5f5d054d6"
+ },
+ {
+  "id": "IMG-PHY11-000733",
+  "questionId": "NEET-PHY11-000733",
+  "path": "assets/questions/IMG-PHY11-000733.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "5cdaaaacdd1b7790c5696a6c8c890d2545bcb71392ee805ed60e3217824776eb"
+ },
+ {
+  "id": "IMG-PHY11-000734",
+  "questionId": "NEET-PHY11-000734",
+  "path": "assets/questions/IMG-PHY11-000734.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "4952a3b1852cc4fc703f98854bad88b1e6495227e7d04cafa514525318340bcc"
+ },
+ {
+  "id": "IMG-PHY11-000735",
+  "questionId": "NEET-PHY11-000735",
+  "path": "assets/questions/IMG-PHY11-000735.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "b0f304a83bad0d1f621a1afaab8333ea24ca85c23c715ead89d7d0c7e82524cc"
+ },
+ {
+  "id": "IMG-PHY11-000736",
+  "questionId": "NEET-PHY11-000736",
+  "path": "assets/questions/IMG-PHY11-000736.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "77b3986e3b8384e90d326049f2d3bf032a2fa39dd9af1f361f296a39916323b3"
+ },
+ {
+  "id": "IMG-PHY11-000737",
+  "questionId": "NEET-PHY11-000737",
+  "path": "assets/questions/IMG-PHY11-000737.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "1a74b56d6275de7d244b69c2c1ce9460486f7aa165b538e6c27c98875b40680e"
+ },
+ {
+  "id": "IMG-PHY11-000738",
+  "questionId": "NEET-PHY11-000738",
+  "path": "assets/questions/IMG-PHY11-000738.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "3c0d594436974ccf43a54d406b0aa6034f42346a8c44e0b63acf539ace2369f8"
+ },
+ {
+  "id": "IMG-PHY11-000739",
+  "questionId": "NEET-PHY11-000739",
+  "path": "assets/questions/IMG-PHY11-000739.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "ec0f30920cc84c09f6c9e65caf2e37af44f8aef95950455ee6f62c0f427d0cfb"
+ },
+ {
+  "id": "IMG-PHY11-000740",
+  "questionId": "NEET-PHY11-000740",
+  "path": "assets/questions/IMG-PHY11-000740.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "b0f7a1bb2daeaa92f33a9a1b3296b3dee20dbda9a3549542f3a6a43c2cab5763"
+ },
+ {
+  "id": "IMG-PHY11-000741",
+  "questionId": "NEET-PHY11-000741",
+  "path": "assets/questions/IMG-PHY11-000741.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "5464f35e751e124b0ebf2801e5975b78a98c0d1e3af92c032ae339f5de8ae382"
+ },
+ {
+  "id": "IMG-PHY11-000742",
+  "questionId": "NEET-PHY11-000742",
+  "path": "assets/questions/IMG-PHY11-000742.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "662b9e35edacac5b29a539a781eb4187726206de8bf665f37efa69b64c1e6848"
+ },
+ {
+  "id": "IMG-PHY11-000743",
+  "questionId": "NEET-PHY11-000743",
+  "path": "assets/questions/IMG-PHY11-000743.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "2793898f4260ef0bfc27779cbbf255d3dfdf3d40da34a9398f92d6f96068860c"
+ },
+ {
+  "id": "IMG-PHY11-000744",
+  "questionId": "NEET-PHY11-000744",
+  "path": "assets/questions/IMG-PHY11-000744.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "fc6d2d4ff0a0b9fb697e83fc0b2d05bbf566ec44ecd38c3efa0ac1dcafcf132d"
+ },
+ {
+  "id": "IMG-PHY11-000745",
+  "questionId": "NEET-PHY11-000745",
+  "path": "assets/questions/IMG-PHY11-000745.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "e130343918dc7de1ff28bde143dee575ba625332e5ed485af277c3d0cd6dac98"
+ },
+ {
+  "id": "IMG-PHY11-000746",
+  "questionId": "NEET-PHY11-000746",
+  "path": "assets/questions/IMG-PHY11-000746.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "9ab82f30086c7ed80e6ff040da16fdd61175cc146cf5ebde67cbadb4a8174ab6"
+ },
+ {
+  "id": "IMG-PHY11-000747",
+  "questionId": "NEET-PHY11-000747",
+  "path": "assets/questions/IMG-PHY11-000747.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "6751cda0cfaf18b968f128a71039e4f2899f130df97fcfdb032bceba6900a975"
+ },
+ {
+  "id": "IMG-PHY11-000748",
+  "questionId": "NEET-PHY11-000748",
+  "path": "assets/questions/IMG-PHY11-000748.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "5cdaaaacdd1b7790c5696a6c8c890d2545bcb71392ee805ed60e3217824776eb"
+ },
+ {
+  "id": "IMG-PHY11-000749",
+  "questionId": "NEET-PHY11-000749",
+  "path": "assets/questions/IMG-PHY11-000749.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "e27db4e837bb4cf1e40e9f800607b9226d11d82b954dd3d043cc72fe555e37fa"
+ },
+ {
+  "id": "IMG-PHY11-000750",
+  "questionId": "NEET-PHY11-000750",
+  "path": "assets/questions/IMG-PHY11-000750.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "84710b52e7ae545366430f9213a0a2740de810fb66e21f65d5793d99e568ae21"
+ },
+ {
+  "id": "IMG-PHY11-000751",
+  "questionId": "NEET-PHY11-000751",
+  "path": "assets/questions/IMG-PHY11-000751.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "2256feb7b962ebf7a190644cfae9300339e69986f42731f49a43aadfe76fb3aa"
+ },
+ {
+  "id": "IMG-PHY11-000752",
+  "questionId": "NEET-PHY11-000752",
+  "path": "assets/questions/IMG-PHY11-000752.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "1ef41cf2589f3a108f0896b4a55a01b62c315648a67ee3b3c57211000e774e95"
+ },
+ {
+  "id": "IMG-PHY11-000753",
+  "questionId": "NEET-PHY11-000753",
+  "path": "assets/questions/IMG-PHY11-000753.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "9ece7b427bad18be467099aaa154394caa166c01fe7607b81ac0fd0cec4df309"
+ },
+ {
+  "id": "IMG-PHY11-000754",
+  "questionId": "NEET-PHY11-000754",
+  "path": "assets/questions/IMG-PHY11-000754.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "30c5f439c740a29eeb0dab7a5137f9dafdc15b5b5c1f7547ca7c07bfb28b9b3a"
+ },
+ {
+  "id": "IMG-PHY11-000755",
+  "questionId": "NEET-PHY11-000755",
+  "path": "assets/questions/IMG-PHY11-000755.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "e130343918dc7de1ff28bde143dee575ba625332e5ed485af277c3d0cd6dac98"
+ },
+ {
+  "id": "IMG-PHY11-000757",
+  "questionId": "NEET-PHY11-000757",
+  "path": "assets/questions/IMG-PHY11-000757.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "02488ed783f758974e9fd32a6f85df28bfbab18990112c3ae944dfc0a7ae469c"
+ },
+ {
+  "id": "IMG-PHY11-000758",
+  "questionId": "NEET-PHY11-000758",
+  "path": "assets/questions/IMG-PHY11-000758.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "f556b6d502ad3dc0445374eb5e71b4bb3fc09710233f5bd7cdef0b4582cfa044"
+ },
+ {
+  "id": "IMG-PHY11-000759",
+  "questionId": "NEET-PHY11-000759",
+  "path": "assets/questions/IMG-PHY11-000759.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "7ab8258f58a1915c648c2306f25966284dc931970167298f6231d7b111a80506"
+ },
+ {
+  "id": "IMG-PHY11-000760",
+  "questionId": "NEET-PHY11-000760",
+  "path": "assets/questions/IMG-PHY11-000760.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "5c6ff5292f4973c116103950402af36cd3f61d6253b90c1e3090a09ec35263dd"
+ },
+ {
+  "id": "IMG-PHY11-000761",
+  "questionId": "NEET-PHY11-000761",
+  "path": "assets/questions/IMG-PHY11-000761.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "9380b96414861c470070e63f32f1ff239276ac3c11ba9a8a936a19fd2ad0879f"
+ },
+ {
+  "id": "IMG-PHY11-000762",
+  "questionId": "NEET-PHY11-000762",
+  "path": "assets/questions/IMG-PHY11-000762.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "d67920e7fb0e294273fb1d5a0aa298d33298ee014b7f789f412c8d0442b85c9e"
+ },
+ {
+  "id": "IMG-PHY11-000763",
+  "questionId": "NEET-PHY11-000763",
+  "path": "assets/questions/IMG-PHY11-000763.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "0e24c96d4eeae99f00257b76d4281a6e1ea3bba626cbafc32edb684ed06ec9e4"
+ },
+ {
+  "id": "IMG-PHY11-000764",
+  "questionId": "NEET-PHY11-000764",
+  "path": "assets/questions/IMG-PHY11-000764.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "fb09210bb17d44644e47e734b34918696b7a3fe58418c95fb533103ef0f21a68"
+ },
+ {
+  "id": "IMG-PHY11-000765",
+  "questionId": "NEET-PHY11-000765",
+  "path": "assets/questions/IMG-PHY11-000765.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "58d50bef4dd1316f2a96df43c6eb74bc1f86e7accd78c7b1f26b42d2913446d9"
+ },
+ {
+  "id": "IMG-PHY11-000766",
+  "questionId": "NEET-PHY11-000766",
+  "path": "assets/questions/IMG-PHY11-000766.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "79ec4ab44d006ed378cc8e1f0a221bb750a313d624a9190a5d94d9839dd4c9ce"
+ },
+ {
+  "id": "IMG-PHY11-000767",
+  "questionId": "NEET-PHY11-000767",
+  "path": "assets/questions/IMG-PHY11-000767.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "07b668fa95c20f929ccab0dbad780f43920597dd4ec78159247f9b7492fb9341"
+ },
+ {
+  "id": "IMG-PHY11-000768",
+  "questionId": "NEET-PHY11-000768",
+  "path": "assets/questions/IMG-PHY11-000768.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "c7d7f285f97969c7df945ddec68fa24c6f7e17451fe1837faa04dc727c2df69c"
+ },
+ {
+  "id": "IMG-PHY11-000769",
+  "questionId": "NEET-PHY11-000769",
+  "path": "assets/questions/IMG-PHY11-000769.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "686ff46efbb16bfb4fd9cb8c6977d77a334fda00385a23fb46d6de534db6d75d"
+ },
+ {
+  "id": "IMG-PHY11-000770",
+  "questionId": "NEET-PHY11-000770",
+  "path": "assets/questions/IMG-PHY11-000770.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "f2bf06edf455cc95e97675b5ef2ded1113b9f7943935f625d22147d363118705"
+ },
+ {
+  "id": "IMG-PHY11-000771",
+  "questionId": "NEET-PHY11-000771",
+  "path": "assets/questions/IMG-PHY11-000771.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "bf0b83c25a8f239bf4770f8722e335b2680b9f2480fba77f68e89421abbc71c9"
+ },
+ {
+  "id": "IMG-PHY11-000772",
+  "questionId": "NEET-PHY11-000772",
+  "path": "assets/questions/IMG-PHY11-000772.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "1f2d4c9e51f136eaadf2d4f6ee2c043f6d8ae48383751c4dce0ef676fbc6fa13"
+ },
+ {
+  "id": "IMG-PHY11-000773",
+  "questionId": "NEET-PHY11-000773",
+  "path": "assets/questions/IMG-PHY11-000773.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "83c51ca15bcdd0427d296e26b43a8625604bc486456d711694ca075482248ab5"
+ },
+ {
+  "id": "IMG-PHY11-000774",
+  "questionId": "NEET-PHY11-000774",
+  "path": "assets/questions/IMG-PHY11-000774.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "7368d236f66179525e04589b3f4b7ffb1e3a833640885f7f9bb56edd4ecffbf8"
+ },
+ {
+  "id": "IMG-PHY11-000775",
+  "questionId": "NEET-PHY11-000775",
+  "path": "assets/questions/IMG-PHY11-000775.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "294ccfe1a540c0399b2ba02031885150cdfbfd7441b4fda62a0fdc1f883eb5bf"
+ },
+ {
+  "id": "IMG-PHY11-000776",
+  "questionId": "NEET-PHY11-000776",
+  "path": "assets/questions/IMG-PHY11-000776.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "9e8b231d09bcfbf6787e51f4b5c2f4d3479088af2c29228eea515dcb45ea4976"
+ },
+ {
+  "id": "IMG-PHY11-000777",
+  "questionId": "NEET-PHY11-000777",
+  "path": "assets/questions/IMG-PHY11-000777.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "e8632f9534ced7e0273a605f5cd0a8e1fbc02b8a3c30f6466242d997d56541e9"
+ },
+ {
+  "id": "IMG-PHY11-000778",
+  "questionId": "NEET-PHY11-000778",
+  "path": "assets/questions/IMG-PHY11-000778.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "ff23954a64ad1b4225e4eb0f26ec2ff65081ca1f2043a7357d37d1090837c8b9"
+ },
+ {
+  "id": "IMG-PHY11-000779",
+  "questionId": "NEET-PHY11-000779",
+  "path": "assets/questions/IMG-PHY11-000779.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "938cc956f20f6c4f502ad84c91870622945de1f538437a5be4529c4861176640"
+ },
+ {
+  "id": "IMG-PHY11-000780",
+  "questionId": "NEET-PHY11-000780",
+  "path": "assets/questions/IMG-PHY11-000780.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "4f305495ebeb17c66563ade7cfbe7d6dab8319eb75f7a71f4026d3a786a49ce9"
+ },
+ {
+  "id": "IMG-PHY11-000781",
+  "questionId": "NEET-PHY11-000781",
+  "path": "assets/questions/IMG-PHY11-000781.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "89136ece679051f7928145bf20cba0a74b236c799d92c65291fe9741b890af1b"
+ },
+ {
+  "id": "IMG-PHY11-000782",
+  "questionId": "NEET-PHY11-000782",
+  "path": "assets/questions/IMG-PHY11-000782.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "4bd7b9ca29a57d4fbb25dbbf30edc3502e5bc4cd786dbb6bf11b344a81c9de29"
+ },
+ {
+  "id": "IMG-PHY11-000783",
+  "questionId": "NEET-PHY11-000783",
+  "path": "assets/questions/IMG-PHY11-000783.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "121f27c76e034b82f98c255c9ef23bdaf4ae11d70fa5771183e50a832372a7fd"
+ },
+ {
+  "id": "IMG-PHY11-000784",
+  "questionId": "NEET-PHY11-000784",
+  "path": "assets/questions/IMG-PHY11-000784.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "f3942c02b3bf4850b35b9181a3b187942ba51d1e1bd708eebe517a3fffaf7af4"
+ },
+ {
+  "id": "IMG-PHY11-000785",
+  "questionId": "NEET-PHY11-000785",
+  "path": "assets/questions/IMG-PHY11-000785.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "e8378390bcfb2d9bd36812e92e96ad58d1e1603a5698ab72ba2e45574cc94604"
+ },
+ {
+  "id": "IMG-PHY11-000786",
+  "questionId": "NEET-PHY11-000786",
+  "path": "assets/questions/IMG-PHY11-000786.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "79a209dd91ae3f20edfc9e2db4cf8c2173c62431783071fc07a59f6cc6021d13"
+ },
+ {
+  "id": "IMG-PHY11-000787",
+  "questionId": "NEET-PHY11-000787",
+  "path": "assets/questions/IMG-PHY11-000787.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "a5a6e9bc393ccdf48fc2e73356a17cfed979a7ee71b7ebd9e9babc3773f2793a"
+ },
+ {
+  "id": "IMG-PHY11-000788",
+  "questionId": "NEET-PHY11-000788",
+  "path": "assets/questions/IMG-PHY11-000788.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "9d984f5a37e3c219cb62ad21fc763b68937c5dd83d8ad2d0b11b18562e7e6391"
+ },
+ {
+  "id": "IMG-PHY11-000789",
+  "questionId": "NEET-PHY11-000789",
+  "path": "assets/questions/IMG-PHY11-000789.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "66a59091b7eaec9e3e0f6266efa812243f7a86c463bd125009791fc1fbc28c7e"
+ },
+ {
+  "id": "IMG-PHY11-000790",
+  "questionId": "NEET-PHY11-000790",
+  "path": "assets/questions/IMG-PHY11-000790.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "90236785c941f3c603d258322300c4baff68256c0c5820c744ebfea7c3ccf7bb"
+ },
+ {
+  "id": "IMG-PHY11-000791",
+  "questionId": "NEET-PHY11-000791",
+  "path": "assets/questions/IMG-PHY11-000791.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "5fdc4282f7239a69bccff864a38bfa1cc807abf38ce6a3bc9394411b363949ba"
+ },
+ {
+  "id": "IMG-PHY11-000792",
+  "questionId": "NEET-PHY11-000792",
+  "path": "assets/questions/IMG-PHY11-000792.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "2ed03d13a199053b8355ebb204d1b668fa89f366db0e52cb049037efb4792438"
+ },
+ {
+  "id": "IMG-PHY11-000793",
+  "questionId": "NEET-PHY11-000793",
+  "path": "assets/questions/IMG-PHY11-000793.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "2f2b70e14f305c670b20413cf31383f75050e24c34c6137dbeed5ed45d1a6003"
+ },
+ {
+  "id": "IMG-PHY11-000794",
+  "questionId": "NEET-PHY11-000794",
+  "path": "assets/questions/IMG-PHY11-000794.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "fb09805fd3f3f401c6b390be7234fa6d1eb18b13d5ade24d3f73f741727d12ed"
+ },
+ {
+  "id": "IMG-PHY11-000795",
+  "questionId": "NEET-PHY11-000795",
+  "path": "assets/questions/IMG-PHY11-000795.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "8697339ed5549fd0d728514a470421c6975a8ab2ef58a415ae97a4bf5c1a2040"
+ },
+ {
+  "id": "IMG-PHY11-000796",
+  "questionId": "NEET-PHY11-000796",
+  "path": "assets/questions/IMG-PHY11-000796.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "e6f7ab926878238b52905fe5814f0fc9c9a1950b9f8f0741804460265d819976"
+ },
+ {
+  "id": "IMG-PHY11-000797",
+  "questionId": "NEET-PHY11-000797",
+  "path": "assets/questions/IMG-PHY11-000797.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "0d3fc606de3db088fa0b25eac1d161a759a59dd958ad6e8de2a071ffca27b216"
+ },
+ {
+  "id": "IMG-PHY11-000798",
+  "questionId": "NEET-PHY11-000798",
+  "path": "assets/questions/IMG-PHY11-000798.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "83d6ed0b628bc0fc3c62078f67ff52a85d905597c4009793b96e118dc93364c0"
+ },
+ {
+  "id": "IMG-PHY11-000799",
+  "questionId": "NEET-PHY11-000799",
+  "path": "assets/questions/IMG-PHY11-000799.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "f006e49cb3e7667b870cf91e0ddf47445a7cf51031c0e1ef84780b851c48ad38"
+ },
+ {
+  "id": "IMG-PHY11-000800",
+  "questionId": "NEET-PHY11-000800",
+  "path": "assets/questions/IMG-PHY11-000800.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "a26f540ca63a0b637f7b9a608c4dc2674d0b4d3ce24a0a5ed0f9aa4b891c9745"
+ },
+ {
+  "id": "IMG-PHY11-000801",
+  "questionId": "NEET-PHY11-000801",
+  "path": "assets/questions/IMG-PHY11-000801.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "ef72a3189c64322244647e6ea9a3c6d4943972d4fb1984731439116856c63e5e"
+ },
+ {
+  "id": "IMG-PHY11-000802",
+  "questionId": "NEET-PHY11-000802",
+  "path": "assets/questions/IMG-PHY11-000802.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "6af14427e3e3ea035a55b5c7c237c5b32f7a2d5bb2fd156ad81e469bd1b5eb0f"
+ },
+ {
+  "id": "IMG-PHY11-000803",
+  "questionId": "NEET-PHY11-000803",
+  "path": "assets/questions/IMG-PHY11-000803.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "16d4c2463f84a3bba0eafbd5c160d7c6dbe9e90f2d824cc520b6f0fd3a37d44d"
+ },
+ {
+  "id": "IMG-PHY11-000804",
+  "questionId": "NEET-PHY11-000804",
+  "path": "assets/questions/IMG-PHY11-000804.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "7106de80424a809a4bc18ef003c132757eecd00967f1a329a36683d2e8a577bf"
+ },
+ {
+  "id": "IMG-PHY11-000805",
+  "questionId": "NEET-PHY11-000805",
+  "path": "assets/questions/IMG-PHY11-000805.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "adfcd796e42fdbb22e3d0cf9dffa1f39e27a9ea08026815d434e4f2962029b04"
+ },
+ {
+  "id": "IMG-PHY11-001031",
+  "questionId": "NEET-PHY11-001031",
+  "path": "assets/questions/IMG-PHY11-001031.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "vectors",
+  "requiresReview": true,
+  "sha256": "b9167e123a477f84c62682f3defc3562695dfad1d16c7709d5b4b2895012d251"
+ },
+ {
+  "id": "IMG-PHY11-001032",
+  "questionId": "NEET-PHY11-001032",
+  "path": "assets/questions/IMG-PHY11-001032.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "vectors",
+  "requiresReview": true,
+  "sha256": "0ae25d97f54055d050f3582875ba01b8af1e414dabcb06d3f0123a0e274cd18c"
+ },
+ {
+  "id": "IMG-PHY11-001033",
+  "questionId": "NEET-PHY11-001033",
+  "path": "assets/questions/IMG-PHY11-001033.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "vectors",
+  "requiresReview": true,
+  "sha256": "14db99157a1782c8cc5c35e1f50ac9b8cf574b89a70df2e877ede3854b66f860"
+ },
+ {
+  "id": "IMG-PHY11-001034",
+  "questionId": "NEET-PHY11-001034",
+  "path": "assets/questions/IMG-PHY11-001034.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "vectors",
+  "requiresReview": true,
+  "sha256": "c9946c48b0100b88cece40f2bedacb7dbe005d01ad02b38b621539e47392f0ce"
+ },
+ {
+  "id": "IMG-PHY11-001035",
+  "questionId": "NEET-PHY11-001035",
+  "path": "assets/questions/IMG-PHY11-001035.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "vectors",
+  "requiresReview": true,
+  "sha256": "acc5e7b5eefee0b2fd8d7ee61b0d821d0d0a98b03a06673a2bff36e3b93825a7"
+ },
+ {
+  "id": "IMG-PHY11-001036",
+  "questionId": "NEET-PHY11-001036",
+  "path": "assets/questions/IMG-PHY11-001036.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "vectors",
+  "requiresReview": true,
+  "sha256": "e244549c5631a27d1d46ae1a4dcb5c6f0914a80e307d67ceee574c52b789276d"
+ },
+ {
+  "id": "IMG-PHY11-001037",
+  "questionId": "NEET-PHY11-001037",
+  "path": "assets/questions/IMG-PHY11-001037.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "vectors",
+  "requiresReview": true,
+  "sha256": "4bf45b694666c0d486202b64893a2a1a71479d99867c262ae2fa067a1287e3cd"
+ },
+ {
+  "id": "IMG-PHY11-001038",
+  "questionId": "NEET-PHY11-001038",
+  "path": "assets/questions/IMG-PHY11-001038.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "vectors",
+  "requiresReview": true,
+  "sha256": "14db99157a1782c8cc5c35e1f50ac9b8cf574b89a70df2e877ede3854b66f860"
+ },
+ {
+  "id": "IMG-PHY11-001039",
+  "questionId": "NEET-PHY11-001039",
+  "path": "assets/questions/IMG-PHY11-001039.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "vectors",
+  "requiresReview": true,
+  "sha256": "6222bf1448bd60c00021e53499298c02d5621104c788e649baa4a633f44a2c24"
+ },
+ {
+  "id": "IMG-PHY11-001040",
+  "questionId": "NEET-PHY11-001040",
+  "path": "assets/questions/IMG-PHY11-001040.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "vectors",
+  "requiresReview": true,
+  "sha256": "8818a4b6f4dbdd91a6cda7c2f8b22a0a1a5359ebc89a4d53e88e50ac72c215f3"
+ },
+ {
+  "id": "IMG-PHY11-001041",
+  "questionId": "NEET-PHY11-001041",
+  "path": "assets/questions/IMG-PHY11-001041.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "vectors",
+  "requiresReview": true,
+  "sha256": "9ec71768b9c6d451cfcac4fa2866e07184fa07482461db558115d40459230596"
+ },
+ {
+  "id": "IMG-PHY11-001042",
+  "questionId": "NEET-PHY11-001042",
+  "path": "assets/questions/IMG-PHY11-001042.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "vectors",
+  "requiresReview": true,
+  "sha256": "fef2e7c94ec941e23b4be5b5571597f374850cae4f1675ce7d8b71d7616fd565"
+ },
+ {
+  "id": "IMG-PHY11-001043",
+  "questionId": "NEET-PHY11-001043",
+  "path": "assets/questions/IMG-PHY11-001043.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "vectors",
+  "requiresReview": true,
+  "sha256": "62f47d97200ed4b9c80d231414aca2ead00c9a38445257266bc2bc06ebc9ad25"
+ },
+ {
+  "id": "IMG-PHY11-001044",
+  "questionId": "NEET-PHY11-001044",
+  "path": "assets/questions/IMG-PHY11-001044.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "vectors",
+  "requiresReview": true,
+  "sha256": "d5b6eac27911d58959dcc49c8746ad151e5281f31e29754dd37c72e2943ea6a9"
+ },
+ {
+  "id": "IMG-PHY11-001045",
+  "questionId": "NEET-PHY11-001045",
+  "path": "assets/questions/IMG-PHY11-001045.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "vectors",
+  "requiresReview": true,
+  "sha256": "bf71bad7b9be2a19f629c9bb41fcf6e1f256fd9db58372cdcae4942b42f85bd5"
+ },
+ {
+  "id": "IMG-PHY11-001046",
+  "questionId": "NEET-PHY11-001046",
+  "path": "assets/questions/IMG-PHY11-001046.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "vectors",
+  "requiresReview": true,
+  "sha256": "6de26146286cde8cae0406d5ec8a4596e4a506f22c129b29e46fe7331b779183"
+ },
+ {
+  "id": "IMG-PHY11-001047",
+  "questionId": "NEET-PHY11-001047",
+  "path": "assets/questions/IMG-PHY11-001047.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "vectors",
+  "requiresReview": true,
+  "sha256": "03ed9cff215d57e775e5fb66aef235e369abbba8fca59f9dd8e9c6ecf1442c61"
+ },
+ {
+  "id": "IMG-PHY11-001048",
+  "questionId": "NEET-PHY11-001048",
+  "path": "assets/questions/IMG-PHY11-001048.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "vectors",
+  "requiresReview": true,
+  "sha256": "8892fc5302ca795a8981cf781d2155f75dfcde162b29604bd2628b2eabdf4063"
+ },
+ {
+  "id": "IMG-PHY11-001049",
+  "questionId": "NEET-PHY11-001049",
+  "path": "assets/questions/IMG-PHY11-001049.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "vectors",
+  "requiresReview": true,
+  "sha256": "ae8705f2478c3c83fa114ac3abeb198d5d597633cf76057f855fca901df823d7"
+ },
+ {
+  "id": "IMG-PHY11-001050",
+  "questionId": "NEET-PHY11-001050",
+  "path": "assets/questions/IMG-PHY11-001050.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "vectors",
+  "requiresReview": true,
+  "sha256": "ae0849aff05219b234d63488f61544c1e44746203a351060789d0257cc8dacf5"
+ },
+ {
+  "id": "IMG-PHY11-001051",
+  "questionId": "NEET-PHY11-001051",
+  "path": "assets/questions/IMG-PHY11-001051.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "vectors",
+  "requiresReview": true,
+  "sha256": "8c699741fc04f52b632d1a0c6a2fc2b22c91cbe7d5d13ba01e24b4c6fff2567c"
+ },
+ {
+  "id": "IMG-PHY11-001052",
+  "questionId": "NEET-PHY11-001052",
+  "path": "assets/questions/IMG-PHY11-001052.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "vectors",
+  "requiresReview": true,
+  "sha256": "1b5b457f222b113f000463dc68ed027f4c3ef31e02dde9abeb11cf404d089a2e"
+ },
+ {
+  "id": "IMG-PHY11-001053",
+  "questionId": "NEET-PHY11-001053",
+  "path": "assets/questions/IMG-PHY11-001053.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "vectors",
+  "requiresReview": true,
+  "sha256": "374a16cdf54b1f63c85cee9c7885faba4e7e946ff78e09b1a725558b5225154f"
+ },
+ {
+  "id": "IMG-PHY11-001054",
+  "questionId": "NEET-PHY11-001054",
+  "path": "assets/questions/IMG-PHY11-001054.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "vectors",
+  "requiresReview": true,
+  "sha256": "6227b2253cb9c5a5753e368b370ce0ea92cf332a80c5d7f0ccf69729ddc933a6"
+ },
+ {
+  "id": "IMG-PHY11-001055",
+  "questionId": "NEET-PHY11-001055",
+  "path": "assets/questions/IMG-PHY11-001055.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "vectors",
+  "requiresReview": true,
+  "sha256": "47daf33341fcce35045d1931edcd11d4c69979316adb7f5986e8d026da69b71a"
+ },
+ {
+  "id": "IMG-PHY11-001281",
+  "questionId": "NEET-PHY11-001281",
+  "path": "assets/questions/IMG-PHY11-001281.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "projectile",
+  "requiresReview": true,
+  "sha256": "751577d9910409ab8044e01e1ad18a2479f24a93b88cd0a0dda762f853736aca"
+ },
+ {
+  "id": "IMG-PHY11-001282",
+  "questionId": "NEET-PHY11-001282",
+  "path": "assets/questions/IMG-PHY11-001282.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "projectile",
+  "requiresReview": true,
+  "sha256": "4c896f140e185bc9e3b993df90b864f2bf661f182ec4a5d10ae4f01c48e9ff4a"
+ },
+ {
+  "id": "IMG-PHY11-001283",
+  "questionId": "NEET-PHY11-001283",
+  "path": "assets/questions/IMG-PHY11-001283.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "projectile",
+  "requiresReview": true,
+  "sha256": "b8cb85851ef3465ea09df3d32b953be9dbf2f9f40bdefaae651de6a11c2e628f"
+ },
+ {
+  "id": "IMG-PHY11-001284",
+  "questionId": "NEET-PHY11-001284",
+  "path": "assets/questions/IMG-PHY11-001284.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "projectile",
+  "requiresReview": true,
+  "sha256": "b35564b5c749721fab20035330311488422b09f6073a3519ce4cd9c2ee91aa3d"
+ },
+ {
+  "id": "IMG-PHY11-001285",
+  "questionId": "NEET-PHY11-001285",
+  "path": "assets/questions/IMG-PHY11-001285.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "projectile",
+  "requiresReview": true,
+  "sha256": "3f98a51d5a7cc9366ec205d7f5a287b39cdf44887e7219b5a14ee1713ffe34ef"
+ },
+ {
+  "id": "IMG-PHY11-001286",
+  "questionId": "NEET-PHY11-001286",
+  "path": "assets/questions/IMG-PHY11-001286.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "projectile",
+  "requiresReview": true,
+  "sha256": "2e58521929186b71ac8bbff9b66ce29c6ca476828466011101e7cbc8a2f7e888"
+ },
+ {
+  "id": "IMG-PHY11-001287",
+  "questionId": "NEET-PHY11-001287",
+  "path": "assets/questions/IMG-PHY11-001287.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "projectile",
+  "requiresReview": true,
+  "sha256": "46f59ce87e6a58cb2d4a53dd7fd5ebb5e3ee93b7de6307651152b21c20b02742"
+ },
+ {
+  "id": "IMG-PHY11-001288",
+  "questionId": "NEET-PHY11-001288",
+  "path": "assets/questions/IMG-PHY11-001288.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "projectile",
+  "requiresReview": true,
+  "sha256": "98396714ca90ba36b1bcd9fbcac6b223c1fcd1a46755e177bee29a9218eaabc8"
+ },
+ {
+  "id": "IMG-PHY11-001289",
+  "questionId": "NEET-PHY11-001289",
+  "path": "assets/questions/IMG-PHY11-001289.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "projectile",
+  "requiresReview": true,
+  "sha256": "4df04778f0a34bb873f557b4dba6db9fd17145a820d90722d8ff36a221737d28"
+ },
+ {
+  "id": "IMG-PHY11-001290",
+  "questionId": "NEET-PHY11-001290",
+  "path": "assets/questions/IMG-PHY11-001290.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "projectile",
+  "requiresReview": true,
+  "sha256": "46f59ce87e6a58cb2d4a53dd7fd5ebb5e3ee93b7de6307651152b21c20b02742"
+ },
+ {
+  "id": "IMG-PHY11-001291",
+  "questionId": "NEET-PHY11-001291",
+  "path": "assets/questions/IMG-PHY11-001291.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "projectile",
+  "requiresReview": true,
+  "sha256": "1cb5abf3857b0bdedfc6dcc3530f6ae43fa1efe0960fdf13207b073e65323d77"
+ },
+ {
+  "id": "IMG-PHY11-001292",
+  "questionId": "NEET-PHY11-001292",
+  "path": "assets/questions/IMG-PHY11-001292.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "projectile",
+  "requiresReview": true,
+  "sha256": "1bf1ad7da423381b5becaf582a729915d1a69b562e121fe6fd9dfc987de57878"
+ },
+ {
+  "id": "IMG-PHY11-001293",
+  "questionId": "NEET-PHY11-001293",
+  "path": "assets/questions/IMG-PHY11-001293.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "projectile",
+  "requiresReview": true,
+  "sha256": "c1968663f962479e90c2f1dc5f82659ab9f45df2a66c7d879d16cf4c8935e0bf"
+ },
+ {
+  "id": "IMG-PHY11-001294",
+  "questionId": "NEET-PHY11-001294",
+  "path": "assets/questions/IMG-PHY11-001294.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "projectile",
+  "requiresReview": true,
+  "sha256": "353d47e2986b614aa9376f6a0619bd2b7c4214544f283a117baf62623c57d231"
+ },
+ {
+  "id": "IMG-PHY11-001295",
+  "questionId": "NEET-PHY11-001295",
+  "path": "assets/questions/IMG-PHY11-001295.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "projectile",
+  "requiresReview": true,
+  "sha256": "458e25cacf0fe31657917b579a54cb1bbf85e5bb7d5355f77dbf97ebddccca52"
+ },
+ {
+  "id": "IMG-PHY11-001296",
+  "questionId": "NEET-PHY11-001296",
+  "path": "assets/questions/IMG-PHY11-001296.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "projectile",
+  "requiresReview": true,
+  "sha256": "458e25cacf0fe31657917b579a54cb1bbf85e5bb7d5355f77dbf97ebddccca52"
+ },
+ {
+  "id": "IMG-PHY11-001297",
+  "questionId": "NEET-PHY11-001297",
+  "path": "assets/questions/IMG-PHY11-001297.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "projectile",
+  "requiresReview": true,
+  "sha256": "ed9c0b692ff97149e2aec796dcfb96ceae620a5e4b8e1c13537038fc8b7b8e3d"
+ },
+ {
+  "id": "IMG-PHY11-001298",
+  "questionId": "NEET-PHY11-001298",
+  "path": "assets/questions/IMG-PHY11-001298.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "projectile",
+  "requiresReview": true,
+  "sha256": "4514dc8d96f662e563703d22e36af640d1fb644db607299116f24f05e3edf435"
+ },
+ {
+  "id": "IMG-PHY11-001299",
+  "questionId": "NEET-PHY11-001299",
+  "path": "assets/questions/IMG-PHY11-001299.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "projectile",
+  "requiresReview": true,
+  "sha256": "3ee37404c43f5b481886a38e4ba7e287f076d01940b2fa511cf8afba4f5e4978"
+ },
+ {
+  "id": "IMG-PHY11-001300",
+  "questionId": "NEET-PHY11-001300",
+  "path": "assets/questions/IMG-PHY11-001300.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "projectile",
+  "requiresReview": true,
+  "sha256": "4c896f140e185bc9e3b993df90b864f2bf661f182ec4a5d10ae4f01c48e9ff4a"
+ },
+ {
+  "id": "IMG-PHY11-001301",
+  "questionId": "NEET-PHY11-001301",
+  "path": "assets/questions/IMG-PHY11-001301.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "projectile",
+  "requiresReview": true,
+  "sha256": "faada46344b87ed83b09d35f970b4dcd01b38c583a65f99d0ad62399781f1f9e"
+ },
+ {
+  "id": "IMG-PHY11-001302",
+  "questionId": "NEET-PHY11-001302",
+  "path": "assets/questions/IMG-PHY11-001302.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "projectile",
+  "requiresReview": true,
+  "sha256": "3ee37404c43f5b481886a38e4ba7e287f076d01940b2fa511cf8afba4f5e4978"
+ },
+ {
+  "id": "IMG-PHY11-001303",
+  "questionId": "NEET-PHY11-001303",
+  "path": "assets/questions/IMG-PHY11-001303.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "projectile",
+  "requiresReview": true,
+  "sha256": "d120020d85e71c8954a90caa414bc2af3a2284aa05543aa5a78c97a50d9c442b"
+ },
+ {
+  "id": "IMG-PHY11-001304",
+  "questionId": "NEET-PHY11-001304",
+  "path": "assets/questions/IMG-PHY11-001304.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "projectile",
+  "requiresReview": true,
+  "sha256": "4c896f140e185bc9e3b993df90b864f2bf661f182ec4a5d10ae4f01c48e9ff4a"
+ },
+ {
+  "id": "IMG-PHY11-001305",
+  "questionId": "NEET-PHY11-001305",
+  "path": "assets/questions/IMG-PHY11-001305.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "projectile",
+  "requiresReview": true,
+  "sha256": "4cb3e2f9ec01d648605aa99c9fb8663fa1132e454e0912387ba3b7c104f0b30d"
+ },
+ {
+  "id": "IMG-PHY11-001431",
+  "questionId": "NEET-PHY11-001431",
+  "path": "assets/questions/IMG-PHY11-001431.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "forces",
+  "requiresReview": true,
+  "sha256": "1b98830d047a8c7690e4244eb809863ae497979e43bfaa69af7ac287f0888caf"
+ },
+ {
+  "id": "IMG-PHY11-001432",
+  "questionId": "NEET-PHY11-001432",
+  "path": "assets/questions/IMG-PHY11-001432.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "forces",
+  "requiresReview": true,
+  "sha256": "8b84f772803d6849937d5a0fc1bb0e8b1a8af4c3407c3dfaf5a6496ac5fb7d14"
+ },
+ {
+  "id": "IMG-PHY11-001433",
+  "questionId": "NEET-PHY11-001433",
+  "path": "assets/questions/IMG-PHY11-001433.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "forces",
+  "requiresReview": true,
+  "sha256": "18811eb1fa7e8bc8afc173013de857c37bd1707b1f4e3be45670030599d1a9cf"
+ },
+ {
+  "id": "IMG-PHY11-001434",
+  "questionId": "NEET-PHY11-001434",
+  "path": "assets/questions/IMG-PHY11-001434.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "forces",
+  "requiresReview": true,
+  "sha256": "a35194b0ff6229a9f82667034371df23efa007f9d6e5a82b532b989474864e4d"
+ },
+ {
+  "id": "IMG-PHY11-001435",
+  "questionId": "NEET-PHY11-001435",
+  "path": "assets/questions/IMG-PHY11-001435.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "forces",
+  "requiresReview": true,
+  "sha256": "55808daafe9436e3c15ff865bafa2110cfc8ec28afff16722d33722e85f52e6a"
+ },
+ {
+  "id": "IMG-PHY11-001436",
+  "questionId": "NEET-PHY11-001436",
+  "path": "assets/questions/IMG-PHY11-001436.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "forces",
+  "requiresReview": true,
+  "sha256": "34021796ed75394df526b392019c698b698c6c532dc3ebe62ee98e2c9b928ab8"
+ },
+ {
+  "id": "IMG-PHY11-001437",
+  "questionId": "NEET-PHY11-001437",
+  "path": "assets/questions/IMG-PHY11-001437.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "forces",
+  "requiresReview": true,
+  "sha256": "7242e72b16ff5cdd8d7db4bfc3caf68ee2abfbb6ba403903d76be824de93bfb8"
+ },
+ {
+  "id": "IMG-PHY11-001438",
+  "questionId": "NEET-PHY11-001438",
+  "path": "assets/questions/IMG-PHY11-001438.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "forces",
+  "requiresReview": true,
+  "sha256": "c221bffac8933c0ebabfabbbf3cc31e10370b57cba1c6e6c1684521955710539"
+ },
+ {
+  "id": "IMG-PHY11-001439",
+  "questionId": "NEET-PHY11-001439",
+  "path": "assets/questions/IMG-PHY11-001439.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "forces",
+  "requiresReview": true,
+  "sha256": "55808daafe9436e3c15ff865bafa2110cfc8ec28afff16722d33722e85f52e6a"
+ },
+ {
+  "id": "IMG-PHY11-001440",
+  "questionId": "NEET-PHY11-001440",
+  "path": "assets/questions/IMG-PHY11-001440.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "forces",
+  "requiresReview": true,
+  "sha256": "73c8f569d19369722402f1d6549042b9fbf292a41c21223c6a8fd0edef2a1dda"
+ },
+ {
+  "id": "IMG-PHY11-001441",
+  "questionId": "NEET-PHY11-001441",
+  "path": "assets/questions/IMG-PHY11-001441.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "forces",
+  "requiresReview": true,
+  "sha256": "abf907cb4243686f4abefbea65dbc4883616533d7052a2daa62502e6754aaf68"
+ },
+ {
+  "id": "IMG-PHY11-001442",
+  "questionId": "NEET-PHY11-001442",
+  "path": "assets/questions/IMG-PHY11-001442.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "forces",
+  "requiresReview": true,
+  "sha256": "32751d959af9fe820f366aa6faa47a57fefd7a3e6d2e41a9809715a38278d374"
+ },
+ {
+  "id": "IMG-PHY11-001443",
+  "questionId": "NEET-PHY11-001443",
+  "path": "assets/questions/IMG-PHY11-001443.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "forces",
+  "requiresReview": true,
+  "sha256": "525a6a36ad4e1dc992d7a2c37561ca56aa2c983d276eb1bc2eceb06e0899e28f"
+ },
+ {
+  "id": "IMG-PHY11-001444",
+  "questionId": "NEET-PHY11-001444",
+  "path": "assets/questions/IMG-PHY11-001444.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "forces",
+  "requiresReview": true,
+  "sha256": "3b0fa6630281edd30f97235cd078312943b7113270ebd8f33409a256cca16846"
+ },
+ {
+  "id": "IMG-PHY11-001445",
+  "questionId": "NEET-PHY11-001445",
+  "path": "assets/questions/IMG-PHY11-001445.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "forces",
+  "requiresReview": true,
+  "sha256": "8682e7bf68334af70f774848929eadbdd142aee96c24976986ab3215d9f0cad4"
+ },
+ {
+  "id": "IMG-PHY11-001446",
+  "questionId": "NEET-PHY11-001446",
+  "path": "assets/questions/IMG-PHY11-001446.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "forces",
+  "requiresReview": true,
+  "sha256": "9eac107566a60f79117a8e03a91110b84a5d07986c431c6ccfc36c526eead187"
+ },
+ {
+  "id": "IMG-PHY11-001447",
+  "questionId": "NEET-PHY11-001447",
+  "path": "assets/questions/IMG-PHY11-001447.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "forces",
+  "requiresReview": true,
+  "sha256": "f168532ea6e5118e7f2f98d9a35711b980d1032bb290155e0bffecf19e72ca1e"
+ },
+ {
+  "id": "IMG-PHY11-001448",
+  "questionId": "NEET-PHY11-001448",
+  "path": "assets/questions/IMG-PHY11-001448.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "forces",
+  "requiresReview": true,
+  "sha256": "ea5a0491b88901cae07c1bf1631671f0bbe4437e18239c3a9dccc56963568186"
+ },
+ {
+  "id": "IMG-PHY11-001449",
+  "questionId": "NEET-PHY11-001449",
+  "path": "assets/questions/IMG-PHY11-001449.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "forces",
+  "requiresReview": true,
+  "sha256": "a099add60dd2cd29be8b825399cd1154cf3882519e5a09ae4bdaccd61d3f3d8c"
+ },
+ {
+  "id": "IMG-PHY11-001450",
+  "questionId": "NEET-PHY11-001450",
+  "path": "assets/questions/IMG-PHY11-001450.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "forces",
+  "requiresReview": true,
+  "sha256": "0bb0ecb11c7f0113c87bf9b24576c131271b37a4800239b4bcf0d170d3cf23be"
+ },
+ {
+  "id": "IMG-PHY11-001451",
+  "questionId": "NEET-PHY11-001451",
+  "path": "assets/questions/IMG-PHY11-001451.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "forces",
+  "requiresReview": true,
+  "sha256": "41d71e5f872325ec460a4f84154de95ec00ed8354831e3f720202b039bd9ca5e"
+ },
+ {
+  "id": "IMG-PHY11-001452",
+  "questionId": "NEET-PHY11-001452",
+  "path": "assets/questions/IMG-PHY11-001452.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "forces",
+  "requiresReview": true,
+  "sha256": "5897fe7324a1b8f9bc45de732654bf24a70461ff99153ee2406f5600d5c7d1c4"
+ },
+ {
+  "id": "IMG-PHY11-001453",
+  "questionId": "NEET-PHY11-001453",
+  "path": "assets/questions/IMG-PHY11-001453.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "forces",
+  "requiresReview": true,
+  "sha256": "9c033ee55abe9a5bbedaf92185804464055d0fa9b5e236a1677ee29d6c5ee86b"
+ },
+ {
+  "id": "IMG-PHY11-001454",
+  "questionId": "NEET-PHY11-001454",
+  "path": "assets/questions/IMG-PHY11-001454.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "forces",
+  "requiresReview": true,
+  "sha256": "4bde0e18b84e9173c9a7e1c4d358d57bd64c582fb77fb0d365cc2beea7a65790"
+ },
+ {
+  "id": "IMG-PHY11-001455",
+  "questionId": "NEET-PHY11-001455",
+  "path": "assets/questions/IMG-PHY11-001455.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "forces",
+  "requiresReview": true,
+  "sha256": "3c401dd41f9baf393239c89090b52b6f4099b7c8f67a0fa0c599aa50ba5c679e"
+ },
+ {
+  "id": "IMG-PHY11-001506",
+  "questionId": "NEET-PHY11-001506",
+  "path": "assets/questions/IMG-PHY11-001506.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "70ab348839fe5f75aa4273a29bbdca46e8a7e172db197fa6554f0cfaa51e43da"
+ },
+ {
+  "id": "IMG-PHY11-001507",
+  "questionId": "NEET-PHY11-001507",
+  "path": "assets/questions/IMG-PHY11-001507.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "3ab7569c1214ba759891ec34701f609a49233f6150dee0cf2b4de64e9ba04603"
+ },
+ {
+  "id": "IMG-PHY11-001508",
+  "questionId": "NEET-PHY11-001508",
+  "path": "assets/questions/IMG-PHY11-001508.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "8729969477eef2585f4864de7d9e4492493989836bb99fce1c668804ea64e948"
+ },
+ {
+  "id": "IMG-PHY11-001509",
+  "questionId": "NEET-PHY11-001509",
+  "path": "assets/questions/IMG-PHY11-001509.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "956bf5ff3d0e27a7dda78250bc15bddb2de9aeab6c7e4ad8b19e04ffa7462b6f"
+ },
+ {
+  "id": "IMG-PHY11-001510",
+  "questionId": "NEET-PHY11-001510",
+  "path": "assets/questions/IMG-PHY11-001510.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "548fcd6d9e767c3b1ba38c87cfa222f84a80246d971218eed897a3745188cd2f"
+ },
+ {
+  "id": "IMG-PHY11-001511",
+  "questionId": "NEET-PHY11-001511",
+  "path": "assets/questions/IMG-PHY11-001511.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "deb6143ce2cd5ffbf670af50b60cac4b3d8ffd8e303c161ee29146b82931e038"
+ },
+ {
+  "id": "IMG-PHY11-001512",
+  "questionId": "NEET-PHY11-001512",
+  "path": "assets/questions/IMG-PHY11-001512.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "e5aa56d34aa95afc6d3e63a708d1a9645f5f6eee910c5cd1278891fd3b46598e"
+ },
+ {
+  "id": "IMG-PHY11-001513",
+  "questionId": "NEET-PHY11-001513",
+  "path": "assets/questions/IMG-PHY11-001513.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "6c83bf82396502b1971b66f41366bec7ab6ef3e67e40bcaa811c0fe039665d9a"
+ },
+ {
+  "id": "IMG-PHY11-001514",
+  "questionId": "NEET-PHY11-001514",
+  "path": "assets/questions/IMG-PHY11-001514.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "73db5a31c5d239cb56a46faef60ac9f002bb1551c6eebd90ac6e230a461c57d5"
+ },
+ {
+  "id": "IMG-PHY11-001515",
+  "questionId": "NEET-PHY11-001515",
+  "path": "assets/questions/IMG-PHY11-001515.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "2caa31b84ace3f952af2071100a3a072d384cbfb9d70112e812304ecf661fe67"
+ },
+ {
+  "id": "IMG-PHY11-001516",
+  "questionId": "NEET-PHY11-001516",
+  "path": "assets/questions/IMG-PHY11-001516.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "c0cf27328a9ff7f311cec34b1f3de644e0f0ba629f0767a98c9aa909e28171eb"
+ },
+ {
+  "id": "IMG-PHY11-001517",
+  "questionId": "NEET-PHY11-001517",
+  "path": "assets/questions/IMG-PHY11-001517.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "c4aaeead606f32976ca6ae1a3bf3449b864fc2a5035a529d44159c2f44488baf"
+ },
+ {
+  "id": "IMG-PHY11-001518",
+  "questionId": "NEET-PHY11-001518",
+  "path": "assets/questions/IMG-PHY11-001518.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "c6d6e8eeaf357f49233d25800f3b19ce148dce693134d1216282a3711352d454"
+ },
+ {
+  "id": "IMG-PHY11-001519",
+  "questionId": "NEET-PHY11-001519",
+  "path": "assets/questions/IMG-PHY11-001519.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "2d74403c79d56b1b732a9e98d1cfb0ebf1d3389aa96103e0a8014af57535a6e0"
+ },
+ {
+  "id": "IMG-PHY11-001520",
+  "questionId": "NEET-PHY11-001520",
+  "path": "assets/questions/IMG-PHY11-001520.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "6cea63b2efdad2dcb2f48ed1ece93a6586fa55c1d5b4559a4b476caef87b3b44"
+ },
+ {
+  "id": "IMG-PHY11-001521",
+  "questionId": "NEET-PHY11-001521",
+  "path": "assets/questions/IMG-PHY11-001521.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "d541d2304eafabd988d2213bfaa5b15c204ce2d2bb7c98facf84cd79e2cd6358"
+ },
+ {
+  "id": "IMG-PHY11-001522",
+  "questionId": "NEET-PHY11-001522",
+  "path": "assets/questions/IMG-PHY11-001522.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "1796127b88d70665e9144300dec890d1836b070d8a74efdb180ecce22454ab21"
+ },
+ {
+  "id": "IMG-PHY11-001523",
+  "questionId": "NEET-PHY11-001523",
+  "path": "assets/questions/IMG-PHY11-001523.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "08e416c74c511bdc30fedd66e989d49bd667773b62d1ba67bd7c98f2793f6682"
+ },
+ {
+  "id": "IMG-PHY11-001524",
+  "questionId": "NEET-PHY11-001524",
+  "path": "assets/questions/IMG-PHY11-001524.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "fa0a26be3da7963386338e614d9c0c3f85026dc8e09197109305738c19c903d5"
+ },
+ {
+  "id": "IMG-PHY11-001525",
+  "questionId": "NEET-PHY11-001525",
+  "path": "assets/questions/IMG-PHY11-001525.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "8b9fdd5aa0ca19666ae63c4659cc69ce2aa98ae0b10b3413a9537a4584661972"
+ },
+ {
+  "id": "IMG-PHY11-001526",
+  "questionId": "NEET-PHY11-001526",
+  "path": "assets/questions/IMG-PHY11-001526.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "83a6021b681c955ea30150c5d9b4479026ae0eb8bd6dc03dc84f5dbc490681cd"
+ },
+ {
+  "id": "IMG-PHY11-001527",
+  "questionId": "NEET-PHY11-001527",
+  "path": "assets/questions/IMG-PHY11-001527.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "f1a0b0e7702259103827680a80ba632de52e17fd77d3b9452d65bd044050e834"
+ },
+ {
+  "id": "IMG-PHY11-001528",
+  "questionId": "NEET-PHY11-001528",
+  "path": "assets/questions/IMG-PHY11-001528.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "ec2c89ab9d5466d0afddfe3a0e8f9d8c2be1a2a23d8cde229b422f93d479dfbf"
+ },
+ {
+  "id": "IMG-PHY11-001529",
+  "questionId": "NEET-PHY11-001529",
+  "path": "assets/questions/IMG-PHY11-001529.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "802eff16de737cfbae4b7e228eb536b54ea026c050cb667e89958ade98ddf308"
+ },
+ {
+  "id": "IMG-PHY11-001530",
+  "questionId": "NEET-PHY11-001530",
+  "path": "assets/questions/IMG-PHY11-001530.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "6a330ab23b83d5e10c77f19a60b2e9d41684872de3c73c34a3130bb6a14f4b83"
+ },
+ {
+  "id": "IMG-PHY11-001531",
+  "questionId": "NEET-PHY11-001531",
+  "path": "assets/questions/IMG-PHY11-001531.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "512aa6aef9e1be5efb9fe536067bf57877683d0f36d804c6c223b5b691a6d808"
+ },
+ {
+  "id": "IMG-PHY11-001532",
+  "questionId": "NEET-PHY11-001532",
+  "path": "assets/questions/IMG-PHY11-001532.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "937aebf3496fcfb7076105842efc89ee59a7e35a10131aaabf16d95bc3316600"
+ },
+ {
+  "id": "IMG-PHY11-001533",
+  "questionId": "NEET-PHY11-001533",
+  "path": "assets/questions/IMG-PHY11-001533.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "85d4fe39db5242d330cdc3788a296e67ceca9ddc33324d92769c43c42d1c6b5d"
+ },
+ {
+  "id": "IMG-PHY11-001534",
+  "questionId": "NEET-PHY11-001534",
+  "path": "assets/questions/IMG-PHY11-001534.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "f9c48dc4f96585f404d53c350c8fe51c62078add3704fac0679f15def8204e03"
+ },
+ {
+  "id": "IMG-PHY11-001535",
+  "questionId": "NEET-PHY11-001535",
+  "path": "assets/questions/IMG-PHY11-001535.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "96b3abc79a914d4b8f87cfbe8b481bad76e719449efd02e728cd6542965d1fc7"
+ },
+ {
+  "id": "IMG-PHY11-001536",
+  "questionId": "NEET-PHY11-001536",
+  "path": "assets/questions/IMG-PHY11-001536.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "4e23d367036f9a0c5232172ccc9ad5db367cd6a46a5a0d25036866e6a4c48837"
+ },
+ {
+  "id": "IMG-PHY11-001537",
+  "questionId": "NEET-PHY11-001537",
+  "path": "assets/questions/IMG-PHY11-001537.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "84f35b6e0078263d5c5dbb7f053ad0b74a7df422d41ffaae2c32a156dee8dda5"
+ },
+ {
+  "id": "IMG-PHY11-001538",
+  "questionId": "NEET-PHY11-001538",
+  "path": "assets/questions/IMG-PHY11-001538.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "f472d4f32335dc3e657fe57515f9b7c81415d3ba04a00f4704e9c3dbcf42dbe6"
+ },
+ {
+  "id": "IMG-PHY11-001539",
+  "questionId": "NEET-PHY11-001539",
+  "path": "assets/questions/IMG-PHY11-001539.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "4684f8ff43a0a0a0f59e4c44a7e3a583eaf8f91763bb6d1a270bec4cd8f66177"
+ },
+ {
+  "id": "IMG-PHY11-001540",
+  "questionId": "NEET-PHY11-001540",
+  "path": "assets/questions/IMG-PHY11-001540.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "2952ffed76569cbab3f4fa18aab424c16e04c009d8908d4aafa1cc35b0510731"
+ },
+ {
+  "id": "IMG-PHY11-001541",
+  "questionId": "NEET-PHY11-001541",
+  "path": "assets/questions/IMG-PHY11-001541.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "9fcd7aacde4ae78656371073a21945eafd7ef112079b3ec363d40c9528b97a25"
+ },
+ {
+  "id": "IMG-PHY11-001542",
+  "questionId": "NEET-PHY11-001542",
+  "path": "assets/questions/IMG-PHY11-001542.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "05ffe790540d7303d04b33056207ffbb30cb8eca3f9e9919b6ffdab8b150d8f1"
+ },
+ {
+  "id": "IMG-PHY11-001543",
+  "questionId": "NEET-PHY11-001543",
+  "path": "assets/questions/IMG-PHY11-001543.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "0ea7d295480096620c3b85ab19ac68740dc7672190d18f29276805d1b34fe3ba"
+ },
+ {
+  "id": "IMG-PHY11-001544",
+  "questionId": "NEET-PHY11-001544",
+  "path": "assets/questions/IMG-PHY11-001544.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "b5604f1eb06360423d067f1609b218c3e60cd3e3c56a024430c0d383d5c9b693"
+ },
+ {
+  "id": "IMG-PHY11-001545",
+  "questionId": "NEET-PHY11-001545",
+  "path": "assets/questions/IMG-PHY11-001545.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "e46d04fc04ed4eff04cf22dfdd9f95212a84d464d7abed08c45ee2c11045db22"
+ },
+ {
+  "id": "IMG-PHY11-001546",
+  "questionId": "NEET-PHY11-001546",
+  "path": "assets/questions/IMG-PHY11-001546.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "781d6285245fff87fc6c47c7ad62c6535e0789287e997ee979adfed04e14e222"
+ },
+ {
+  "id": "IMG-PHY11-001547",
+  "questionId": "NEET-PHY11-001547",
+  "path": "assets/questions/IMG-PHY11-001547.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "b32414c78b855da07cfd2f9ba695ef58824cbf873e1b9a0ea8c655f55259b1a2"
+ },
+ {
+  "id": "IMG-PHY11-001548",
+  "questionId": "NEET-PHY11-001548",
+  "path": "assets/questions/IMG-PHY11-001548.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "6ff4edc270589b306e78dc1c1a95d15ee90714aa9563682e0b36689a0ab7ac0a"
+ },
+ {
+  "id": "IMG-PHY11-001549",
+  "questionId": "NEET-PHY11-001549",
+  "path": "assets/questions/IMG-PHY11-001549.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "549d2632a137a9c729934df2d5831ec06bf4d9eb62f2dee3397a427d9285563d"
+ },
+ {
+  "id": "IMG-PHY11-001550",
+  "questionId": "NEET-PHY11-001550",
+  "path": "assets/questions/IMG-PHY11-001550.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "d36f222fc8a9580605c249a980cd65f79a4fae0c67cbc80b1348ff68b1189d0c"
+ },
+ {
+  "id": "IMG-PHY11-001551",
+  "questionId": "NEET-PHY11-001551",
+  "path": "assets/questions/IMG-PHY11-001551.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "e8911ab2735275c1a68b0ea777b0b9c9efdc598772ef7fbc6c2d5422f3574e4e"
+ },
+ {
+  "id": "IMG-PHY11-001552",
+  "questionId": "NEET-PHY11-001552",
+  "path": "assets/questions/IMG-PHY11-001552.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "249b285ec6cb4dbacedd16ccd2eb92d28f8d51fbe7cc8c3ddc0ce8aa806650ad"
+ },
+ {
+  "id": "IMG-PHY11-001553",
+  "questionId": "NEET-PHY11-001553",
+  "path": "assets/questions/IMG-PHY11-001553.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "da219a3a46d4bedfed09843c0b325b77323afeb3a1ba9340fad99a1e451bdf61"
+ },
+ {
+  "id": "IMG-PHY11-001554",
+  "questionId": "NEET-PHY11-001554",
+  "path": "assets/questions/IMG-PHY11-001554.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "da3974413635b622daa561a853653021826cc1254fae7ba9ca0ac0455e8bc5e7"
+ },
+ {
+  "id": "IMG-PHY11-001555",
+  "questionId": "NEET-PHY11-001555",
+  "path": "assets/questions/IMG-PHY11-001555.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "9e52566114a75911d00e8ad98fe0baf96330c3d2b665fc7d2c664a7431d399f6"
+ },
+ {
+  "id": "IMG-PHY11-001981",
+  "questionId": "NEET-PHY11-001981",
+  "path": "assets/questions/IMG-PHY11-001981.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "197be75f3bd1dea967d815445d7045e81a13d907cae06ebdfa2197b03a1adf66"
+ },
+ {
+  "id": "IMG-PHY11-001982",
+  "questionId": "NEET-PHY11-001982",
+  "path": "assets/questions/IMG-PHY11-001982.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "877eb82e05947ff78abe7d47eb744e381b416a81c8c01023ec9e7df109872355"
+ },
+ {
+  "id": "IMG-PHY11-001983",
+  "questionId": "NEET-PHY11-001983",
+  "path": "assets/questions/IMG-PHY11-001983.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "53681d07c6cf789f6277eef5bc8762e344bb009ff31f49e5dd204aa49c7dee36"
+ },
+ {
+  "id": "IMG-PHY11-001984",
+  "questionId": "NEET-PHY11-001984",
+  "path": "assets/questions/IMG-PHY11-001984.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "a266f8e02b0a55d2b63fd751620b15ccf9b879ad873059700355ec11439a11fb"
+ },
+ {
+  "id": "IMG-PHY11-001985",
+  "questionId": "NEET-PHY11-001985",
+  "path": "assets/questions/IMG-PHY11-001985.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "8b12dd2db59cb910a128155d51327890aecd88bcb5918a0e6c1c2cbf8da8effc"
+ },
+ {
+  "id": "IMG-PHY11-001986",
+  "questionId": "NEET-PHY11-001986",
+  "path": "assets/questions/IMG-PHY11-001986.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "cc8bf0ee1bd0b5a6a6209ba5c0bcbd06aeee732fcc080c975d54d17fc89b56f6"
+ },
+ {
+  "id": "IMG-PHY11-001987",
+  "questionId": "NEET-PHY11-001987",
+  "path": "assets/questions/IMG-PHY11-001987.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "2ce70b9bec1e8e0160d494b47a4d1f843994930bece9dc16525db588da887dd3"
+ },
+ {
+  "id": "IMG-PHY11-001988",
+  "questionId": "NEET-PHY11-001988",
+  "path": "assets/questions/IMG-PHY11-001988.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "a47e418caa35ea1bf0790bd8411825774916c682e7b441423ff693c694f56aa2"
+ },
+ {
+  "id": "IMG-PHY11-001989",
+  "questionId": "NEET-PHY11-001989",
+  "path": "assets/questions/IMG-PHY11-001989.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "197be75f3bd1dea967d815445d7045e81a13d907cae06ebdfa2197b03a1adf66"
+ },
+ {
+  "id": "IMG-PHY11-001990",
+  "questionId": "NEET-PHY11-001990",
+  "path": "assets/questions/IMG-PHY11-001990.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "acb31d7fdf140d84d9b7c3b36eb6ae9d7dc8b5dd81d5d7157c59c13a8eae4602"
+ },
+ {
+  "id": "IMG-PHY11-001991",
+  "questionId": "NEET-PHY11-001991",
+  "path": "assets/questions/IMG-PHY11-001991.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "a8052116425b1695f5f07248710068b6020f836368ad28caa2b4cde6006579be"
+ },
+ {
+  "id": "IMG-PHY11-001992",
+  "questionId": "NEET-PHY11-001992",
+  "path": "assets/questions/IMG-PHY11-001992.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "668f3b0d9728e836ea281ab02116c3a07d7a25581fcd00b916562a6574e2b0b9"
+ },
+ {
+  "id": "IMG-PHY11-001993",
+  "questionId": "NEET-PHY11-001993",
+  "path": "assets/questions/IMG-PHY11-001993.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "8366a47f5b5ffacef28e71e1f106d3a456a2ae5499e80f56dbf2a222dfba9caf"
+ },
+ {
+  "id": "IMG-PHY11-001994",
+  "questionId": "NEET-PHY11-001994",
+  "path": "assets/questions/IMG-PHY11-001994.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "09b4a260f7543209c46191620d817d605d8c2b1917d721c2caacb1279bd72517"
+ },
+ {
+  "id": "IMG-PHY11-001995",
+  "questionId": "NEET-PHY11-001995",
+  "path": "assets/questions/IMG-PHY11-001995.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "3ad57bdbda8cd2b1a209bd428edbb0d86e0834ffa4872efe5238543550427b6f"
+ },
+ {
+  "id": "IMG-PHY11-001996",
+  "questionId": "NEET-PHY11-001996",
+  "path": "assets/questions/IMG-PHY11-001996.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "82646d46b409757cbd898953c4ebda702cee527ed3caac17b3cd4a2242cf2b50"
+ },
+ {
+  "id": "IMG-PHY11-001997",
+  "questionId": "NEET-PHY11-001997",
+  "path": "assets/questions/IMG-PHY11-001997.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "cc8bf0ee1bd0b5a6a6209ba5c0bcbd06aeee732fcc080c975d54d17fc89b56f6"
+ },
+ {
+  "id": "IMG-PHY11-001998",
+  "questionId": "NEET-PHY11-001998",
+  "path": "assets/questions/IMG-PHY11-001998.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "7491805013304cac3fd6a58df6e213b4ed2f7344e16b1303d644f06078cf36db"
+ },
+ {
+  "id": "IMG-PHY11-001999",
+  "questionId": "NEET-PHY11-001999",
+  "path": "assets/questions/IMG-PHY11-001999.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "a3ccb19c063fc4d600a9f4655fb73d925d567cf4052f758998a9c8ff30836e80"
+ },
+ {
+  "id": "IMG-PHY11-002000",
+  "questionId": "NEET-PHY11-002000",
+  "path": "assets/questions/IMG-PHY11-002000.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "28a9f7003a3b4614863dd54e68691d08cf0ad2bfd2454bc17c587f84001331d5"
+ },
+ {
+  "id": "IMG-PHY11-002001",
+  "questionId": "NEET-PHY11-002001",
+  "path": "assets/questions/IMG-PHY11-002001.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "602e92d5ec5df580945a8a1e0c51b66cecf0ee8ab83be27386ef1a5be3c41d71"
+ },
+ {
+  "id": "IMG-PHY11-002002",
+  "questionId": "NEET-PHY11-002002",
+  "path": "assets/questions/IMG-PHY11-002002.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "a85e2c9a56762f9f2f725bdbbc4691d9b651799103bc16ffac2810a74c23024d"
+ },
+ {
+  "id": "IMG-PHY11-002003",
+  "questionId": "NEET-PHY11-002003",
+  "path": "assets/questions/IMG-PHY11-002003.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "17de46e65672ddba6f9c6943eb9dfd3c4703e780b413af94cd6de92202ab9443"
+ },
+ {
+  "id": "IMG-PHY11-002004",
+  "questionId": "NEET-PHY11-002004",
+  "path": "assets/questions/IMG-PHY11-002004.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "a4dc01e11b31dffff676e406a81423118e483bb00a0ff545979f19ba4dfbe01d"
+ },
+ {
+  "id": "IMG-PHY11-002005",
+  "questionId": "NEET-PHY11-002005",
+  "path": "assets/questions/IMG-PHY11-002005.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "04b7a2ff8a2a554190e8ff52e72812d3c23e37833b7e17d1b07d0f399cca07df"
+ },
+ {
+  "id": "IMG-PHY11-002006",
+  "questionId": "NEET-PHY11-002006",
+  "path": "assets/questions/IMG-PHY11-002006.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "8603f8524fe470ba800fcb92f1b7c2568b759c2c62775d5d9728a80ffeced203"
+ },
+ {
+  "id": "IMG-PHY11-002007",
+  "questionId": "NEET-PHY11-002007",
+  "path": "assets/questions/IMG-PHY11-002007.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "56800a6301b6d002c0631a75356d10bce8cdbbb0b8e5f3d2f4e0c75483f58b51"
+ },
+ {
+  "id": "IMG-PHY11-002008",
+  "questionId": "NEET-PHY11-002008",
+  "path": "assets/questions/IMG-PHY11-002008.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "f87a1acced5c3e45641d1608e3d3ce902e91364a93771ed616cebdc224896ed3"
+ },
+ {
+  "id": "IMG-PHY11-002009",
+  "questionId": "NEET-PHY11-002009",
+  "path": "assets/questions/IMG-PHY11-002009.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "9bf5652e7bd407f6e6a0248ad38c06ff47d0c154ca2629e9bfbe593e5ba95ea0"
+ },
+ {
+  "id": "IMG-PHY11-002010",
+  "questionId": "NEET-PHY11-002010",
+  "path": "assets/questions/IMG-PHY11-002010.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "eabfd29780872cea78034e3c945e6560282a6a711a6709bcc3c5476d174ffa2f"
+ },
+ {
+  "id": "IMG-PHY11-002011",
+  "questionId": "NEET-PHY11-002011",
+  "path": "assets/questions/IMG-PHY11-002011.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "3460cb72c434cb4e5f3841d3a7f6c4584fc35304aaf292f9d6ef31753d2b5bda"
+ },
+ {
+  "id": "IMG-PHY11-002012",
+  "questionId": "NEET-PHY11-002012",
+  "path": "assets/questions/IMG-PHY11-002012.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "8c8c4a1a155f9765cacf2afd9dc28eb3bf5e9664be5cfaa2ab6f435bf4df96e6"
+ },
+ {
+  "id": "IMG-PHY11-002013",
+  "questionId": "NEET-PHY11-002013",
+  "path": "assets/questions/IMG-PHY11-002013.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "cef0267ee9049220e97c52f5828b852335f80af2babe3f9a83ba3e73e9c619de"
+ },
+ {
+  "id": "IMG-PHY11-002014",
+  "questionId": "NEET-PHY11-002014",
+  "path": "assets/questions/IMG-PHY11-002014.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "839ad855687bd8cd7c1f1047a116534a498ff1ba7930be7c184e3bec0d9e2add"
+ },
+ {
+  "id": "IMG-PHY11-002015",
+  "questionId": "NEET-PHY11-002015",
+  "path": "assets/questions/IMG-PHY11-002015.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "ed08082e0364288e458d1a2c48096eaae3b6942a0e05f7267f4ceccd9c246a58"
+ },
+ {
+  "id": "IMG-PHY11-002016",
+  "questionId": "NEET-PHY11-002016",
+  "path": "assets/questions/IMG-PHY11-002016.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "e6256caead3c12873712acabb28c773cc36300870c89ccfd1b1a18bd5d52df35"
+ },
+ {
+  "id": "IMG-PHY11-002017",
+  "questionId": "NEET-PHY11-002017",
+  "path": "assets/questions/IMG-PHY11-002017.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "d8e7212935732dd2408bcbe5fcdfa32615ad490d8223b7fcf991e0dac506b131"
+ },
+ {
+  "id": "IMG-PHY11-002018",
+  "questionId": "NEET-PHY11-002018",
+  "path": "assets/questions/IMG-PHY11-002018.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "c0820c31a47aa192b1adcc2bacd07ed5bfb72eed1a51c6fe1e932f6de52c20b5"
+ },
+ {
+  "id": "IMG-PHY11-002019",
+  "questionId": "NEET-PHY11-002019",
+  "path": "assets/questions/IMG-PHY11-002019.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "e195d8b3abe4fae0ff0836f24b92389250cc19f00962df87041cb1dc92a7979f"
+ },
+ {
+  "id": "IMG-PHY11-002020",
+  "questionId": "NEET-PHY11-002020",
+  "path": "assets/questions/IMG-PHY11-002020.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "4169e437fdeceba335a5a17b23927237fbcb4a12a67aa71e18f840f85c1fdaef"
+ },
+ {
+  "id": "IMG-PHY11-002021",
+  "questionId": "NEET-PHY11-002021",
+  "path": "assets/questions/IMG-PHY11-002021.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "4fb1aba4c75367ac8fa353630eec50e67f8613ff977bd1ff0770e011dd9a0bb8"
+ },
+ {
+  "id": "IMG-PHY11-002022",
+  "questionId": "NEET-PHY11-002022",
+  "path": "assets/questions/IMG-PHY11-002022.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "c736550c5d7701b831d9e7d0519a5204a99b1480f9811973a4e943ea72990d01"
+ },
+ {
+  "id": "IMG-PHY11-002023",
+  "questionId": "NEET-PHY11-002023",
+  "path": "assets/questions/IMG-PHY11-002023.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "97e97239082e41a06ad37bac27b179cb2538be323bb49b1fb4a24ff733d0ad21"
+ },
+ {
+  "id": "IMG-PHY11-002024",
+  "questionId": "NEET-PHY11-002024",
+  "path": "assets/questions/IMG-PHY11-002024.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "0fb8fb34826198713a8b49590bdffd7bc3bb1048faf06adf7bee1b695eaa9014"
+ },
+ {
+  "id": "IMG-PHY11-002025",
+  "questionId": "NEET-PHY11-002025",
+  "path": "assets/questions/IMG-PHY11-002025.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "3dc45e7ee43ac7e1391944afae9fcacba79c470e504fa289657a77177d11fdc2"
+ },
+ {
+  "id": "IMG-PHY11-002026",
+  "questionId": "NEET-PHY11-002026",
+  "path": "assets/questions/IMG-PHY11-002026.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "241f69fab6a38e2950294d4ddf1f69279126185a977aca29821597242cf188b7"
+ },
+ {
+  "id": "IMG-PHY11-002027",
+  "questionId": "NEET-PHY11-002027",
+  "path": "assets/questions/IMG-PHY11-002027.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "d5774db1973075750c889040fc5771d6e7318e1d0805d11cb715415855034a98"
+ },
+ {
+  "id": "IMG-PHY11-002028",
+  "questionId": "NEET-PHY11-002028",
+  "path": "assets/questions/IMG-PHY11-002028.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "5066e9c66ff00d6a36f30b26e184679e677c6a08e653943ccb8d55266711f4df"
+ },
+ {
+  "id": "IMG-PHY11-002029",
+  "questionId": "NEET-PHY11-002029",
+  "path": "assets/questions/IMG-PHY11-002029.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "aa135c0d6e6ec90791db13dca3cb49d50fd7d11d0e135e66546857eee4f9557f"
+ },
+ {
+  "id": "IMG-PHY11-002030",
+  "questionId": "NEET-PHY11-002030",
+  "path": "assets/questions/IMG-PHY11-002030.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "4762df60c3eb5c6f45bac538c7b247386b9bf5eaedb909c6e6da8b4aaccb8d27"
+ },
+ {
+  "id": "IMG-PHY11-002381",
+  "questionId": "NEET-PHY11-002381",
+  "path": "assets/questions/IMG-PHY11-002381.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "3d755d5152a07a747e3ad6704807292551bf05c90add0aa1e401e9d3f28a4b3e"
+ },
+ {
+  "id": "IMG-PHY11-002382",
+  "questionId": "NEET-PHY11-002382",
+  "path": "assets/questions/IMG-PHY11-002382.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "8537aa73b8fa487396baf48942a6ffda6d7068f2848842ceb1ac4688fba6b012"
+ },
+ {
+  "id": "IMG-PHY11-002383",
+  "questionId": "NEET-PHY11-002383",
+  "path": "assets/questions/IMG-PHY11-002383.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "4a0b432fabbbd0c9dbf7a48e1e80d76d1a25b32238cd050d8760098957e243f1"
+ },
+ {
+  "id": "IMG-PHY11-002384",
+  "questionId": "NEET-PHY11-002384",
+  "path": "assets/questions/IMG-PHY11-002384.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "3cdf8877b52a8d260d1b27881f24f1b49e290ae1fe076d28115420b21e143224"
+ },
+ {
+  "id": "IMG-PHY11-002385",
+  "questionId": "NEET-PHY11-002385",
+  "path": "assets/questions/IMG-PHY11-002385.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "3d5f392070d78bac38dd098f82651d18a796b6dad74f37dbb48b02934cd244bc"
+ },
+ {
+  "id": "IMG-PHY11-002386",
+  "questionId": "NEET-PHY11-002386",
+  "path": "assets/questions/IMG-PHY11-002386.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "b96e5e2634f3d6920b76ee221b45d9cf1585b968584b46f7c1e61bcce0a394af"
+ },
+ {
+  "id": "IMG-PHY11-002387",
+  "questionId": "NEET-PHY11-002387",
+  "path": "assets/questions/IMG-PHY11-002387.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "99dce0c34916b1ed054f75d4cfd4cf1c6d7179f50edabe54c0bd84ef08cb4f6b"
+ },
+ {
+  "id": "IMG-PHY11-002388",
+  "questionId": "NEET-PHY11-002388",
+  "path": "assets/questions/IMG-PHY11-002388.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "3cdf8877b52a8d260d1b27881f24f1b49e290ae1fe076d28115420b21e143224"
+ },
+ {
+  "id": "IMG-PHY11-002389",
+  "questionId": "NEET-PHY11-002389",
+  "path": "assets/questions/IMG-PHY11-002389.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "2f535d5dc1ed476655d26a380e57ecd96095f851bd97d79b408ced23aded6bba"
+ },
+ {
+  "id": "IMG-PHY11-002390",
+  "questionId": "NEET-PHY11-002390",
+  "path": "assets/questions/IMG-PHY11-002390.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "e8ff0be055bf9c70814623b525ff07cbf53ee2232a2010a2cd79edbaba06d203"
+ },
+ {
+  "id": "IMG-PHY11-002391",
+  "questionId": "NEET-PHY11-002391",
+  "path": "assets/questions/IMG-PHY11-002391.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "45ab4d0e752c1245e259515216adffaabaa823ea59169321bed9f91ac4bc1048"
+ },
+ {
+  "id": "IMG-PHY11-002392",
+  "questionId": "NEET-PHY11-002392",
+  "path": "assets/questions/IMG-PHY11-002392.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "881fab0085481c29ed055759d42c6b4dc5f0eabe691f2b4ffb7c2421cf294422"
+ },
+ {
+  "id": "IMG-PHY11-002393",
+  "questionId": "NEET-PHY11-002393",
+  "path": "assets/questions/IMG-PHY11-002393.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "d58714098b868745aed4543750f742703cb2ff1b4939454b29cecd77280ac4b2"
+ },
+ {
+  "id": "IMG-PHY11-002394",
+  "questionId": "NEET-PHY11-002394",
+  "path": "assets/questions/IMG-PHY11-002394.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "f0b528c2c40eeac6f3d949c918583a1400ec180abe961bd411f5dfcee495d7f5"
+ },
+ {
+  "id": "IMG-PHY11-002395",
+  "questionId": "NEET-PHY11-002395",
+  "path": "assets/questions/IMG-PHY11-002395.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "95b45978ef509f7658add0bd42fa746994de1845ffcb315adcf59be03ba228c9"
+ },
+ {
+  "id": "IMG-PHY11-002396",
+  "questionId": "NEET-PHY11-002396",
+  "path": "assets/questions/IMG-PHY11-002396.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "cb28ff0d0d2aaa57e50856d4edc8b5ec96ac26ecfee8bee614a778a778fdf228"
+ },
+ {
+  "id": "IMG-PHY11-002397",
+  "questionId": "NEET-PHY11-002397",
+  "path": "assets/questions/IMG-PHY11-002397.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "e8fafc936a3b4e5c90cf8626de268340841eebceae1873369c7d9a24e29fe4a2"
+ },
+ {
+  "id": "IMG-PHY11-002398",
+  "questionId": "NEET-PHY11-002398",
+  "path": "assets/questions/IMG-PHY11-002398.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "c150eb25e7c7735b1b25366a881a01bddd5c0ebf9fe171a34e7f9dc997d606e9"
+ },
+ {
+  "id": "IMG-PHY11-002399",
+  "questionId": "NEET-PHY11-002399",
+  "path": "assets/questions/IMG-PHY11-002399.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "eee76f2218bb8bbcb5adc4d3b17a994e68a979a976d04a698c16e848e593a343"
+ },
+ {
+  "id": "IMG-PHY11-002400",
+  "questionId": "NEET-PHY11-002400",
+  "path": "assets/questions/IMG-PHY11-002400.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "2720e81f4200c4a0454c33d8af7c8b1dbbae546cfaf227d1661f004c655d6d8f"
+ },
+ {
+  "id": "IMG-PHY11-002401",
+  "questionId": "NEET-PHY11-002401",
+  "path": "assets/questions/IMG-PHY11-002401.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "4986a53dde492bbce5dd4322e400a7707364adc8b5fbf5c529353a2f8eea46a0"
+ },
+ {
+  "id": "IMG-PHY11-002402",
+  "questionId": "NEET-PHY11-002402",
+  "path": "assets/questions/IMG-PHY11-002402.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "30134868b224126edab7205c2cbbfe1dcf787317ead0573b9c71d409cc703f8e"
+ },
+ {
+  "id": "IMG-PHY11-002403",
+  "questionId": "NEET-PHY11-002403",
+  "path": "assets/questions/IMG-PHY11-002403.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "71ec1a36303bbd8eb6eff5dfb5528dbaa71b646ae4208b2468e69d4ea7619454"
+ },
+ {
+  "id": "IMG-PHY11-002404",
+  "questionId": "NEET-PHY11-002404",
+  "path": "assets/questions/IMG-PHY11-002404.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "82d780e9e34c1806a803486293adae7a78c4816bf6e6f85b8f82991ae723233b"
+ },
+ {
+  "id": "IMG-PHY11-002405",
+  "questionId": "NEET-PHY11-002405",
+  "path": "assets/questions/IMG-PHY11-002405.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "3c4c608dcdae05a88d94bcab436dd9c4bf09c8d2f4db820af5009c513b7b6a29"
+ },
+ {
+  "id": "IMG-PHY11-002631",
+  "questionId": "NEET-PHY11-002631",
+  "path": "assets/questions/IMG-PHY11-002631.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "f9d902b6d3a4013b54466f5f804a20008ac2ab25a40375f342a3cdc435b0972d"
+ },
+ {
+  "id": "IMG-PHY11-002632",
+  "questionId": "NEET-PHY11-002632",
+  "path": "assets/questions/IMG-PHY11-002632.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "f64c7519d195e79537e678a1150b8b9c908433ba827eea60bc9fd7b1ae44f46e"
+ },
+ {
+  "id": "IMG-PHY11-002633",
+  "questionId": "NEET-PHY11-002633",
+  "path": "assets/questions/IMG-PHY11-002633.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "1427cc37fedecd283238b5a4d65b8c23b80a2a7044c8fc4cfd35b934a2816188"
+ },
+ {
+  "id": "IMG-PHY11-002634",
+  "questionId": "NEET-PHY11-002634",
+  "path": "assets/questions/IMG-PHY11-002634.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "19c4566fffde60340e42fdbcd809eeed9c05e8d5a3a1ea5328e6375d68431b96"
+ },
+ {
+  "id": "IMG-PHY11-002635",
+  "questionId": "NEET-PHY11-002635",
+  "path": "assets/questions/IMG-PHY11-002635.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "7a74e41aeebd29ea543329d938261661e7ecb93167608d7eb77ca4ae205a7c55"
+ },
+ {
+  "id": "IMG-PHY11-002636",
+  "questionId": "NEET-PHY11-002636",
+  "path": "assets/questions/IMG-PHY11-002636.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "5ac9a1bda469fa7f9fd8dd0c04f2cba6384667c0440aa5efa9f80a9d4a753bab"
+ },
+ {
+  "id": "IMG-PHY11-002637",
+  "questionId": "NEET-PHY11-002637",
+  "path": "assets/questions/IMG-PHY11-002637.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "475988be544c5ac818713c06ba4395d6e0a1c4c6881785c62fb468529b9a7fcd"
+ },
+ {
+  "id": "IMG-PHY11-002638",
+  "questionId": "NEET-PHY11-002638",
+  "path": "assets/questions/IMG-PHY11-002638.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "c953ddff79e3730702963861cf682cf74bc472c096508c3eaea7f67ff3324395"
+ },
+ {
+  "id": "IMG-PHY11-002639",
+  "questionId": "NEET-PHY11-002639",
+  "path": "assets/questions/IMG-PHY11-002639.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "1994690f18afbaacf725793bc69abf7ae2fa0e8bcfb5056d4e4b397142e6606c"
+ },
+ {
+  "id": "IMG-PHY11-002640",
+  "questionId": "NEET-PHY11-002640",
+  "path": "assets/questions/IMG-PHY11-002640.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "dce1bdb38e7e989219b08014b8b99d10c33bc881c1e1d972e818ccd56ef94daf"
+ },
+ {
+  "id": "IMG-PHY11-002641",
+  "questionId": "NEET-PHY11-002641",
+  "path": "assets/questions/IMG-PHY11-002641.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "19036ea42138e16c7cf30400e1299d14b8396c9819cde4243c56976c762bd258"
+ },
+ {
+  "id": "IMG-PHY11-002642",
+  "questionId": "NEET-PHY11-002642",
+  "path": "assets/questions/IMG-PHY11-002642.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "7ba128394a93a8b9ec6cc343dfb501ce80a42c5bae9be9dc37f5094eb34110fa"
+ },
+ {
+  "id": "IMG-PHY11-002643",
+  "questionId": "NEET-PHY11-002643",
+  "path": "assets/questions/IMG-PHY11-002643.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "039a05fb6afb2614856a45e4b320f101ac86f97be8e615e375ca5e835b16d55f"
+ },
+ {
+  "id": "IMG-PHY11-002644",
+  "questionId": "NEET-PHY11-002644",
+  "path": "assets/questions/IMG-PHY11-002644.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "90a719a655c1368368bcf7afca39cfc621215a6e9f3a158555eceb9e4177572d"
+ },
+ {
+  "id": "IMG-PHY11-002645",
+  "questionId": "NEET-PHY11-002645",
+  "path": "assets/questions/IMG-PHY11-002645.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "a8149ed82e6aa308c155d3ad21c65e24ef7c3fb582eedf4b8ce59b088c5edb37"
+ },
+ {
+  "id": "IMG-PHY11-002646",
+  "questionId": "NEET-PHY11-002646",
+  "path": "assets/questions/IMG-PHY11-002646.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "51269f0d1019d879a568306def9c614b046a4fb40920f74719ba42e6940ffbc2"
+ },
+ {
+  "id": "IMG-PHY11-002647",
+  "questionId": "NEET-PHY11-002647",
+  "path": "assets/questions/IMG-PHY11-002647.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "137cb15e649ad0bae938b13372b648fb838182501dfcdedb0602a2a5898a268e"
+ },
+ {
+  "id": "IMG-PHY11-002648",
+  "questionId": "NEET-PHY11-002648",
+  "path": "assets/questions/IMG-PHY11-002648.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "92d3dffd3bb4cdc7a4d8c50f29669823a4e937b748ac4aea8e1fa22780f46bab"
+ },
+ {
+  "id": "IMG-PHY11-002649",
+  "questionId": "NEET-PHY11-002649",
+  "path": "assets/questions/IMG-PHY11-002649.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "8a4171e609c51d55012f12b2b0914b3202a0b7c04a9ae17a656e0f76f395bad9"
+ },
+ {
+  "id": "IMG-PHY11-002650",
+  "questionId": "NEET-PHY11-002650",
+  "path": "assets/questions/IMG-PHY11-002650.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "d2ee631340153bbc819bf7f8cf76e992032316cb8870a123899775e79cb8518c"
+ },
+ {
+  "id": "IMG-PHY11-002651",
+  "questionId": "NEET-PHY11-002651",
+  "path": "assets/questions/IMG-PHY11-002651.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "32e89b6eefffe9822fe66a6c45ea9f7bf123487a90bdc6c7bb2ab8ab8338831b"
+ },
+ {
+  "id": "IMG-PHY11-002652",
+  "questionId": "NEET-PHY11-002652",
+  "path": "assets/questions/IMG-PHY11-002652.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "68625849581b5aca62f8fba85d2ed0e7bcedc36b951dfd994e947d43a8ebde3f"
+ },
+ {
+  "id": "IMG-PHY11-002653",
+  "questionId": "NEET-PHY11-002653",
+  "path": "assets/questions/IMG-PHY11-002653.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "442c2738d289ae1a14d72b030daa75372ebd77bfe0bfc2bde6730f1b9f0eef0b"
+ },
+ {
+  "id": "IMG-PHY11-002654",
+  "questionId": "NEET-PHY11-002654",
+  "path": "assets/questions/IMG-PHY11-002654.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "d7e0bfdae01407b68f0d68403ee2658b56a1ac8036cc92d2435d72df9b1ede45"
+ },
+ {
+  "id": "IMG-PHY11-002655",
+  "questionId": "NEET-PHY11-002655",
+  "path": "assets/questions/IMG-PHY11-002655.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "dce1bdb38e7e989219b08014b8b99d10c33bc881c1e1d972e818ccd56ef94daf"
+ },
+ {
+  "id": "IMG-PHY11-003056",
+  "questionId": "NEET-PHY11-003056",
+  "path": "assets/questions/IMG-PHY11-003056.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "ece0a7bb91fc27c5f81b355ca640a51f556c1d5fd59c48fcad6dbe098a07afe8"
+ },
+ {
+  "id": "IMG-PHY11-003057",
+  "questionId": "NEET-PHY11-003057",
+  "path": "assets/questions/IMG-PHY11-003057.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "1a750d2ebe3bd6c6095e6ccc2eb0646fd66a36ec07af6a322874c9da2ecbd9d5"
+ },
+ {
+  "id": "IMG-PHY11-003058",
+  "questionId": "NEET-PHY11-003058",
+  "path": "assets/questions/IMG-PHY11-003058.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "b3b9ec2a47eca3f35a758131667171cd5936ea62c7faefd14d3e531335b584bd"
+ },
+ {
+  "id": "IMG-PHY11-003059",
+  "questionId": "NEET-PHY11-003059",
+  "path": "assets/questions/IMG-PHY11-003059.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "e13d2283545ad4832b86d5a5ddf7b3b6033a7dfaaa9c4be5a2b5332e5044d4c5"
+ },
+ {
+  "id": "IMG-PHY11-003060",
+  "questionId": "NEET-PHY11-003060",
+  "path": "assets/questions/IMG-PHY11-003060.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "464803f777b7e5c3e27a5cab0d0ebfc6dc7315fd8597e6b850cce0e6f506d201"
+ },
+ {
+  "id": "IMG-PHY11-003061",
+  "questionId": "NEET-PHY11-003061",
+  "path": "assets/questions/IMG-PHY11-003061.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "1749e1c2f47e174edcd690ba1bd71e5e52b58c2b3a0da97605b8b8f2f418edd5"
+ },
+ {
+  "id": "IMG-PHY11-003062",
+  "questionId": "NEET-PHY11-003062",
+  "path": "assets/questions/IMG-PHY11-003062.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "1749e1c2f47e174edcd690ba1bd71e5e52b58c2b3a0da97605b8b8f2f418edd5"
+ },
+ {
+  "id": "IMG-PHY11-003063",
+  "questionId": "NEET-PHY11-003063",
+  "path": "assets/questions/IMG-PHY11-003063.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "738a148fa374d319c5bca61a391102cbc3ace8346e3a8867d9f2b913d8b79c45"
+ },
+ {
+  "id": "IMG-PHY11-003064",
+  "questionId": "NEET-PHY11-003064",
+  "path": "assets/questions/IMG-PHY11-003064.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "37ec170de39937c986bfdbf1373eb3cc4d19fe6debabdf0f16a8a9928b6f58a4"
+ },
+ {
+  "id": "IMG-PHY11-003065",
+  "questionId": "NEET-PHY11-003065",
+  "path": "assets/questions/IMG-PHY11-003065.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "c4dd3a767ef3cf60a5f0561f0bac21f2c3312d350cc3195e514c99c5948b6817"
+ },
+ {
+  "id": "IMG-PHY11-003066",
+  "questionId": "NEET-PHY11-003066",
+  "path": "assets/questions/IMG-PHY11-003066.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "26f499bc941b398ecf158ac534ed7d9ad3afcbb5d721c4bd6e8ca280da509b93"
+ },
+ {
+  "id": "IMG-PHY11-003067",
+  "questionId": "NEET-PHY11-003067",
+  "path": "assets/questions/IMG-PHY11-003067.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "c59c1d7504e5ce694b23b7e761887524ad28366defbb5f4530ac894ec8401e28"
+ },
+ {
+  "id": "IMG-PHY11-003068",
+  "questionId": "NEET-PHY11-003068",
+  "path": "assets/questions/IMG-PHY11-003068.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "3107c10ce0d303c85392ad4fc4235decdc318db7b1afa779dda621db0e43498a"
+ },
+ {
+  "id": "IMG-PHY11-003069",
+  "questionId": "NEET-PHY11-003069",
+  "path": "assets/questions/IMG-PHY11-003069.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "5b5f2a67c194736ae9d83871a14295adc3562556eb859e4a0c4c5c96b97a1724"
+ },
+ {
+  "id": "IMG-PHY11-003070",
+  "questionId": "NEET-PHY11-003070",
+  "path": "assets/questions/IMG-PHY11-003070.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "3609e892f764175a154337dfe2ed32a100ff797d81ce72f4e6a1a5029794b3f1"
+ },
+ {
+  "id": "IMG-PHY11-003071",
+  "questionId": "NEET-PHY11-003071",
+  "path": "assets/questions/IMG-PHY11-003071.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "b06663c308a4852aad0ce2c35c386ee7e49f379d692cbd93cee930e9fde5e6a3"
+ },
+ {
+  "id": "IMG-PHY11-003072",
+  "questionId": "NEET-PHY11-003072",
+  "path": "assets/questions/IMG-PHY11-003072.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "86021f49877d000cc5404ede242bab5ca4d236c92c8e6de5e891213a418fdde3"
+ },
+ {
+  "id": "IMG-PHY11-003073",
+  "questionId": "NEET-PHY11-003073",
+  "path": "assets/questions/IMG-PHY11-003073.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "37ec170de39937c986bfdbf1373eb3cc4d19fe6debabdf0f16a8a9928b6f58a4"
+ },
+ {
+  "id": "IMG-PHY11-003074",
+  "questionId": "NEET-PHY11-003074",
+  "path": "assets/questions/IMG-PHY11-003074.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "c5326ea84f347dcda50d547926c428141a193f231e8dde98b58113b65d824706"
+ },
+ {
+  "id": "IMG-PHY11-003075",
+  "questionId": "NEET-PHY11-003075",
+  "path": "assets/questions/IMG-PHY11-003075.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "fbd90fdccd72801028ae261b469b71075bc4bf8b5d4c2d9cb797bba2f7b71dad"
+ },
+ {
+  "id": "IMG-PHY11-003076",
+  "questionId": "NEET-PHY11-003076",
+  "path": "assets/questions/IMG-PHY11-003076.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "b06663c308a4852aad0ce2c35c386ee7e49f379d692cbd93cee930e9fde5e6a3"
+ },
+ {
+  "id": "IMG-PHY11-003077",
+  "questionId": "NEET-PHY11-003077",
+  "path": "assets/questions/IMG-PHY11-003077.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "a303353720f5eaf525904ac3c5ee45d466fe0901173ebbafe421e9f123fe43fc"
+ },
+ {
+  "id": "IMG-PHY11-003078",
+  "questionId": "NEET-PHY11-003078",
+  "path": "assets/questions/IMG-PHY11-003078.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "a5c0c199d8ff972f29147f6f90c33caca8ee3ed6e5f70b9597e147ac37fcf639"
+ },
+ {
+  "id": "IMG-PHY11-003079",
+  "questionId": "NEET-PHY11-003079",
+  "path": "assets/questions/IMG-PHY11-003079.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "b3b9ec2a47eca3f35a758131667171cd5936ea62c7faefd14d3e531335b584bd"
+ },
+ {
+  "id": "IMG-PHY11-003080",
+  "questionId": "NEET-PHY11-003080",
+  "path": "assets/questions/IMG-PHY11-003080.svg",
+  "origin": "Original programmatically drawn SVG",
+  "license": "Project-created; no third-party textbook image used",
+  "visualType": "graph",
+  "requiresReview": true,
+  "sha256": "3b14b03daf3c0f1a0a40bc122386b67adaee39caf42ce4f4b24181d844710427"
+ }
+]

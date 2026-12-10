@@ -1,0 +1,38 @@
+{
+ "count": 3125,
+ "microtopicGroups": 125,
+ "chapterCounts": {
+  "Units and Measurements": 600,
+  "Motion in a Straight Line": 400,
+  "Motion in a Plane": 400,
+  "Laws of Motion": 550,
+  "Work, Energy and Power": 450,
+  "System of Particles and Rotational Motion": 700,
+  "Gravitation": 25
+ },
+ "difficultyCounts": {
+  "Easy": 757,
+  "Medium": 1787,
+  "Hard": 459,
+  "Rank Booster": 122
+ },
+ "questionTypeCounts": {
+  "Numerical": 2740,
+  "Conceptual": 36,
+  "Visual numerical": 349
+ },
+ "answerDistribution": {
+  "0": 782,
+  "1": 781,
+  "2": 781,
+  "3": 781
+ },
+ "variantFamilies": 448,
+ "originalVisuals": 349,
+ "fallbackDistractorCount": 350,
+ "exactStemDuplicates": 0,
+ "idDuplicates": 0,
+ "numericalRecalculationPass": 3089,
+ "conceptualExplanationsPass": 36,
+ "academicReview": "Pending; same authored scenario family reused with different numbers or target. Formula expression re-evaluation is structural/computational QA, not independent derivation. Difficulty not forced to planned quota. Some concept groups may lack all four difficulty labels."
+}

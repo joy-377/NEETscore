@@ -1,0 +1,60 @@
+{
+  "schema": "neetscore-bank-v2-review",
+  "title": "Biology Class 11 — Batch 03 — Complete candidate count",
+  "plannedTotal": 50000,
+  "masterBatchTarget": 3425,
+  "delivered": 3425,
+  "remainingMasterBatch": 0,
+  "existingDemoExcluded": 30,
+  "firstId": "NEET-BIO11-006856",
+  "lastId": "NEET-BIO11-010280",
+  "difficultyCounts": {
+    "Easy": 1028,
+    "Medium": 1370,
+    "Hard": 753,
+    "Rank Booster": 274
+  },
+  "questionTypeCounts": {
+    "Direct": 1028,
+    "Paired identification": 662,
+    "Error correction": 411,
+    "Incorrect match": 174,
+    "Concept application": 54,
+    "Statement": 685,
+    "Match": 342,
+    "Sequence": 15,
+    "Numerical": 54
+  },
+  "chapterCounts": {
+    "Biomolecules": 300,
+    "Cell Cycle and Cell Division": 800,
+    "Photosynthesis in Higher Plants": 850,
+    "Respiration in Plants": 600,
+    "Plant Growth and Development": 600,
+    "Breathing and Exchange of Gases": 275
+  },
+  "correctOptionDistribution": {
+    "B": 856,
+    "A": 856,
+    "C": 857,
+    "D": 856
+  },
+  "visualCount": 0,
+  "authoredPriorCount": 0,
+  "authoredApplicationCount": 54,
+  "authoredSequenceCount": 15,
+  "parameterisedNumericalCount": 54,
+  "numericalFamilyCount": 18,
+  "structuredGeneratedCount": 3302,
+  "conceptRecordCount": 822,
+  "microtopicCount": 137,
+  "nearDuplicateFlags": 217,
+  "withinBatchSimilarityFlags": 217,
+  "crossBatchSimilarityFlags": 0,
+  "scopeCounts": {
+    "MIXED": 1400,
+    "NCERT": 2025
+  },
+  "wrongOptionExplanationCount": 10113,
+  "reviewStatus": "Full count draft; structural checks passed; academic, scope and image review pending"
+}

@@ -1,0 +1,52 @@
+{
+  "status": "Reference-only planning, no reproduced assets, no visual questions counted",
+  "permissionStatus": "not confirmed",
+  "visualTargetBiology": 7000,
+  "visualCountBatch02": 0,
+  "visualCountCumulative": 0,
+  "candidateReferences": [
+    {
+      "chapter": "Morphology of Flowering Plants",
+      "figure": "5.17",
+      "printedPage": 68,
+      "source": "https://ncert.nic.in/textbook/pdf/kebo105.pdf#page=14",
+      "subject": "Solanaceae representative flower morphology",
+      "scopeStatus": "additional family; review before use"
+    },
+    {
+      "chapter": "Anatomy of Flowering Plants",
+      "figure": "6.2",
+      "printedPage": 73,
+      "source": "https://ncert.nic.in/textbook/pdf/kebo106.pdf#page=3",
+      "subject": "Radial and conjoint bundles"
+    },
+    {
+      "chapter": "Structural Organisation in Animals",
+      "figure": "7.2",
+      "printedPage": 81,
+      "source": "https://ncert.nic.in/textbook/pdf/kebo107.pdf#page=3",
+      "subject": "Frog digestive and internal organs"
+    },
+    {
+      "chapter": "Cell: The Unit of Life",
+      "figure": "8.1",
+      "printedPage": 89,
+      "source": "https://ncert.nic.in/textbook/pdf/kebo108.pdf#page=5",
+      "subject": "Cell shapes"
+    },
+    {
+      "chapter": "Cell: The Unit of Life",
+      "figure": "8.4",
+      "printedPage": 93,
+      "source": "https://ncert.nic.in/textbook/pdf/kebo108.pdf#page=9",
+      "subject": "Fluid mosaic model"
+    },
+    {
+      "chapter": "Cell: The Unit of Life",
+      "figure": "8.8",
+      "printedPage": 98,
+      "source": "https://ncert.nic.in/textbook/pdf/kebo108.pdf#page=14",
+      "subject": "Chloroplast sectional view"
+    }
+  ]
+}

@@ -1,0 +1,369 @@
+{
+  "project": "NEETScore",
+  "baseline": "Original V0.4 retained unchanged; V0.5 integrated local QA copy now authorized by user.",
+  "referenceLibraryPath": "/Medspore_reference.zip",
+  "totalProductionTarget": 50000,
+  "demoExcluded": 30,
+  "subjectTargets": {
+    "BIO11": 13700,
+    "BIO12": 11300,
+    "PHY11": 6250,
+    "PHY12": 6250,
+    "CHM11": 6000,
+    "CHM12": 6500
+  },
+  "chemistryClassSplitStatus": "provisional pending syllabus audit",
+  "branchTargets": {
+    "biology": {
+      "Botany": 12500,
+      "Zoology": 12500,
+      "status": "initial planning target; shared general biology taxonomy unresolved"
+    },
+    "chemistry": {
+      "Physical": 4500,
+      "Organic": 4000,
+      "Inorganic": 4000,
+      "status": "includes planned practical assignments; subject totals fixed"
+    }
+  },
+  "difficultyTargets": {
+    "Biology": {
+      "Easy": 7500,
+      "Medium": 10000,
+      "Hard": 5500,
+      "Rank Booster": 2000
+    },
+    "Physics": {
+      "Easy": 1875,
+      "Medium": 5000,
+      "Hard": 3750,
+      "Rank Booster": 1875
+    },
+    "Chemistry": {
+      "Easy": 3125,
+      "Medium": 5000,
+      "Hard": 3250,
+      "Rank Booster": 1125
+    }
+  },
+  "visualTargets": {
+    "Biology": 7000,
+    "Physics": 1800,
+    "Chemistry": 1200,
+    "total": 10000,
+    "countsWithin50000": true,
+    "biologyPolicy": "only official NCERT images when reproduction rights confirmed; no unauthorized image assets"
+  },
+  "taxonomyPolicy": {
+    "hierarchy": [
+      "subject/class",
+      "branch tag",
+      "unit",
+      "chapter",
+      "topic",
+      "subtopic",
+      "micro-topic"
+    ],
+    "plannedMicrotopicCountApprox": 2000,
+    "questionRangePerMicrotopic": [
+      15,
+      50
+    ],
+    "usualCount": [
+      25,
+      30
+    ],
+    "requiredDifficulties": [
+      "Easy",
+      "Medium",
+      "Hard"
+    ],
+    "provisionalTaxonomy": true
+  },
+  "explanationPolicy": {
+    "conceptual": "correct option and explanation; repeat each incorrect option full text and its explanation; Short Take; honest source mapping",
+    "numerical": "correct option, formula, worked solution, units, Short Take or valid exam trick; wrong-option analysis only when useful",
+    "hybrid": "use both when educationally helpful"
+  },
+  "deliveryPolicy": "15 complete master-batch deliverables, first standalone HTML with matching JSON; later ZIP/JSON; internal work blocks are not master deliveries; do not claim academic approval when incomplete",
+  "batchRegister": [
+    {
+      "batch": 1,
+      "subject": "BIO11",
+      "target": 3425,
+      "firstQuestionId": "NEET-BIO11-000006",
+      "lastQuestionId": "NEET-BIO11-003430",
+      "cumulativeTarget": 3425,
+      "candidateCount": 3425,
+      "approvedCount": 0,
+      "status": "count complete; academic review pending"
+    },
+    {
+      "batch": 2,
+      "subject": "BIO11",
+      "target": 3425,
+      "firstQuestionId": "NEET-BIO11-003431",
+      "lastQuestionId": "NEET-BIO11-006855",
+      "cumulativeTarget": 6850,
+      "candidateCount": 3425,
+      "approvedCount": 0,
+      "status": "count complete; academic review pending"
+    },
+    {
+      "batch": 3,
+      "subject": "BIO11",
+      "target": 3425,
+      "firstQuestionId": "NEET-BIO11-006856",
+      "lastQuestionId": "NEET-BIO11-010280",
+      "cumulativeTarget": 10275,
+      "candidateCount": 3425,
+      "approvedCount": 0,
+      "status": "count complete; academic review pending"
+    },
+    {
+      "batch": 4,
+      "subject": "BIO11",
+      "target": 3425,
+      "firstQuestionId": "NEET-BIO11-010281",
+      "lastQuestionId": "NEET-BIO11-013705",
+      "cumulativeTarget": 13700,
+      "candidateCount": 0,
+      "approvedCount": 0,
+      "status": "not started"
+    },
+    {
+      "batch": 5,
+      "subject": "BIO12",
+      "target": 3750,
+      "firstQuestionId": "NEET-BIO12-000006",
+      "lastQuestionId": "NEET-BIO12-003755",
+      "cumulativeTarget": 17450,
+      "candidateCount": 0,
+      "approvedCount": 0,
+      "status": "not started"
+    },
+    {
+      "batch": 6,
+      "subject": "BIO12",
+      "target": 3750,
+      "firstQuestionId": "NEET-BIO12-003756",
+      "lastQuestionId": "NEET-BIO12-007505",
+      "cumulativeTarget": 21200,
+      "candidateCount": 0,
+      "approvedCount": 0,
+      "status": "not started"
+    },
+    {
+      "batch": 7,
+      "subject": "BIO12",
+      "target": 3800,
+      "firstQuestionId": "NEET-BIO12-007506",
+      "lastQuestionId": "NEET-BIO12-011305",
+      "cumulativeTarget": 25000,
+      "candidateCount": 0,
+      "approvedCount": 0,
+      "status": "not started"
+    },
+    {
+      "batch": 8,
+      "subject": "PHY11",
+      "target": 3125,
+      "firstQuestionId": "NEET-PHY11-000006",
+      "lastQuestionId": "NEET-PHY11-003130",
+      "cumulativeTarget": 28125,
+      "candidateCount": 3125,
+      "approvedCount": 0,
+      "status": "count complete; academic review pending; integrated test copy",
+      "visualCount": 349
+    },
+    {
+      "batch": 9,
+      "subject": "PHY11",
+      "target": 3125,
+      "firstQuestionId": "NEET-PHY11-003131",
+      "lastQuestionId": "NEET-PHY11-006255",
+      "cumulativeTarget": 31250,
+      "candidateCount": 0,
+      "approvedCount": 0,
+      "status": "not started"
+    },
+    {
+      "batch": 10,
+      "subject": "PHY12",
+      "target": 3125,
+      "firstQuestionId": "NEET-PHY12-000006",
+      "lastQuestionId": "NEET-PHY12-003130",
+      "cumulativeTarget": 34375,
+      "candidateCount": 0,
+      "approvedCount": 0,
+      "status": "not started"
+    },
+    {
+      "batch": 11,
+      "subject": "PHY12",
+      "target": 3125,
+      "firstQuestionId": "NEET-PHY12-003131",
+      "lastQuestionId": "NEET-PHY12-006255",
+      "cumulativeTarget": 37500,
+      "candidateCount": 0,
+      "approvedCount": 0,
+      "status": "not started"
+    },
+    {
+      "batch": 12,
+      "subject": "CHM11",
+      "target": 3000,
+      "firstQuestionId": "NEET-CHM11-000006",
+      "lastQuestionId": "NEET-CHM11-003005",
+      "cumulativeTarget": 40500,
+      "candidateCount": 0,
+      "approvedCount": 0,
+      "status": "not started"
+    },
+    {
+      "batch": 13,
+      "subject": "CHM11",
+      "target": 3000,
+      "firstQuestionId": "NEET-CHM11-003006",
+      "lastQuestionId": "NEET-CHM11-006005",
+      "cumulativeTarget": 43500,
+      "candidateCount": 0,
+      "approvedCount": 0,
+      "status": "not started"
+    },
+    {
+      "batch": 14,
+      "subject": "CHM12",
+      "target": 3250,
+      "firstQuestionId": "NEET-CHM12-000006",
+      "lastQuestionId": "NEET-CHM12-003255",
+      "cumulativeTarget": 46750,
+      "candidateCount": 0,
+      "approvedCount": 0,
+      "status": "not started"
+    },
+    {
+      "batch": 15,
+      "subject": "CHM12",
+      "target": 3250,
+      "firstQuestionId": "NEET-CHM12-003256",
+      "lastQuestionId": "NEET-CHM12-006505",
+      "cumulativeTarget": 50000,
+      "candidateCount": 0,
+      "approvedCount": 0,
+      "status": "not started"
+    }
+  ],
+  "batch01": {
+    "candidateCount": 3425,
+    "approvedCount": 0,
+    "preservedAuthoredQuestions": 210,
+    "structuredCandidates": 3215,
+    "conceptRecords": 648,
+    "learningGroups": 122,
+    "similarityFlags": 138,
+    "chapterCounts": {
+      "The Living World": 300,
+      "Biological Classification": 650,
+      "Plant Kingdom": 800,
+      "Animal Kingdom": 1050,
+      "Morphology of Flowering Plants": 625
+    },
+    "chapter5RemainderNextBatch": 275,
+    "nextReservedId": "NEET-BIO11-003431",
+    "visualCount": 0,
+    "status": "full count draft, academic and source review pending",
+    "sourceStatus": "NMC NEET 2026 scope verified; exact chapter edition/page and independent subject review pending"
+  },
+  "retentionPolicy": "Permanent question IDs. Never reuse demo IDs; preserve existing 210 stems, options and correct answers. Mark approved, needs revision, or unreviewed in separate review notes. Do not modify baseline site before final integration.",
+  "batch02": {
+    "candidateCount": 3425,
+    "approvedCount": 0,
+    "authoredApplicationCount": 25,
+    "structuredCandidates": 3400,
+    "conceptRecords": 822,
+    "learningGroups": 137,
+    "similarityFlags": 234,
+    "crossBatchSimilarityFlags": 0,
+    "chapterCounts": {
+      "Morphology of Flowering Plants": 275,
+      "Anatomy of Flowering Plants": 600,
+      "Structural Organisation in Animals": 800,
+      "Cell: The Unit of Life": 1150,
+      "Biomolecules": 600
+    },
+    "chapter9RemainderNextBatch": 300,
+    "nextReservedId": "NEET-BIO11-006856",
+    "visualCount": 0,
+    "status": "full count draft; academic and source review pending"
+  },
+  "cumulativeCandidateCount": 13400,
+  "cumulativeApprovedCount": 0,
+  "cumulativeVisualCount": 349,
+  "batch03": {
+    "candidateCount": 3425,
+    "approvedCount": 0,
+    "authoredApplicationCount": 54,
+    "authoredSequenceCount": 15,
+    "parameterisedNumericalCount": 54,
+    "structuredCandidates": 3302,
+    "conceptRecords": 822,
+    "learningGroups": 137,
+    "similarityFlags": 217,
+    "crossBatchSimilarityFlags": 0,
+    "chapterCounts": {
+      "Biomolecules": 300,
+      "Cell Cycle and Cell Division": 800,
+      "Photosynthesis in Higher Plants": 850,
+      "Respiration in Plants": 600,
+      "Plant Growth and Development": 600,
+      "Breathing and Exchange of Gases": 275
+    },
+    "chapter14RemainderNextBatch": 225,
+    "nextReservedId": "NEET-BIO11-010281",
+    "visualCount": 0,
+    "status": "full count draft; academic and source review pending"
+  },
+  "sourcePolicy": "Original question writing from scientific concepts; coaching public examples used for pattern benchmarking only. No close paraphrase, option shuffling as a copyright workaround, or unlicensed image reproduction. Exact and similarity checks are not copyright clearance.",
+  "batch08": {
+    "candidateCount": 3125,
+    "approvedCount": 0,
+    "chapterCounts": {
+      "Units and Measurements": 600,
+      "Motion in a Straight Line": 400,
+      "Motion in a Plane": 400,
+      "Laws of Motion": 550,
+      "Work, Energy and Power": 450,
+      "System of Particles and Rotational Motion": 700,
+      "Gravitation": 25
+    },
+    "difficultyCounts": {
+      "Easy": 757,
+      "Medium": 1787,
+      "Hard": 459,
+      "Rank Booster": 122
+    },
+    "conceptualChecks": 36,
+    "parameterisedNumericalCount": 3089,
+    "visualCount": 349,
+    "microtopicGroups": 125,
+    "variantFamilies": 448,
+    "deliveryOrder": 4,
+    "academicStatus": "Pending; same authored scenario family reused with different numbers or target. Formula expression re-evaluation is structural/computational QA, not independent derivation. Difficulty not forced to planned quota. Some concept groups may lack all four difficulty labels."
+  },
+  "completedBatchNumbers": [
+    1,
+    2,
+    3,
+    8
+  ],
+  "nextReservedBatch": 4,
+  "integration": {
+    "websiteVersion": "0.5",
+    "productionDraftCount": 13400,
+    "demoCount": 30,
+    "loadedCount": 13430,
+    "baselinePreserved": true,
+    "purpose": "User testing only"
+  }
+}

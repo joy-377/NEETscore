@@ -1,0 +1,37 @@
+NEETSCORE / BIO11 / MASTER BATCH 03 — VALIDATION REPORT
+Status: count complete; DRAFT FOR ACADEMIC REVIEW. Not publication-ready.
+
+COUNT & STRUCTURE
+3,425 records; 137 groups × 25.
+IDs NEET-BIO11-006856 through NEET-BIO11-010280; no ID collision with Batch 01 or 02.
+10,275 cumulative candidate records, 396 learning groups; 0 expert-approved and 0 visual MCQs.
+Every question has four distinct options, a designated answer index, explanation, short take, difficulty and full taxonomy. Conceptual items repeat full incorrect-option text; numericals have formula and worked steps instead.
+13,700 option entries; 10,113 mapped conceptual wrong-option explanations; 54 numerical items.
+Difficulty: {'Easy': 1028, 'Medium': 1370, 'Hard': 753, 'Rank Booster': 274}
+Types: {'Direct': 1028, 'Paired identification': 662, 'Error correction': 411, 'Incorrect match': 174, 'Concept application': 54, 'Statement': 685, 'Match': 342, 'Sequence': 15, 'Numerical': 54}
+Correct answer positions: {'B': 856, 'A': 856, 'C': 857, 'D': 856}
+Chapter counts: {'Biomolecules': 300, 'Cell Cycle and Cell Division': 800, 'Photosynthesis in Higher Plants': 850, 'Respiration in Plants': 600, 'Plant Growth and Development': 600, 'Breathing and Exchange of Gases': 275}
+Scope counts: {'MIXED': 1400, 'NCERT': 2025}
+Exact normalized stem checks across all three batches PASS.
+TF-IDF >= 0.80 flagged 217 pairs involving Batch 03 (217 within, 0 cross-batch). See similarity_review_queue.json.
+
+SOURCE & ACADEMIC LIMITATIONS
+- 3425 candidate records: 3302 structured concept practice variants using 822 concept associations, 54 individually written scenarios, 15 curated sequence items, and 54 formula-based numerical items in 18 topic families. These are not 3425 independently authored or expert-approved questions.
+- Public coaching examples and format descriptions were reviewed for format/topic emphasis only. No paid module access and no question-by-question copying or close paraphrase. Copyright clearance and a comprehensive external-corpus similarity audit are not established.
+- Repeated concepts are deliberately retrieved in different ways; numerical topic families are explicitly tagged. Exact stems are unique across Batches 01–03; semantic redundancy, overlapping associations and ambiguous distractors may remain. Review queue is not a correctness certificate.
+- NCERT XI 2026-27 PDFs 9–14 opened and representative pages inspected; no per-item edition/page or independent teacher validation is asserted. Supporting inferences, detailed biochemical examples and quantitative teaching extensions are marked MIXED and need scope review.
+- Difficulty labels are quota-based editorial estimates; some statement or matching items may not truly be Hard or Rank Booster.
+- No NCERT images reproduced because permission is not established. All items are text-only; all 10,000 planned visual MCQs remain outstanding for approved assets.
+- Biomolecules completed by count (900 cumulative); Breathing has 275/500 candidates, 225 remain for Batch 04. No website or earlier batch edits.
+
+NEXT: Batch 04 = 3,425 candidates, begins NEET-BIO11-010281. Breathing remainder 225; no website changes.
+
+BROWSER QA
+Direct local file navigation unavailable: Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at file:///mnt/data/NEET_BIO11_Batch03_3425_DRAFT.html
+Call log:
+  - navigating to "file:///mnt/data/NEET_BIO11_Batch03_3425_DRAFT.html", waiting until "lo
+Render mode: browser set_content exact HTML
+PASS: 3425 records rendered, 6 chapter filters, 25-item microtopic filter, correct option submission +4, full distractor text match, notes import/export (cross-batch rejected), last ID jump, exported JSON equality, 54 numerical items filtered; formula and no distractor boxes verified on first page, theme, 1440/834/390/320 widths, no page errors.
+Direct local-file opening and storage persistence not verified in this browser environment.
+
+Minor post-test change: search example text updated to this batch. No question or functionality change.

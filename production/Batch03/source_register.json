@@ -1,0 +1,86 @@
+[
+  {
+    "id": "NTA-2026",
+    "title": "Official NEET UG 2026 syllabus",
+    "url": "https://neet.nta.nic.in/document/syllabus-for-neet-ug-2026-examination/",
+    "note": "Reference exam-year scope (not verification of 2027 syllabus)."
+  },
+  {
+    "id": "NTA-2026-BULLETIN",
+    "title": "NTA NEET UG 2026 information bulletin, Biology Units 3–5",
+    "url": "https://nta.gov.in/cms/uploads/neet_Information_Bulletin_2026_6aee60b758.pdf#page=77",
+    "note": "Scope inspected through extracted syllabus text. PDF screenshot was unavailable."
+  },
+  {
+    "id": "NCERT-2026-27-C09",
+    "title": "NCERT XI Biology Ch. 9 — Biomolecules (reprint 2026-27)",
+    "url": "https://ncert.nic.in/textbook/pdf/kebo109.pdf",
+    "note": "Current PDF opened; representative page visually inspected. Section-level mapping only, not claim-by-claim verification."
+  },
+  {
+    "id": "NCERT-2026-27-C10",
+    "title": "NCERT XI Biology Ch. 10 — Cell Cycle and Cell Division (reprint 2026-27)",
+    "url": "https://ncert.nic.in/textbook/pdf/kebo110.pdf",
+    "note": "Current PDF opened; representative page visually inspected. Section-level mapping only, not claim-by-claim verification."
+  },
+  {
+    "id": "NCERT-2026-27-C11",
+    "title": "NCERT XI Biology Ch. 11 — Photosynthesis in Higher Plants (reprint 2026-27)",
+    "url": "https://ncert.nic.in/textbook/pdf/kebo111.pdf",
+    "note": "Current PDF opened; representative page visually inspected. Section-level mapping only, not claim-by-claim verification."
+  },
+  {
+    "id": "NCERT-2026-27-C12",
+    "title": "NCERT XI Biology Ch. 12 — Respiration in Plants (reprint 2026-27)",
+    "url": "https://ncert.nic.in/textbook/pdf/kebo112.pdf",
+    "note": "Current PDF opened; representative page visually inspected. Section-level mapping only, not claim-by-claim verification."
+  },
+  {
+    "id": "NCERT-2026-27-C13",
+    "title": "NCERT XI Biology Ch. 13 — Plant Growth and Development (reprint 2026-27)",
+    "url": "https://ncert.nic.in/textbook/pdf/kebo113.pdf",
+    "note": "Current PDF opened; representative page visually inspected. Section-level mapping only, not claim-by-claim verification."
+  },
+  {
+    "id": "NCERT-2026-27-C14",
+    "title": "NCERT XI Biology Ch. 14 — Breathing and Exchange of Gases (reprint 2026-27)",
+    "url": "https://ncert.nic.in/textbook/pdf/kebo114.pdf",
+    "note": "Current PDF opened; representative page visually inspected. Section-level mapping only, not claim-by-claim verification."
+  },
+  {
+    "id": "PW-CHAPTER-PRACTICE",
+    "title": "PW NEET chapter-wise Biology practice overview",
+    "url": "https://www.pw.live/neet/exams/neet-biology-mcq",
+    "note": "Used only to benchmark public chapter grouping; no question bank imported."
+  },
+  {
+    "id": "PW-PHOTO-RESP",
+    "title": "PW public Photosynthesis and Respiration important-question page",
+    "url": "https://www.pw.live/neet/exams/photosynthesis-in-higher-plants-respiration-in-plants-important-neet-questions",
+    "note": "Public examples reviewed for question formats: statement sets, energy accounting, enzyme/pathway distinctions. No stems/options/solutions copied or paraphrased item-by-item."
+  },
+  {
+    "id": "PW-GROWTH",
+    "title": "PW public Plant Growth and Development practice page",
+    "url": "https://www.pw.live/neet/exams/plant-growth-and-development-mcq",
+    "note": "Public chapter coverage overview only."
+  },
+  {
+    "id": "VEDANTU-CELL-CYCLE",
+    "title": "Vedantu Cell Cycle and Cell Divisions important questions",
+    "url": "https://www.vedantu.com/content-files-downloadable/neet/neet-cell-cycle-and-cell-divisions-important-questions.pdf",
+    "note": "Public extracted sample reviewed for sequence, chromosome stage recognition, matching and significance. PDF screenshot unavailable. No question text republished."
+  },
+  {
+    "id": "ALLEN-FORMAT",
+    "title": "ALLEN NEET Leader course format FAQ",
+    "url": "https://allen.in/neet/leader-online-course-target-2027-faq",
+    "note": "Public description of exercise formats only; proprietary modules were not accessed."
+  },
+  {
+    "id": "ALLEN-SAMPLES",
+    "title": "ALLEN public sample papers listing",
+    "url": "https://allen.in/neet/sample-papers",
+    "note": "Public listing consulted; sample papers not exhaustively analysed."
+  }
+]

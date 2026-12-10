@@ -1,0 +1,48 @@
+{
+  "delivered": 3425,
+  "firstId": "NEET-BIO11-003431",
+  "lastId": "NEET-BIO11-006855",
+  "chapterCounts": {
+    "Morphology of Flowering Plants": 275,
+    "Anatomy of Flowering Plants": 600,
+    "Structural Organisation in Animals": 800,
+    "Cell: The Unit of Life": 1150,
+    "Biomolecules": 600
+  },
+  "difficultyCounts": {
+    "Easy": 1027,
+    "Medium": 1370,
+    "Hard": 754,
+    "Rank Booster": 274
+  },
+  "questionTypeCounts": {
+    "Direct": 1027,
+    "Paired identification": 685,
+    "Error correction": 411,
+    "Incorrect match": 249,
+    "Concept application": 21,
+    "Statement": 685,
+    "Match": 343,
+    "Numerical": 4
+  },
+  "correctOptionDistribution": {
+    "D": 856,
+    "A": 857,
+    "C": 856,
+    "B": 856
+  },
+  "microtopicCount": 137,
+  "visualCount": 0,
+  "authoredApplicationCount": 25,
+  "structuredGeneratedCount": 3400,
+  "nearDuplicateFlags": 234,
+  "withinBatchSimilarityFlags": 234,
+  "crossBatchSimilarityFlags": 0,
+  "scopeCounts": {
+    "NCERT": 1975,
+    "MIXED": 850,
+    "NCERT-ADDITIONAL": 25,
+    "SUPP": 575
+  },
+  "reviewStatus": "Full count draft; structural checks passed; academic, scope and image review pending"
+}

@@ -1,0 +1,1106 @@
+[
+  {
+    "id1": "NEET-BIO11-000992",
+    "id2": "NEET-BIO11-000993",
+    "similarity": 1.0,
+    "stem1": "Which description most specifically identifies Chlorophyll b in the context of pigments and colour?",
+    "stem2": "Which description most specifically identifies Chlorophyll c in the context of pigments and colour?",
+    "review": "check whether same learning objective or legitimate retrieval variant"
+  },
+  {
+    "id1": "NEET-BIO11-001817",
+    "id2": "NEET-BIO11-001819",
+    "similarity": 1.0,
+    "stem1": "In embryonic layers and spaces, which term or example is most specifically identified by this clue?\nEmbryonic body construction with three primary germ layers.",
+    "stem2": "In embryonic layers and spaces, which term or example is most specifically identified by this clue?\nEmbryonic body construction with two primary germ layers.",
+    "review": "check whether same learning objective or legitimate retrieval variant"
+  },
+  {
+    "id1": "NEET-BIO11-003296",
+    "id2": "NEET-BIO11-003299",
+    "similarity": 0.9467,
+    "stem1": "Two clues from diagnostic flower categories are given.\nI. Unisexual flower bearing functional carpels but no functional stamens.\nII. Flower containing both functional male and female reproductive organs in the usual morphological sense.\nWhich terms or examples match I and II, respectively?",
+    "stem2": "Two clues from diagnostic flower categories are given.\nI. Unisexual flower bearing functional stamens but no functional carpels.\nII. Flower containing both functional male and female reproductive organs in the usual morphological sense.\nWhich terms or examples match I and II, respectively?",
+    "review": "check whether same learning objective or legitimate retrieval variant"
+  },
+  {
+    "id1": "NEET-BIO11-003290",
+    "id2": "NEET-BIO11-003291",
+    "similarity": 0.9433,
+    "stem1": "In diagnostic flower categories, which term or example is most specifically identified by this clue?\nUnisexual flower bearing functional stamens but no functional carpels.",
+    "stem2": "In diagnostic flower categories, which term or example is most specifically identified by this clue?\nUnisexual flower bearing functional carpels but no functional stamens.",
+    "review": "check whether same learning objective or legitimate retrieval variant"
+  },
+  {
+    "id1": "NEET-BIO11-003328",
+    "id2": "NEET-BIO11-003329",
+    "similarity": 0.9284,
+    "stem1": "Two clues from relation to other floral parts are given.\nI. Common textbook example of a perigynous flower.\nII. Other floral parts borne on the rim of a cup-like receptacle surrounding the ovary without fusion to it in the standard morphological description.\nWhich terms or examples match I and II, respectively?",
+    "stem2": "Two clues from relation to other floral parts are given.\nI. Common textbook example of a hypogynous flower.\nII. Other floral parts borne on the rim of a cup-like receptacle surrounding the ovary without fusion to it in the standard morphological description.\nWhich terms or examples match I and II, respectively?",
+    "review": "check whether same learning objective or legitimate retrieval variant"
+  },
+  {
+    "id1": "NEET-BIO11-003313",
+    "id2": "NEET-BIO11-003315",
+    "similarity": 0.9249,
+    "stem1": "For diagnostic flower categories, consider the following proposed identifications.\nI. Actinomorphic flower - Flower divisible into equivalent mirror halves by one principal plane.\nII. Zygomorphic flower - Flower divisible into equivalent mirror halves by one principal plane.\nIII. Staminate flower - Flower divisible into similar halves by several planes through its centre.\nIV. Pistillate flower - Unisexual flower bearing functional stamens but no functional carpels.\nWhich of these identifications are correctly matched?",
+    "stem2": "For diagnostic flower categories, consider the following proposed identifications.\nI. Bisexual flower - Flower divisible into equivalent mirror halves by one principal plane.\nII. Zygomorphic flower - Flower divisible into equivalent mirror halves by one principal plane.\nIII. Actinomorphic flower - Flower divisible into similar halves by several planes through its centre.\nIV. Staminate flower - Unisexual flower bearing functional stamens but no functional carpels.\nV. Pistillate flower - Unisexual flower bearing functional carpels but no functional stamens.\nWhich of these identifications are correctly matched?",
+    "review": "check whether same learning objective or legitimate retrieval variant"
+  },
+  {
+    "id1": "NEET-BIO11-003310",
+    "id2": "NEET-BIO11-003313",
+    "similarity": 0.9141,
+    "stem1": "For diagnostic flower categories, consider the following proposed identifications.\nI. Pistillate flower - Flower divisible into equivalent mirror halves by one principal plane.\nII. Staminate flower - Unisexual flower bearing functional carpels but no functional stamens.\nIII. Asymmetric flower - Flower divisible into similar halves by several planes through its centre.\nIV. Zygomorphic flower - Flower divisible into equivalent mirror halves by one principal plane.\nWhich of these identifications are correctly matched?",
+    "stem2": "For diagnostic flower categories, consider the following proposed identifications.\nI. Actinomorphic flower - Flower divisible into equivalent mirror halves by one principal plane.\nII. Zygomorphic flower - Flower divisible into equivalent mirror halves by one principal plane.\nIII. Staminate flower - Flower divisible into similar halves by several planes through its centre.\nIV. Pistillate flower - Unisexual flower bearing functional stamens but no functional carpels.\nWhich of these identifications are correctly matched?",
+    "review": "check whether same learning objective or legitimate retrieval variant"
+  },
+  {
+    "id1": "NEET-BIO11-001298",
+    "id2": "NEET-BIO11-001299",
+    "similarity": 0.9132,
+    "stem1": "Two clues from gametophyte development are given.\nI. Male sex organs borne on the moss gametophyte.\nII. First filamentous gametophyte stage arising from a germinating moss spore.\nWhich terms or examples match I and II, respectively?",
+    "stem2": "Two clues from gametophyte development are given.\nI. Female sex organs borne on the moss gametophyte.\nII. First filamentous gametophyte stage arising from a germinating moss spore.\nWhich terms or examples match I and II, respectively?",
+    "review": "check whether same learning objective or legitimate retrieval variant"
+  },
+  {
+    "id1": "NEET-BIO11-003326",
+    "id2": "NEET-BIO11-003327",
+    "similarity": 0.9006,
+    "stem1": "Two clues from relation to other floral parts are given.\nI. Common textbook example of an epigynous flower.\nII. Other floral parts appear to arise above an inferior ovary.\nWhich terms or examples match I and II, respectively?",
+    "stem2": "Two clues from relation to other floral parts are given.\nI. Common textbook example of a perigynous flower.\nII. Other floral parts appear to arise above an inferior ovary.\nWhich terms or examples match I and II, respectively?",
+    "review": "check whether same learning objective or legitimate retrieval variant"
+  },
+  {
+    "id1": "NEET-BIO11-001487",
+    "id2": "NEET-BIO11-001490",
+    "similarity": 0.8941,
+    "stem1": "For homosporous and heterosporous forms, consider the following proposed identifications.\nI. Megasporangium - Smaller spore that gives rise to the male gametophyte in a heterosporous plant.\nII. Homospory - Larger spore that gives rise to the female gametophyte in a heterosporous plant.\nIII. Megaspore - Larger spore that gives rise to the female gametophyte in a heterosporous plant.\nIV. Microsporangium - Larger spore that gives rise to the female gametophyte in a heterosporous plant.\nWhich of these identifications are correctly matched?",
+    "stem2": "For homosporous and heterosporous forms, consider the following proposed identifications.\nI. Homospory - Production of one morphological type of spore.\nII. Microsporangium - Larger spore that gives rise to the female gametophyte in a heterosporous plant.\nIII. Megaspore - Smaller spore that gives rise to the male gametophyte in a heterosporous plant.\nIV. Megasporangium - Larger spore that gives rise to the female gametophyte in a heterosporous plant.\nWhich of these identifications are correctly matched?",
+    "review": "check whether same learning objective or legitimate retrieval variant"
+  },
+  {
+    "id1": "NEET-BIO11-003310",
+    "id2": "NEET-BIO11-003315",
+    "similarity": 0.8931,
+    "stem1": "For diagnostic flower categories, consider the following proposed identifications.\nI. Pistillate flower - Flower divisible into equivalent mirror halves by one principal plane.\nII. Staminate flower - Unisexual flower bearing functional carpels but no functional stamens.\nIII. Asymmetric flower - Flower divisible into similar halves by several planes through its centre.\nIV. Zygomorphic flower - Flower divisible into equivalent mirror halves by one principal plane.\nWhich of these identifications are correctly matched?",
+    "stem2": "For diagnostic flower categories, consider the following proposed identifications.\nI. Bisexual flower - Flower divisible into equivalent mirror halves by one principal plane.\nII. Zygomorphic flower - Flower divisible into equivalent mirror halves by one principal plane.\nIII. Actinomorphic flower - Flower divisible into similar halves by several planes through its centre.\nIV. Staminate flower - Unisexual flower bearing functional stamens but no functional carpels.\nV. Pistillate flower - Unisexual flower bearing functional carpels but no functional stamens.\nWhich of these identifications are correctly matched?",
+    "review": "check whether same learning objective or legitimate retrieval variant"
+  },
+  {
+    "id1": "NEET-BIO11-001192",
+    "id2": "NEET-BIO11-001195",
+    "similarity": 0.8912,
+    "stem1": "Match the terms and distinguishing clues for representative genera.\nList I: P. Gelidium; Q. Gracilaria; R. Polysiphonia; S. Corallina\nList II: 1. Filamentous red alga named for multiple pericentral cellular strands; 2. Calcified red alga with a segmented thallus; 3. Red algal genus commonly harvested from rocky coasts for high-quality agar; 4. Red algal genus commonly cultivated as a fleshy branched seaweed for agar production\nChoose the correct complete mapping.",
+    "stem2": "Match the terms and distinguishing clues for representative genera.\nList I: P. Chondrus; Q. Gracilaria; R. Polysiphonia; S. Gelidium; T. Corallina\nList II: 1. Filamentous red alga named for multiple pericentral cellular strands; 2. Calcified red alga with a segmented thallus; 3. Red algal genus commonly harvested from rocky coasts for high-quality agar; 4. Red algal genus commonly cultivated as a fleshy branched seaweed for agar production; 5. Red alga traditionally harvested for carrageenan\nChoose the correct complete mapping.",
+    "review": "check whether same learning objective or legitimate retrieval variant"
+  },
+  {
+    "id1": "NEET-BIO11-003357",
+    "id2": "NEET-BIO11-003360",
+    "similarity": 0.8877,
+    "stem1": "Two clues from sepal and petal arrangement in a bud are given.\nI. Each member overlaps the next on one margin and is overlapped on the other.\nII. Standard example of twisted aestivation.\nWhich terms or examples match I and II, respectively?",
+    "stem2": "Two clues from sepal and petal arrangement in a bud are given.\nI. Each member overlaps the next on one margin and is overlapped on the other.\nII. Standard example of valvate aestivation.\nWhich terms or examples match I and II, respectively?",
+    "review": "check whether same learning objective or legitimate retrieval variant"
+  },
+  {
+    "id1": "NEET-BIO11-001518",
+    "id2": "NEET-BIO11-001524",
+    "similarity": 0.8861,
+    "stem1": "For fertilisation and generation transitions, consider the following proposed identifications.\nI. Fern zygote - Haploid dispersal cell capable of germinating into a prothallus.\nII. Fern antheridium - Gametophyte structure releasing motile sperm.\nIII. Fern sporangium - Gametophyte structure housing the egg and receiving sperm.\nIV. Fern spore - Haploid dispersal cell capable of germinating into a prothallus.\nWhich of these identifications are correctly matched?",
+    "stem2": "For fertilisation and generation transitions, consider the following proposed identifications.\nI. Fern spore - Haploid dispersal cell capable of germinating into a prothallus.\nII. Fern zygote - Haploid dispersal cell capable of germinating into a prothallus.\nIII. Fern antheridium - Gametophyte structure releasing motile sperm.\nIV. Fern sporangium - Site of meiosis in a typical mature fern sporophyte.\nV. Fern archegonium - Gametophyte structure housing the egg and receiving sperm.\nWhich of these identifications are correctly matched?",
+    "review": "check whether same learning objective or legitimate retrieval variant"
+  },
+  {
+    "id1": "NEET-BIO11-001487",
+    "id2": "NEET-BIO11-001494",
+    "similarity": 0.8795,
+    "stem1": "For homosporous and heterosporous forms, consider the following proposed identifications.\nI. Megasporangium - Smaller spore that gives rise to the male gametophyte in a heterosporous plant.\nII. Homospory - Larger spore that gives rise to the female gametophyte in a heterosporous plant.\nIII. Megaspore - Larger spore that gives rise to the female gametophyte in a heterosporous plant.\nIV. Microsporangium - Larger spore that gives rise to the female gametophyte in a heterosporous plant.\nWhich of these identifications are correctly matched?",
+    "stem2": "For homosporous and heterosporous forms, consider the following proposed identifications.\nI. Megasporangium - Sporangium in which megaspores develop.\nII. Homospory - Larger spore that gives rise to the female gametophyte in a heterosporous plant.\nIII. Megaspore - Larger spore that gives rise to the female gametophyte in a heterosporous plant.\nIV. Heterospory - Production of separate microspores and megaspores.\nV. Microspore - Smaller spore that gives rise to the male gametophyte in a heterosporous plant.\nWhich of these identifications are correctly matched?",
+    "review": "check whether same learning objective or legitimate retrieval variant"
+  },
+  {
+    "id1": "NEET-BIO11-003340",
+    "id2": "NEET-BIO11-003345",
+    "similarity": 0.8757,
+    "stem1": "For relation to other floral parts, consider the following proposed identifications.\nI. Perigynous flower - Common textbook example of a hypogynous flower.\nII. Guava - Common textbook example of an epigynous flower.\nIII. Epigynous flower - Common textbook example of an epigynous flower.\nIV. Mustard - Other floral parts appear to arise above an inferior ovary.\nWhich of these identifications are correctly matched?",
+    "stem2": "For relation to other floral parts, consider the following proposed identifications.\nI. Perigynous flower - Common textbook example of a hypogynous flower.\nII. Guava - Common textbook example of an epigynous flower.\nIII. Epigynous flower - Other floral parts appear to arise above an inferior ovary.\nIV. Rose - Common textbook example of a perigynous flower.\nV. Mustard - Common textbook example of a hypogynous flower.\nWhich of these identifications are correctly matched?",
+    "review": "check whether same learning objective or legitimate retrieval variant"
+  },
+  {
+    "id1": "NEET-BIO11-003337",
+    "id2": "NEET-BIO11-003345",
+    "similarity": 0.8731,
+    "stem1": "For relation to other floral parts, consider the following proposed identifications.\nI. Perigynous flower - Common textbook example of a hypogynous flower.\nII. Rose - Common textbook example of a perigynous flower.\nIII. Mustard - Common textbook example of an epigynous flower.\nIV. Hypogynous flower - Common textbook example of a hypogynous flower.\nWhich of these identifications are correctly matched?",
+    "stem2": "For relation to other floral parts, consider the following proposed identifications.\nI. Perigynous flower - Common textbook example of a hypogynous flower.\nII. Guava - Common textbook example of an epigynous flower.\nIII. Epigynous flower - Other floral parts appear to arise above an inferior ovary.\nIV. Rose - Common textbook example of a perigynous flower.\nV. Mustard - Common textbook example of a hypogynous flower.\nWhich of these identifications are correctly matched?",
+    "review": "check whether same learning objective or legitimate retrieval variant"
+  },
+  {
+    "id1": "NEET-BIO11-001519",
+    "id2": "NEET-BIO11-001525",
+    "similarity": 0.8709,
+    "stem1": "Match the terms and distinguishing clues for fertilisation and generation transitions.\nList I: P. Fern sporangium; Q. Fern zygote; R. Fern spore; S. Fern archegonium\nList II: 1. Haploid dispersal cell capable of germinating into a prothallus; 2. Site of meiosis in a typical mature fern sporophyte; 3. Gametophyte structure housing the egg and receiving sperm; 4. Diploid cell formed by fusion of the egg and sperm\nChoose the correct complete mapping.",
+    "stem2": "Match the terms and distinguishing clues for fertilisation and generation transitions.\nList I: P. Fern spore; Q. Fern sporangium; R. Fern zygote; S. Fern embryo; T. Fern archegonium\nList II: 1. Diploid cell formed by fusion of the egg and sperm; 2. Site of meiosis in a typical mature fern sporophyte; 3. Gametophyte structure housing the egg and receiving sperm; 4. Haploid dispersal cell capable of germinating into a prothallus; 5. Young sporophyte developing from the fertilised egg on the gametophyte\nChoose the correct complete mapping.",
+    "review": "check whether same learning objective or legitimate retrieval variant"
+  },
+  {
+    "id1": "NEET-BIO11-000405",
+    "id2": "NEET-BIO11-000406",
+    "similarity": 0.8708,
+    "stem1": "Two clues from reading binomial names are given.\nI. Second word of a standard two-word species name.\nII. Normal convention for printing both words of a scientific species name.\nWhich terms or examples match I and II, respectively?",
+    "stem2": "Two clues from reading binomial names are given.\nI. Normal convention for printing both words of a scientific species name.\nII. First word of a standard two-word species name.\nWhich terms or examples match I and II, respectively?",
+    "review": "check whether same learning objective or legitimate retrieval variant"
+  },
+  {
+    "id1": "NEET-BIO11-002380",
+    "id2": "NEET-BIO11-002383",
+    "similarity": 0.8708,
+    "stem1": "For body structures and examples, consider the following proposed identifications.\nI. Balanoglossus - Marine burrowing acorn worm used as a hemichordate example.\nII. Stomochord - Posterior body region containing much of the gut and gonadal tissue.\nIII. Collar - Posterior body region containing much of the gut and gonadal tissue.\nIV. Proboscis - Anterior buccal diverticulum historically confused with the chordate notochord.\nWhich of these identifications are correctly matched?",
+    "stem2": "For body structures and examples, consider the following proposed identifications.\nI. Balanoglossus - Posterior body region containing much of the gut and gonadal tissue.\nII. Stomochord - Anterior buccal diverticulum historically confused with the chordate notochord.\nIII. Collar - Posterior body region containing much of the gut and gonadal tissue.\nIV. Saccoglossus - Marine burrowing acorn worm used as a hemichordate example.\nWhich of these identifications are correctly matched?",
+    "review": "check whether same learning objective or legitimate retrieval variant"
+  },
+  {
+    "id1": "NEET-BIO11-003342",
+    "id2": "NEET-BIO11-003344",
+    "similarity": 0.8697,
+    "stem1": "Match the terms and distinguishing clues for relation to other floral parts.\nList I: P. Perigynous flower; Q. Mustard; R. Hypogynous flower; S. Epigynous flower\nList II: 1. Common textbook example of a hypogynous flower; 2. Other floral parts borne on the rim of a cup-like receptacle surrounding the ovary without fusion to it in the standard morphological description; 3. Sepals, petals and stamens inserted below a superior ovary; 4. Other floral parts appear to arise above an inferior ovary\nChoose the correct complete mapping.",
+    "stem2": "Match the terms and distinguishing clues for relation to other floral parts.\nList I: P. Perigynous flower; Q. Epigynous flower; R. Hypogynous flower; S. Rose; T. Mustard\nList II: 1. Other floral parts appear to arise above an inferior ovary; 2. Sepals, petals and stamens inserted below a superior ovary; 3. Common textbook example of a hypogynous flower; 4. Common textbook example of a perigynous flower; 5. Other floral parts borne on the rim of a cup-like receptacle surrounding the ovary without fusion to it in the standard morphological description\nChoose the correct complete mapping.",
+    "review": "check whether same learning objective or legitimate retrieval variant"
+  },
+  {
+    "id1": "NEET-BIO11-002377",
+    "id2": "NEET-BIO11-002383",
+    "similarity": 0.8683,
+    "stem1": "For body structures and examples, consider the following proposed identifications.\nI. Trunk - Posterior body region containing much of the gut and gonadal tissue.\nII. Saccoglossus - Anterior buccal diverticulum historically confused with the chordate notochord.\nIII. Balanoglossus - Posterior body region containing much of the gut and gonadal tissue.\nIV. Stomochord - Marine burrowing acorn worm used as a hemichordate example.\nWhich of these identifications are correctly matched?",
+    "stem2": "For body structures and examples, consider the following proposed identifications.\nI. Balanoglossus - Posterior body region containing much of the gut and gonadal tissue.\nII. Stomochord - Anterior buccal diverticulum historically confused with the chordate notochord.\nIII. Collar - Posterior body region containing much of the gut and gonadal tissue.\nIV. Saccoglossus - Marine burrowing acorn worm used as a hemichordate example.\nWhich of these identifications are correctly matched?",
+    "review": "check whether same learning objective or legitimate retrieval variant"
+  },
+  {
+    "id1": "NEET-BIO11-003146",
+    "id2": "NEET-BIO11-003149",
+    "similarity": 0.8671,
+    "stem1": "Two clues from leaf arrangements at nodes are given.\nI. Textbook example of opposite phyllotaxy.\nII. One leaf per node in the conventional comparison.\nWhich terms or examples match I and II, respectively?",
+    "stem2": "Two clues from leaf arrangements at nodes are given.\nI. Textbook example of alternate phyllotaxy.\nII. One leaf per node in the conventional comparison.\nWhich terms or examples match I and II, respectively?",
+    "review": "check whether same learning objective or legitimate retrieval variant"
+  },
+  {
+    "id1": "NEET-BIO11-002562",
+    "id2": "NEET-BIO11-002564",
+    "similarity": 0.867,
+    "stem1": "Match the terms and distinguishing clues for bony fish organisation.\nList I: P. Swim bladder; Q. Bony endoskeleton; R. Lateral line; S. Ctenoid scale\nList II: 1. Gas-containing organ used in buoyancy regulation by many bony fishes; 2. Overlapping scale with small comb-like projections at its exposed margin; 3. Sensory system detecting water movements along the body of many fishes; 4. Predominantly ossified supporting skeleton in typical bony fishes\nChoose the correct complete mapping.",
+    "stem2": "Match the terms and distinguishing clues for bony fish organisation.\nList I: P. Bony endoskeleton; Q. Lateral line; R. Operculum; S. Swim bladder; T. Ctenoid scale\nList II: 1. Predominantly ossified supporting skeleton in typical bony fishes; 2. Covering over the gills of most bony fishes; 3. Sensory system detecting water movements along the body of many fishes; 4. Overlapping scale with small comb-like projections at its exposed margin; 5. Gas-containing organ used in buoyancy regulation by many bony fishes\nChoose the correct complete mapping.",
+    "review": "check whether same learning objective or legitimate retrieval variant"
+  },
+  {
+    "id1": "NEET-BIO11-003308",
+    "id2": "NEET-BIO11-003315",
+    "similarity": 0.8627,
+    "stem1": "For diagnostic flower categories, consider the following proposed identifications.\nI. Zygomorphic flower - Flower divisible into equivalent mirror halves by one principal plane.\nII. Actinomorphic flower - Flower divisible into similar halves by several planes through its centre.\nIII. Staminate flower - Unisexual flower bearing functional carpels but no functional stamens.\nIV. Bisexual flower - Flower without a plane producing comparable mirror halves.\nWhich of these identifications are correctly matched?",
+    "stem2": "For diagnostic flower categories, consider the following proposed identifications.\nI. Bisexual flower - Flower divisible into equivalent mirror halves by one principal plane.\nII. Zygomorphic flower - Flower divisible into equivalent mirror halves by one principal plane.\nIII. Actinomorphic flower - Flower divisible into similar halves by several planes through its centre.\nIV. Staminate flower - Unisexual flower bearing functional stamens but no functional carpels.\nV. Pistillate flower - Unisexual flower bearing functional carpels but no functional stamens.\nWhich of these identifications are correctly matched?",
+    "review": "check whether same learning objective or legitimate retrieval variant"
+  },
+  {
+    "id1": "NEET-BIO11-003308",
+    "id2": "NEET-BIO11-003313",
+    "similarity": 0.8617,
+    "stem1": "For diagnostic flower categories, consider the following proposed identifications.\nI. Zygomorphic flower - Flower divisible into equivalent mirror halves by one principal plane.\nII. Actinomorphic flower - Flower divisible into similar halves by several planes through its centre.\nIII. Staminate flower - Unisexual flower bearing functional carpels but no functional stamens.\nIV. Bisexual flower - Flower without a plane producing comparable mirror halves.\nWhich of these identifications are correctly matched?",
+    "stem2": "For diagnostic flower categories, consider the following proposed identifications.\nI. Actinomorphic flower - Flower divisible into equivalent mirror halves by one principal plane.\nII. Zygomorphic flower - Flower divisible into equivalent mirror halves by one principal plane.\nIII. Staminate flower - Flower divisible into similar halves by several planes through its centre.\nIV. Pistillate flower - Unisexual flower bearing functional stamens but no functional carpels.\nWhich of these identifications are correctly matched?",
+    "review": "check whether same learning objective or legitimate retrieval variant"
+  },
+  {
+    "id1": "NEET-BIO11-000929",
+    "id2": "NEET-BIO11-000933",
+    "similarity": 0.8591,
+    "stem1": "Match the terms and distinguishing clues for structure and genetic material.\nList I: P. Capsomere; Q. Tobacco mosaic virus; R. Viral genome; S. Viroid\nList II: 1. Plant virus classically containing RNA in a helical protein coat; 2. RNA or DNA component carrying hereditary information of a virus; 3. Small infectious RNA lacking a protein capsid; 4. Repeating structural subunit of a viral capsid\nChoose the correct complete mapping.",
+    "stem2": "Match the terms and distinguishing clues for structure and genetic material.\nList I: P. Viral genome; Q. Viroid; R. Capsomere; S. Tobacco mosaic virus; T. Capsid\nList II: 1. Plant virus classically containing RNA in a helical protein coat; 2. Small infectious RNA lacking a protein capsid; 3. Protein shell enclosing viral genetic material; 4. RNA or DNA component carrying hereditary information of a virus; 5. Repeating structural subunit of a viral capsid\nChoose the correct complete mapping.",
+    "review": "check whether same learning objective or legitimate retrieval variant"
+  },
+  {
+    "id1": "NEET-BIO11-000899",
+    "id2": "NEET-BIO11-000903",
+    "similarity": 0.8564,
+    "stem1": "Match the terms and distinguishing clues for reproductive structures by group.\nList I: P. Basidiomycetes; Q. Ascomycetes; R. Phycomycetes; S. Ascocarp\nList II: 1. Fungal group characterised by sexual spores produced in asci; 2. Fruiting structure containing asci; 3. Fungal group characterised by sexual spores borne on basidia; 4. Traditional group including fungi with nonseptate coenocytic mycelium and sporangial spores\nChoose the correct complete mapping.",
+    "stem2": "Match the terms and distinguishing clues for reproductive structures by group.\nList I: P. Basidiomycetes; Q. Basidiocarp; R. Ascomycetes; S. Phycomycetes; T. Ascocarp\nList II: 1. Fungal group characterised by sexual spores borne on basidia; 2. Fruiting structure bearing basidia; 3. Fruiting structure containing asci; 4. Traditional group including fungi with nonseptate coenocytic mycelium and sporangial spores; 5. Fungal group characterised by sexual spores produced in asci\nChoose the correct complete mapping.",
+    "review": "check whether same learning objective or legitimate retrieval variant"
+  },
+  {
+    "id1": "NEET-BIO11-003307",
+    "id2": "NEET-BIO11-003313",
+    "similarity": 0.8555,
+    "stem1": "For diagnostic flower categories, consider the following proposed identifications.\nI. Actinomorphic flower - Flower without a plane producing comparable mirror halves.\nII. Bisexual flower - Flower divisible into equivalent mirror halves by one principal plane.\nIII. Asymmetric flower - Flower divisible into equivalent mirror halves by one principal plane.\nIV. Pistillate flower - Unisexual flower bearing functional carpels but no functional stamens.\nWhich of these identifications are correctly matched?",
+    "stem2": "For diagnostic flower categories, consider the following proposed identifications.\nI. Actinomorphic flower - Flower divisible into equivalent mirror halves by one principal plane.\nII. Zygomorphic flower - Flower divisible into equivalent mirror halves by one principal plane.\nIII. Staminate flower - Flower divisible into similar halves by several planes through its centre.\nIV. Pistillate flower - Unisexual flower bearing functional stamens but no functional carpels.\nWhich of these identifications are correctly matched?",
+    "review": "check whether same learning objective or legitimate retrieval variant"
+  },
+  {
+    "id1": "NEET-BIO11-001839",
+    "id2": "NEET-BIO11-001844",
+    "similarity": 0.8531,
+    "stem1": "Match the terms and distinguishing clues for embryonic layers and spaces.\nList I: P. Endoderm; Q. Mesoglea; R. Triploblastic organisation; S. Diploblastic organisation\nList II: 1. Inner embryonic germ layer lining the primitive digestive region; 2. Gelatinous layer between epidermal and gastrodermal layers in cnidarians; 3. Embryonic body construction with three primary germ layers; 4. Embryonic body construction with two primary germ layers\nChoose the correct complete mapping.",
+    "stem2": "Match the terms and distinguishing clues for embryonic layers and spaces.\nList I: P. Diploblastic organisation; Q. Ectoderm; R. Endoderm; S. Triploblastic organisation; T. Mesoglea\nList II: 1. Gelatinous layer between epidermal and gastrodermal layers in cnidarians; 2. Inner embryonic germ layer lining the primitive digestive region; 3. Embryonic body construction with three primary germ layers; 4. Embryonic body construction with two primary germ layers; 5. Outer embryonic germ layer\nChoose the correct complete mapping.",
+    "review": "check whether same learning objective or legitimate retrieval variant"
+  },
+  {
+    "id1": "NEET-BIO11-000952",
+    "id2": "NEET-BIO11-000954",
+    "similarity": 0.8501,
+    "stem1": "Match the terms and distinguishing clues for partners and associations.\nList I: P. Cyanobacterial photobiont; Q. Phycobiont; R. Mycorrhiza; S. Lichen\nList II: 1. Traditional name for the algal partner of a lichen; 2. Association between a fungus and roots of a plant; 3. Stable association of a fungus with a photosynthetic partner; 4. Lichen partner that is prokaryotic and may fix nitrogen in suitable species\nChoose the correct complete mapping.",
+    "stem2": "Match the terms and distinguishing clues for partners and associations.\nList I: P. Phycobiont; Q. Mycorrhiza; R. Mycobiont; S. Cyanobacterial photobiont; T. Lichen\nList II: 1. Traditional name for the algal partner of a lichen; 2. Lichen partner that is prokaryotic and may fix nitrogen in suitable species; 3. Fungal partner in a lichen; 4. Stable association of a fungus with a photosynthetic partner; 5. Association between a fungus and roots of a plant\nChoose the correct complete mapping.",
+    "review": "check whether same learning objective or legitimate retrieval variant"
+  },
+  {
+    "id1": "NEET-BIO11-003099",
+    "id2": "NEET-BIO11-003104",
+    "similarity": 0.8495,
+    "stem1": "Match the terms and distinguishing clues for leaf vein patterns and structures.\nList I: P. Midrib; Q. Reticulate venation; R. Lateral vein; S. Parallel venation\nList II: 1. Veins and veinlets forming a network in the leaf blade; 2. Vein branching from a principal vein in a leaf blade; 3. Major veins running in a broadly parallel arrangement in the leaf blade; 4. Principal vein extending along the centre of many simple leaves\nChoose the correct complete mapping.",
+    "stem2": "Match the terms and distinguishing clues for leaf vein patterns and structures.\nList I: P. Lateral vein; Q. Midrib; R. Parallel venation; S. Reticulate venation; T. Veinlet\nList II: 1. Principal vein extending along the centre of many simple leaves; 2. Veins and veinlets forming a network in the leaf blade; 3. Vein branching from a principal vein in a leaf blade; 4. Major veins running in a broadly parallel arrangement in the leaf blade; 5. Fine branch of a vascular vein in a leaf\nChoose the correct complete mapping.",
+    "review": "check whether same learning objective or legitimate retrieval variant"
+  },
+  {
+    "id1": "NEET-BIO11-003367",
+    "id2": "NEET-BIO11-003371",
+    "similarity": 0.8487,
+    "stem1": "For sepal and petal arrangement in a bud, consider the following proposed identifications.\nI. China rose - Standard example of twisted aestivation.\nII. Calotropis - Standard example of twisted aestivation.\nIII. Valvate aestivation - Overlapping arrangement not following the regular one-directional twisted pattern.\nIV. Imbricate aestivation - Large standard overlaps wings which overlap the two keel petals in a typical pea flower.\nWhich of these identifications are correctly matched?",
+    "stem2": "For sepal and petal arrangement in a bud, consider the following proposed identifications.\nI. China rose - Standard example of twisted aestivation.\nII. Imbricate aestivation - Adjacent perianth members meet at their margins without overlap.\nIII. Valvate aestivation - Overlapping arrangement not following the regular one-directional twisted pattern.\nIV. Vexillary aestivation - Large standard overlaps wings which overlap the two keel petals in a typical pea flower.\nWhich of these identifications are correctly matched?",
+    "review": "check whether same learning objective or legitimate retrieval variant"
+  },
+  {
+    "id1": "NEET-BIO11-002919",
+    "id2": "NEET-BIO11-002924",
+    "similarity": 0.8478,
+    "stem1": "Match the terms and distinguishing clues for specialised root modifications.\nList I: P. Climbing root; Q. Pneumatophore; R. Stilt root; S. Contractile root\nList II: 1. Oblique supporting root arising from lower stem nodes, as in maize; 2. Root growing upward from waterlogged substrate and facilitating gas exchange; 3. Adventitious root enabling a climber to adhere to a support; 4. Root that shortens and helps draw a bulb or similar organ to an appropriate depth\nChoose the correct complete mapping.",
+    "stem2": "Match the terms and distinguishing clues for specialised root modifications.\nList I: P. Pneumatophore; Q. Stilt root; R. Climbing root; S. Contractile root; T. Prop root\nList II: 1. Root that shortens and helps draw a bulb or similar organ to an appropriate depth; 2. Oblique supporting root arising from lower stem nodes, as in maize; 3. Adventitious root enabling a climber to adhere to a support; 4. Supporting root growing downward from aerial branches, as in banyan; 5. Root growing upward from waterlogged substrate and facilitating gas exchange\nChoose the correct complete mapping.",
+    "review": "check whether same learning objective or legitimate retrieval variant"
+  },
+  {
+    "id1": "NEET-BIO11-000478",
+    "id2": "NEET-BIO11-000480",
+    "similarity": 0.8472,
+    "stem1": "For shapes and arrangements, consider the following proposed identifications.\nI. Coccus - Spherical bacterial cell.\nII. Streptococci - Spherical bacterial cell.\nIII. Vibrio - Curved comma-shaped bacterial cell.\nIV. Staphylococci - Curved comma-shaped bacterial cell.\nWhich of these identifications are correctly matched?",
+    "stem2": "For shapes and arrangements, consider the following proposed identifications.\nI. Coccus - Rod-shaped bacterial cell.\nII. Bacillus - Spherical bacterial cell.\nIII. Vibrio - Curved comma-shaped bacterial cell.\nIV. Spirillum - Curved comma-shaped bacterial cell.\nWhich of these identifications are correctly matched?",
+    "review": "check whether same learning objective or legitimate retrieval variant"
+  },
+  {
+    "id1": "NEET-BIO11-003307",
+    "id2": "NEET-BIO11-003315",
+    "similarity": 0.8472,
+    "stem1": "For diagnostic flower categories, consider the following proposed identifications.\nI. Actinomorphic flower - Flower without a plane producing comparable mirror halves.\nII. Bisexual flower - Flower divisible into equivalent mirror halves by one principal plane.\nIII. Asymmetric flower - Flower divisible into equivalent mirror halves by one principal plane.\nIV. Pistillate flower - Unisexual flower bearing functional carpels but no functional stamens.\nWhich of these identifications are correctly matched?",
+    "stem2": "For diagnostic flower categories, consider the following proposed identifications.\nI. Bisexual flower - Flower divisible into equivalent mirror halves by one principal plane.\nII. Zygomorphic flower - Flower divisible into equivalent mirror halves by one principal plane.\nIII. Actinomorphic flower - Flower divisible into similar halves by several planes through its centre.\nIV. Staminate flower - Unisexual flower bearing functional stamens but no functional carpels.\nV. Pistillate flower - Unisexual flower bearing functional carpels but no functional stamens.\nWhich of these identifications are correctly matched?",
+    "review": "check whether same learning objective or legitimate retrieval variant"
+  },
+  {
+    "id1": "NEET-BIO11-003132",
+    "id2": "NEET-BIO11-003134",
+    "similarity": 0.8468,
+    "stem1": "Match the terms and distinguishing clues for division of the lamina.\nList I: P. Axillary bud at leaf base; Q. Rachis; R. Simple leaf; S. Compound leaf\nList II: 1. Blade divided into distinct leaflets attached to a common axis or point; 2. Feature distinguishing the whole leaf from an individual leaflet in a compound leaf; 3. Blade remains a single unit even if lobed, without complete separation into leaflets; 4. Main elongated axis bearing leaflets in a pinnately compound leaf\nChoose the correct complete mapping.",
+    "stem2": "Match the terms and distinguishing clues for division of the lamina.\nList I: P. Palmately compound leaf; Q. Axillary bud at leaf base; R. Simple leaf; S. Compound leaf; T. Rachis\nList II: 1. Leaflets radiate from a common point, as in silk cotton; 2. Feature distinguishing the whole leaf from an individual leaflet in a compound leaf; 3. Blade remains a single unit even if lobed, without complete separation into leaflets; 4. Blade divided into distinct leaflets attached to a common axis or point; 5. Main elongated axis bearing leaflets in a pinnately compound leaf\nChoose the correct complete mapping.",
+    "review": "check whether same learning objective or legitimate retrieval variant"
+  },
+  {
+    "id1": "NEET-BIO11-001838",
+    "id2": "NEET-BIO11-001841",
+    "similarity": 0.8466,
+    "stem1": "For embryonic layers and spaces, consider the following proposed identifications.\nI. Triploblastic organisation - Inner embryonic germ layer lining the primitive digestive region.\nII. Ectoderm - Outer embryonic germ layer.\nIII. Mesoglea - Outer embryonic germ layer.\nIV. Mesoderm - Middle germ layer in triploblastic animals.\nWhich of these identifications are correctly matched?",
+    "stem2": "For embryonic layers and spaces, consider the following proposed identifications.\nI. Triploblastic organisation - Inner embryonic germ layer lining the primitive digestive region.\nII. Diploblastic organisation - Gelatinous layer between epidermal and gastrodermal layers in cnidarians.\nIII. Ectoderm - Outer embryonic germ layer.\nIV. Mesoderm - Middle germ layer in triploblastic animals.\nWhich of these identifications are correctly matched?",
+    "review": "check whether same learning objective or legitimate retrieval variant"
+  },
+  {
+    "id1": "NEET-BIO11-001777",
+    "id2": "NEET-BIO11-001785",
+    "similarity": 0.845,
+    "stem1": "For levels of structural organisation, consider the following proposed identifications.\nI. Organ level - Food breakdown outside cells in a cavity or tract before absorption.\nII. Intracellular digestion - Different tissues cooperate to form organs, as traditionally illustrated by flatworms.\nIII. Tissue level - Cells are organised into tissues without well-developed discrete organs in the conventional cnidarian description.\nIV. Extracellular digestion - Food particles digested inside cells after uptake.\nWhich of these identifications are correctly matched?",
+    "stem2": "For levels of structural organisation, consider the following proposed identifications.\nI. Intracellular digestion - Food particles digested inside cells after uptake.\nII. Organ-system level - Cells are organised into tissues without well-developed discrete organs in the conventional cnidarian description.\nIII. Organ level - Different tissues cooperate to form organs, as traditionally illustrated by flatworms.\nIV. Extracellular digestion - Food breakdown outside cells in a cavity or tract before absorption.\nV. Tissue level - Cells are organised into tissues without well-developed discrete organs in the conventional cnidarian description.\nWhich of these identifications are correctly matched?",
+    "review": "check whether same learning objective or legitimate retrieval variant"
+  },
+  {
+    "id1": "NEET-BIO11-002918",
+    "id2": "NEET-BIO11-002920",
+    "similarity": 0.8433,
+    "stem1": "For specialised root modifications, consider the following proposed identifications.\nI. Haustorium - Specialised intrusive organ connecting a parasitic plant to host tissues.\nII. Climbing root - Oblique supporting root arising from lower stem nodes, as in maize.\nIII. Stilt root - Oblique supporting root arising from lower stem nodes, as in maize.\nIV. Contractile root - Specialised intrusive organ connecting a parasitic plant to host tissues.\nWhich of these identifications are correctly matched?",
+    "stem2": "For specialised root modifications, consider the following proposed identifications.\nI. Prop root - Oblique supporting root arising from lower stem nodes, as in maize.\nII. Climbing root - Oblique supporting root arising from lower stem nodes, as in maize.\nIII. Pneumatophore - Oblique supporting root arising from lower stem nodes, as in maize.\nIV. Haustorium - Specialised intrusive organ connecting a parasitic plant to host tissues.\nWhich of these identifications are correctly matched?",
+    "review": "check whether same learning objective or legitimate retrieval variant"
+  },
+  {
+    "id1": "NEET-BIO11-003307",
+    "id2": "NEET-BIO11-003310",
+    "similarity": 0.8433,
+    "stem1": "For diagnostic flower categories, consider the following proposed identifications.\nI. Actinomorphic flower - Flower without a plane producing comparable mirror halves.\nII. Bisexual flower - Flower divisible into equivalent mirror halves by one principal plane.\nIII. Asymmetric flower - Flower divisible into equivalent mirror halves by one principal plane.\nIV. Pistillate flower - Unisexual flower bearing functional carpels but no functional stamens.\nWhich of these identifications are correctly matched?",
+    "stem2": "For diagnostic flower categories, consider the following proposed identifications.\nI. Pistillate flower - Flower divisible into equivalent mirror halves by one principal plane.\nII. Staminate flower - Unisexual flower bearing functional carpels but no functional stamens.\nIII. Asymmetric flower - Flower divisible into similar halves by several planes through its centre.\nIV. Zygomorphic flower - Flower divisible into equivalent mirror halves by one principal plane.\nWhich of these identifications are correctly matched?",
+    "review": "check whether same learning objective or legitimate retrieval variant"
+  },
+  {
+    "id1": "NEET-BIO11-001250",
+    "id2": "NEET-BIO11-001251",
+    "similarity": 0.843,
+    "stem1": "For life form and structures, consider the following proposed identifications.\nI. Antheridium - Diploid cell in a sporophyte that undergoes meiosis to produce haploid spores.\nII. Archegonium - Dominant photosynthetic haploid generation in typical bryophytes.\nIII. Sporophyte - Female gametangium containing the egg.\nIV. Spore mother cell - Diploid cell in a sporophyte that undergoes meiosis to produce haploid spores.\nWhich of these identifications are correctly matched?",
+    "stem2": "For life form and structures, consider the following proposed identifications.\nI. Spore mother cell - Diploid cell in a sporophyte that undergoes meiosis to produce haploid spores.\nII. Archegonium - Dominant photosynthetic haploid generation in typical bryophytes.\nIII. Antheridium - Male gametangium producing motile male gametes.\nIV. Sporophyte - Diploid cell in a sporophyte that undergoes meiosis to produce haploid spores.\nWhich of these identifications are correctly matched?",
+    "review": "check whether same learning objective or legitimate retrieval variant"
+  },
+  {
+    "id1": "NEET-BIO11-002978",
+    "id2": "NEET-BIO11-002981",
+    "similarity": 0.8428,
+    "stem1": "For storage and perennation, consider the following proposed identifications.\nI. Rhizome - Axillary bud or bud group on a stem tuber.\nII. Potato eye - Axillary bud or bud group on a stem tuber.\nIII. Bulb - Solid swollen underground stem with dry scale leaves, as in Colocasia.\nIV. Corm - Solid swollen underground stem with dry scale leaves, as in Colocasia.\nWhich of these identifications are correctly matched?",
+    "stem2": "For storage and perennation, consider the following proposed identifications.\nI. Potato eye - Axillary bud or bud group on a stem tuber.\nII. Bulb - Solid swollen underground stem with dry scale leaves, as in Colocasia.\nIII. Rhizome - Modified leaf storing reserves in an onion bulb.\nIV. Corm - Solid swollen underground stem with dry scale leaves, as in Colocasia.\nWhich of these identifications are correctly matched?",
+    "review": "check whether same learning objective or legitimate retrieval variant"
+  },
+  {
+    "id1": "NEET-BIO11-000400",
+    "id2": "NEET-BIO11-000401",
+    "similarity": 0.8424,
+    "stem1": "In reading binomial names, which term or example is most specifically identified by this clue?\nFirst word of a standard two-word species name.",
+    "stem2": "In reading binomial names, which term or example is most specifically identified by this clue?\nSecond word of a standard two-word species name.",
+    "review": "check whether same learning objective or legitimate retrieval variant"
+  },
+  {
+    "id1": "NEET-BIO11-000366",
+    "id2": "NEET-BIO11-000367",
+    "similarity": 0.842,
+    "stem1": "In scientific names and ranks of familiar plants, which term or example is most specifically identified by this clue?\nGenus of mango.",
+    "stem2": "In scientific names and ranks of familiar plants, which term or example is most specifically identified by this clue?\nGenus of wheat.",
+    "review": "check whether same learning objective or legitimate retrieval variant"
+  },
+  {
+    "id1": "NEET-BIO11-001841",
+    "id2": "NEET-BIO11-001845",
+    "similarity": 0.8418,
+    "stem1": "For embryonic layers and spaces, consider the following proposed identifications.\nI. Triploblastic organisation - Inner embryonic germ layer lining the primitive digestive region.\nII. Diploblastic organisation - Gelatinous layer between epidermal and gastrodermal layers in cnidarians.\nIII. Ectoderm - Outer embryonic germ layer.\nIV. Mesoderm - Middle germ layer in triploblastic animals.\nWhich of these identifications are correctly matched?",
+    "stem2": "For embryonic layers and spaces, consider the following proposed identifications.\nI. Mesoderm - Middle germ layer in triploblastic animals.\nII. Diploblastic organisation - Gelatinous layer between epidermal and gastrodermal layers in cnidarians.\nIII. Mesoglea - Gelatinous layer between epidermal and gastrodermal layers in cnidarians.\nIV. Endoderm - Inner embryonic germ layer lining the primitive digestive region.\nV. Ectoderm - Outer embryonic germ layer.\nWhich of these identifications are correctly matched?",
+    "review": "check whether same learning objective or legitimate retrieval variant"
+  },
+  {
+    "id1": "NEET-BIO11-000555",
+    "id2": "NEET-BIO11-000560",
+    "similarity": 0.8415,
+    "stem1": "Two clues from habitats and adaptive traits are given.\nI. Cyanobacterial species commonly forming conspicuous gelatinous terrestrial mats.\nII. Archaea adapted to hot acidic environments.\nWhich terms or examples match I and II, respectively?",
+    "stem2": "Two clues from habitats and adaptive traits are given.\nI. Cyanobacterial species commonly forming conspicuous gelatinous terrestrial mats.\nII. Archaea adapted to highly saline environments.\nWhich terms or examples match I and II, respectively?",
+    "review": "check whether same learning objective or legitimate retrieval variant"
+  },
+  {
+    "id1": "NEET-BIO11-001837",
+    "id2": "NEET-BIO11-001840",
+    "similarity": 0.8413,
+    "stem1": "For embryonic layers and spaces, consider the following proposed identifications.\nI. Mesoglea - Middle germ layer in triploblastic animals.\nII. Diploblastic organisation - Outer embryonic germ layer.\nIII. Endoderm - Inner embryonic germ layer lining the primitive digestive region.\nIV. Triploblastic organisation - Middle germ layer in triploblastic animals.\nWhich of these identifications are correctly matched?",
+    "stem2": "For embryonic layers and spaces, consider the following proposed identifications.\nI. Mesoderm - Middle germ layer in triploblastic animals.\nII. Mesoglea - Inner embryonic germ layer lining the primitive digestive region.\nIII. Endoderm - Outer embryonic germ layer.\nIV. Ectoderm - Middle germ layer in triploblastic animals.\nWhich of these identifications are correctly matched?",
+    "review": "check whether same learning objective or legitimate retrieval variant"
+  },
+  {
+    "id1": "NEET-BIO11-003308",
+    "id2": "NEET-BIO11-003310",
+    "similarity": 0.8403,
+    "stem1": "For diagnostic flower categories, consider the following proposed identifications.\nI. Zygomorphic flower - Flower divisible into equivalent mirror halves by one principal plane.\nII. Actinomorphic flower - Flower divisible into similar halves by several planes through its centre.\nIII. Staminate flower - Unisexual flower bearing functional carpels but no functional stamens.\nIV. Bisexual flower - Flower without a plane producing comparable mirror halves.\nWhich of these identifications are correctly matched?",
+    "stem2": "For diagnostic flower categories, consider the following proposed identifications.\nI. Pistillate flower - Flower divisible into equivalent mirror halves by one principal plane.\nII. Staminate flower - Unisexual flower bearing functional carpels but no functional stamens.\nIII. Asymmetric flower - Flower divisible into similar halves by several planes through its centre.\nIV. Zygomorphic flower - Flower divisible into equivalent mirror halves by one principal plane.\nWhich of these identifications are correctly matched?",
+    "review": "check whether same learning objective or legitimate retrieval variant"
+  },
+  {
+    "id1": "NEET-BIO11-000327",
+    "id2": "NEET-BIO11-000334",
+    "similarity": 0.8402,
+    "stem1": "For ranks and relative inclusiveness, consider the following proposed identifications.\nI. Genus - Rank immediately above species and below family.\nII. Kingdom - Rank immediately above genus and below order.\nIII. Order - Rank immediately above genus and below order.\nIV. Class - Rank between order and phylum or division.\nWhich of these identifications are correctly matched?",
+    "stem2": "For ranks and relative inclusiveness, consider the following proposed identifications.\nI. Class - Rank between order and phylum or division.\nII. Species - Basic rank below genus.\nIII. Order - Rank immediately above genus and below order.\nIV. Genus - Rank immediately above species and below family.\nV. Family - Rank immediately above genus and below order.\nWhich of these identifications are correctly matched?",
+    "review": "check whether same learning objective or legitimate retrieval variant"
+  },
+  {
+    "id1": "NEET-BIO11-001547",
+    "id2": "NEET-BIO11-001554",
+    "similarity": 0.8373,
+    "stem1": "For sporangial organisation and habitat, consider the following proposed identifications.\nI. Marsilea - Hard protective reproductive structure containing sori.\nII. Sporocarp of Marsilea - Floating aquatic heterosporous fern with paired floating leaves and submerged divided leaf.\nIII. Annulus of fern sporangium - Terminal cone-like reproductive structure with sporangiophores.\nIV. Sporangiophore - Spore-bearing structure in the horsetail strobilus.\nWhich of these identifications are correctly matched?",
+    "stem2": "For sporangial organisation and habitat, consider the following proposed identifications.\nI. Marsilea - Hard protective reproductive structure containing sori.\nII. Salvinia - Floating aquatic heterosporous fern with paired floating leaves and submerged divided leaf.\nIII. Strobilus of Equisetum - Terminal cone-like reproductive structure with sporangiophores.\nIV. Sporocarp of Marsilea - Hard protective reproductive structure containing sori.\nV. Sporangiophore - Spore-bearing structure in the horsetail strobilus.\nWhich of these identifications are correctly matched?",
+    "review": "check whether same learning objective or legitimate retrieval variant"
+  },
+  {
+    "id1": "NEET-BIO11-001609",
+    "id2": "NEET-BIO11-001615",
+    "similarity": 0.8368,
+    "stem1": "Match the terms and distinguishing clues for distinctive growth forms.\nList I: P. Pinus; Q. Cedrus; R. Sequoia; S. Ginkgo\nList II: 1. Gymnosperm with fan-shaped leaves and dichotomous leaf venation; 2. True cedar with many needles clustered on short shoots; 3. Very tall evergreen conifer represented by the coast redwood; 4. Conifer bearing needles in fascicles and woody seed cones\nChoose the correct complete mapping.",
+    "stem2": "Match the terms and distinguishing clues for distinctive growth forms.\nList I: P. Pinus; Q. Cedrus; R. Sequoia; S. Ginkgo; T. Gnetum\nList II: 1. Gymnosperm with broad leaves and vessel elements in its wood; 2. Conifer bearing needles in fascicles and woody seed cones; 3. True cedar with many needles clustered on short shoots; 4. Very tall evergreen conifer represented by the coast redwood; 5. Gymnosperm with fan-shaped leaves and dichotomous leaf venation\nChoose the correct complete mapping.",
+    "review": "check whether same learning objective or legitimate retrieval variant"
+  },
+  {
+    "id1": "NEET-BIO11-001009",
+    "id2": "NEET-BIO11-001015",
+    "similarity": 0.8358,
+    "stem1": "Match the terms and distinguishing clues for pigments and colour.\nList I: P. Fucoxanthin; Q. Phycoerythrin; R. Chlorophyll a; S. Phycocyanin\nList II: 1. Xanthophyll chiefly responsible for the characteristic brown colour of brown algae; 2. Blue light-harvesting phycobiliprotein, contrasting with red phycoerythrin; 3. Core photosynthetic pigment present across the three major textbook algal classes; 4. Red phycobiliprotein contributing to colour in red algae\nChoose the correct complete mapping.",
+    "stem2": "Match the terms and distinguishing clues for pigments and colour.\nList I: P. Fucoxanthin; Q. Chlorophyll b; R. Chlorophyll a; S. Phycoerythrin; T. Phycocyanin\nList II: 1. Xanthophyll chiefly responsible for the characteristic brown colour of brown algae; 2. Blue light-harvesting phycobiliprotein, contrasting with red phycoerythrin; 3. Red phycobiliprotein contributing to colour in red algae; 4. Accessory chlorophyll characteristic of green algae rather than brown or red algae; 5. Core photosynthetic pigment present across the three major textbook algal classes\nChoose the correct complete mapping.",
+    "review": "check whether same learning objective or legitimate retrieval variant"
+  },
+  {
+    "id1": "NEET-BIO11-000982",
+    "id2": "NEET-BIO11-000985",
+    "similarity": 0.8346,
+    "stem1": "Match the terms and distinguishing clues for growth forms of algal examples.\nList I: P. Spirogyra; Q. Chlamydomonas; R. Chara; S. Ulothrix\nList II: 1. Unbranched green filament with a basal holdfast cell and girdle-shaped chloroplasts; 2. Green alga with conspicuous nodes, internodes and whorled branches; 3. Motile unicellular green alga with two flagella in a typical vegetative cell; 4. Unbranched freshwater filament with spiral chloroplasts\nChoose the correct complete mapping.",
+    "stem2": "Match the terms and distinguishing clues for growth forms of algal examples.\nList I: P. Chlamydomonas; Q. Chara; R. Volvox; S. Spirogyra; T. Ulothrix\nList II: 1. Unbranched freshwater filament with spiral chloroplasts; 2. Unbranched green filament with a basal holdfast cell and girdle-shaped chloroplasts; 3. Green alga with conspicuous nodes, internodes and whorled branches; 4. Motile unicellular green alga with two flagella in a typical vegetative cell; 5. Motile spherical colony containing many coordinated cells\nChoose the correct complete mapping.",
+    "review": "check whether same learning objective or legitimate retrieval variant"
+  },
+  {
+    "id1": "NEET-BIO11-002348",
+    "id2": "NEET-BIO11-002350",
+    "similarity": 0.834,
+    "stem1": "For body plan and water vascular system, consider the following proposed identifications.\nI. Adult echinoderm symmetry - Usually pentaradial arrangement around an oral-aboral axis.\nII. Tube foot - Internal skeletal plate or element characteristic of echinoderms.\nIII. Madreporite - Hydraulic appendage used in locomotion, attachment or feeding.\nIV. Echinoderm larval symmetry - Typically bilateral organisation before metamorphosis.\nWhich of these identifications are correctly matched?",
+    "stem2": "For body plan and water vascular system, consider the following proposed identifications.\nI. Ampulla - Usually pentaradial arrangement around an oral-aboral axis.\nII. Adult echinoderm symmetry - Hydraulic appendage used in locomotion, attachment or feeding.\nIII. Madreporite - Internal skeletal plate or element characteristic of echinoderms.\nIV. Echinoderm larval symmetry - Typically bilateral organisation before metamorphosis.\nWhich of these identifications are correctly matched?",
+    "review": "check whether same learning objective or legitimate retrieval variant"
+  },
+  {
+    "id1": "NEET-BIO11-003134",
+    "id2": "NEET-BIO11-003135",
+    "similarity": 0.8336,
+    "stem1": "Match the terms and distinguishing clues for division of the lamina.\nList I: P. Palmately compound leaf; Q. Axillary bud at leaf base; R. Simple leaf; S. Compound leaf; T. Rachis\nList II: 1. Leaflets radiate from a common point, as in silk cotton; 2. Feature distinguishing the whole leaf from an individual leaflet in a compound leaf; 3. Blade remains a single unit even if lobed, without complete separation into leaflets; 4. Blade divided into distinct leaflets attached to a common axis or point; 5. Main elongated axis bearing leaflets in a pinnately compound leaf\nChoose the correct complete mapping.",
+    "stem2": "For division of the lamina, consider the following proposed identifications.\nI. Axillary bud at leaf base - Feature distinguishing the whole leaf from an individual leaflet in a compound leaf.\nII. Simple leaf - Blade remains a single unit even if lobed, without complete separation into leaflets.\nIII. Palmately compound leaf - Leaflets radiate from a common point, as in silk cotton.\nIV. Rachis - Main elongated axis bearing leaflets in a pinnately compound leaf.\nV. Pinnately compound leaf - Blade divided into distinct leaflets attached to a common axis or point.\nWhich of these identifications are correctly matched?",
+    "review": "check whether same learning objective or legitimate retrieval variant"
+  },
+  {
+    "id1": "NEET-BIO11-001522",
+    "id2": "NEET-BIO11-001523",
+    "similarity": 0.8326,
+    "stem1": "Match the terms and distinguishing clues for fertilisation and generation transitions.\nList I: P. Fern spore; Q. Fern zygote; R. Fern antheridium; S. Fern embryo\nList II: 1. Gametophyte structure releasing motile sperm; 2. Diploid cell formed by fusion of the egg and sperm; 3. Haploid dispersal cell capable of germinating into a prothallus; 4. Young sporophyte developing from the fertilised egg on the gametophyte\nChoose the correct complete mapping.",
+    "stem2": "Match the terms and distinguishing clues for fertilisation and generation transitions.\nList I: P. Fern antheridium; Q. Fern archegonium; R. Fern embryo; S. Fern spore; T. Fern zygote\nList II: 1. Gametophyte structure housing the egg and receiving sperm; 2. Gametophyte structure releasing motile sperm; 3. Young sporophyte developing from the fertilised egg on the gametophyte; 4. Haploid dispersal cell capable of germinating into a prothallus; 5. Diploid cell formed by fusion of the egg and sperm\nChoose the correct complete mapping.",
+    "review": "check whether same learning objective or legitimate retrieval variant"
+  },
+  {
+    "id1": "NEET-BIO11-003133",
+    "id2": "NEET-BIO11-003135",
+    "similarity": 0.8322,
+    "stem1": "For division of the lamina, consider the following proposed identifications.\nI. Axillary bud at leaf base - Main elongated axis bearing leaflets in a pinnately compound leaf.\nII. Simple leaf - Blade remains a single unit even if lobed, without complete separation into leaflets.\nIII. Pinnately compound leaf - Leaflets radiate from a common point, as in silk cotton.\nIV. Compound leaf - Main elongated axis bearing leaflets in a pinnately compound leaf.\nWhich of these identifications are correctly matched?",
+    "stem2": "For division of the lamina, consider the following proposed identifications.\nI. Axillary bud at leaf base - Feature distinguishing the whole leaf from an individual leaflet in a compound leaf.\nII. Simple leaf - Blade remains a single unit even if lobed, without complete separation into leaflets.\nIII. Palmately compound leaf - Leaflets radiate from a common point, as in silk cotton.\nIV. Rachis - Main elongated axis bearing leaflets in a pinnately compound leaf.\nV. Pinnately compound leaf - Blade divided into distinct leaflets attached to a common axis or point.\nWhich of these identifications are correctly matched?",
+    "review": "check whether same learning objective or legitimate retrieval variant"
+  },
+  {
+    "id1": "NEET-BIO11-001011",
+    "id2": "NEET-BIO11-001014",
+    "similarity": 0.8316,
+    "stem1": "For pigments and colour, consider the following proposed identifications.\nI. Phycocyanin - Xanthophyll chiefly responsible for the characteristic brown colour of brown algae.\nII. Phycoerythrin - Accessory chlorophyll characteristic of green algae rather than brown or red algae.\nIII. Fucoxanthin - Xanthophyll chiefly responsible for the characteristic brown colour of brown algae.\nIV. Chlorophyll c - Accessory chlorophyll characteristic of brown algae in the textbook comparison.\nWhich of these identifications are correctly matched?",
+    "stem2": "For pigments and colour, consider the following proposed identifications.\nI. Phycocyanin - Accessory chlorophyll characteristic of brown algae in the textbook comparison.\nII. Chlorophyll b - Accessory chlorophyll characteristic of green algae rather than brown or red algae.\nIII. Fucoxanthin - Xanthophyll chiefly responsible for the characteristic brown colour of brown algae.\nIV. Chlorophyll c - Accessory chlorophyll characteristic of brown algae in the textbook comparison.\nV. Chlorophyll a - Core photosynthetic pigment present across the three major textbook algal classes.\nWhich of these identifications are correctly matched?",
+    "review": "check whether same learning objective or legitimate retrieval variant"
+  },
+  {
+    "id1": "NEET-BIO11-000902",
+    "id2": "NEET-BIO11-000905",
+    "similarity": 0.8315,
+    "stem1": "Match the terms and distinguishing clues for reproductive structures by group.\nList I: P. Basidiomycetes; Q. Phycomycetes; R. Deuteromycetes; S. Ascocarp\nList II: 1. Fungal group characterised by sexual spores borne on basidia; 2. Traditional group including fungi with nonseptate coenocytic mycelium and sporangial spores; 3. Fruiting structure containing asci; 4. Historical grouping for fungi classified using known asexual stages only\nChoose the correct complete mapping.",
+    "stem2": "Match the terms and distinguishing clues for reproductive structures by group.\nList I: P. Basidiomycetes; Q. Ascocarp; R. Ascomycetes; S. Phycomycetes; T. Deuteromycetes\nList II: 1. Fungal group characterised by sexual spores produced in asci; 2. Fungal group characterised by sexual spores borne on basidia; 3. Fruiting structure containing asci; 4. Traditional group including fungi with nonseptate coenocytic mycelium and sporangial spores; 5. Historical grouping for fungi classified using known asexual stages only\nChoose the correct complete mapping.",
+    "review": "check whether same learning objective or legitimate retrieval variant"
+  },
+  {
+    "id1": "NEET-BIO11-003158",
+    "id2": "NEET-BIO11-003163",
+    "similarity": 0.8298,
+    "stem1": "For leaf arrangements at nodes, consider the following proposed identifications.\nI. Calotropis - Textbook example of opposite phyllotaxy.\nII. Whorled phyllotaxy - Two leaves borne at the same node on opposite sides of the stem.\nIII. Alstonia - Textbook example of whorled phyllotaxy.\nIV. Alternate phyllotaxy - Textbook example of whorled phyllotaxy.\nWhich of these identifications are correctly matched?",
+    "stem2": "For leaf arrangements at nodes, consider the following proposed identifications.\nI. Alstonia - Textbook example of whorled phyllotaxy.\nII. Calotropis - More than two leaves borne at one node in a ring.\nIII. Whorled phyllotaxy - Textbook example of alternate phyllotaxy.\nIV. Alternate phyllotaxy - Textbook example of whorled phyllotaxy.\nWhich of these identifications are correctly matched?",
+    "review": "check whether same learning objective or legitimate retrieval variant"
+  },
+  {
+    "id1": "NEET-BIO11-001642",
+    "id2": "NEET-BIO11-001645",
+    "similarity": 0.8293,
+    "stem1": "Match the terms and distinguishing clues for adaptive structures.\nList I: P. Mycorrhizal roots of Pinus; Q. Thick leaf cuticle; R. Sunken stomata; S. Transfusion tissue\nList II: 1. Waxy outer layer reducing water loss from aerial plant surfaces; 2. Tissue in many conifer needles involved in transfer between vascular bundles and mesophyll; 3. Stomatal pores recessed below the epidermal surface in many xeromorphic leaves; 4. Roots associated with fungi that assist nutrient acquisition\nChoose the correct complete mapping.",
+    "stem2": "Match the terms and distinguishing clues for adaptive structures.\nList I: P. Needle leaves of Pinus; Q. Thick leaf cuticle; R. Sunken stomata; S. Transfusion tissue; T. Mycorrhizal roots of Pinus\nList II: 1. Tissue in many conifer needles involved in transfer between vascular bundles and mesophyll; 2. Stomatal pores recessed below the epidermal surface in many xeromorphic leaves; 3. Narrow leaves helping limit surface area for water loss; 4. Waxy outer layer reducing water loss from aerial plant surfaces; 5. Roots associated with fungi that assist nutrient acquisition\nChoose the correct complete mapping.",
+    "review": "check whether same learning objective or legitimate retrieval variant"
+  },
+  {
+    "id1": "NEET-BIO11-000528",
+    "id2": "NEET-BIO11-000530",
+    "similarity": 0.8287,
+    "stem1": "Two clues from examples of bacterial activity are given.\nI. Symbiotic nitrogen fixation in legume root nodules.\nII. Oxidation of nitrite to nitrate.\nWhich terms or examples match I and II, respectively?",
+    "stem2": "Two clues from examples of bacterial activity are given.\nI. Symbiotic nitrogen fixation in legume root nodules.\nII. Oxidation of ammonia to nitrite.\nWhich terms or examples match I and II, respectively?",
+    "review": "check whether same learning objective or legitimate retrieval variant"
+  },
+  {
+    "id1": "NEET-BIO11-003309",
+    "id2": "NEET-BIO11-003314",
+    "similarity": 0.8286,
+    "stem1": "Match the terms and distinguishing clues for diagnostic flower categories.\nList I: P. Staminate flower; Q. Bisexual flower; R. Asymmetric flower; S. Zygomorphic flower\nList II: 1. Flower divisible into equivalent mirror halves by one principal plane; 2. Flower containing both functional male and female reproductive organs in the usual morphological sense; 3. Flower without a plane producing comparable mirror halves; 4. Unisexual flower bearing functional stamens but no functional carpels\nChoose the correct complete mapping.",
+    "stem2": "Match the terms and distinguishing clues for diagnostic flower categories.\nList I: P. Bisexual flower; Q. Actinomorphic flower; R. Zygomorphic flower; S. Staminate flower; T. Pistillate flower\nList II: 1. Flower divisible into equivalent mirror halves by one principal plane; 2. Flower containing both functional male and female reproductive organs in the usual morphological sense; 3. Flower divisible into similar halves by several planes through its centre; 4. Unisexual flower bearing functional stamens but no functional carpels; 5. Unisexual flower bearing functional carpels but no functional stamens\nChoose the correct complete mapping.",
+    "review": "check whether same learning objective or legitimate retrieval variant"
+  },
+  {
+    "id1": "NEET-BIO11-001489",
+    "id2": "NEET-BIO11-001493",
+    "similarity": 0.8283,
+    "stem1": "Match the terms and distinguishing clues for homosporous and heterosporous forms.\nList I: P. Microsporangium; Q. Megasporangium; R. Megaspore; S. Homospory\nList II: 1. Sporangium in which microspores develop; 2. Sporangium in which megaspores develop; 3. Production of one morphological type of spore; 4. Larger spore that gives rise to the female gametophyte in a heterosporous plant\nChoose the correct complete mapping.",
+    "stem2": "Match the terms and distinguishing clues for homosporous and heterosporous forms.\nList I: P. Megaspore; Q. Megasporangium; R. Microsporangium; S. Microspore; T. Homospory\nList II: 1. Sporangium in which megaspores develop; 2. Sporangium in which microspores develop; 3. Production of one morphological type of spore; 4. Larger spore that gives rise to the female gametophyte in a heterosporous plant; 5. Smaller spore that gives rise to the male gametophyte in a heterosporous plant\nChoose the correct complete mapping.",
+    "review": "check whether same learning objective or legitimate retrieval variant"
+  },
+  {
+    "id1": "NEET-BIO11-000512",
+    "id2": "NEET-BIO11-000513",
+    "similarity": 0.8274,
+    "stem1": "Match the terms and distinguishing clues for energy and carbon sources.\nList I: P. Photoheterotroph; Q. Chemoautotroph; R. Photoautotroph; S. Saprotroph\nList II: 1. Uses light as an energy source but requires organic carbon; 2. Obtains energy from oxidation of inorganic substances and fixes carbon dioxide; 3. Feeds on dead organic matter through external digestion and absorption; 4. Uses light energy and inorganic carbon to synthesise organic food\nChoose the correct complete mapping.",
+    "stem2": "Match the terms and distinguishing clues for energy and carbon sources.\nList I: P. Photoautotroph; Q. Chemoautotroph; R. Saprotroph; S. Mutualist; T. Photoheterotroph\nList II: 1. Uses light energy and inorganic carbon to synthesise organic food; 2. Feeds on dead organic matter through external digestion and absorption; 3. Participates in a relationship that benefits both biological partners; 4. Uses light as an energy source but requires organic carbon; 5. Obtains energy from oxidation of inorganic substances and fixes carbon dioxide\nChoose the correct complete mapping.",
+    "review": "check whether same learning objective or legitimate retrieval variant"
+  },
+  {
+    "id1": "NEET-BIO11-002827",
+    "id2": "NEET-BIO11-002831",
+    "similarity": 0.8267,
+    "stem1": "For origin and organisation of roots, consider the following proposed identifications.\nI. Adventitious root - Root developing directly from the embryonic radicle.\nII. Root hair - Unicellular extension of a root epidermal cell increasing absorptive surface.\nIII. Fibrous root system - Primary root persists and gives rise to lateral branches in a typical dicot seedling.\nIV. Lateral root - Many roots of similar calibre arise near the stem base, typical of many monocots.\nWhich of these identifications are correctly matched?",
+    "stem2": "For origin and organisation of roots, consider the following proposed identifications.\nI. Adventitious root - Root developing directly from the embryonic radicle.\nII. Primary root - Root developing directly from the embryonic radicle.\nIII. Fibrous root system - Primary root persists and gives rise to lateral branches in a typical dicot seedling.\nIV. Root hair - Unicellular extension of a root epidermal cell increasing absorptive surface.\nWhich of these identifications are correctly matched?",
+    "review": "check whether same learning objective or legitimate retrieval variant"
+  },
+  {
+    "id1": "NEET-BIO11-001475",
+    "id2": "NEET-BIO11-001487",
+    "similarity": 0.8265,
+    "stem1": "Two clues from homosporous and heterosporous forms are given.\nI. Larger spore that gives rise to the female gametophyte in a heterosporous plant.\nII. Smaller spore that gives rise to the male gametophyte in a heterosporous plant.\nWhich terms or examples match I and II, respectively?",
+    "stem2": "For homosporous and heterosporous forms, consider the following proposed identifications.\nI. Megasporangium - Smaller spore that gives rise to the male gametophyte in a heterosporous plant.\nII. Homospory - Larger spore that gives rise to the female gametophyte in a heterosporous plant.\nIII. Megaspore - Larger spore that gives rise to the female gametophyte in a heterosporous plant.\nIV. Microsporangium - Larger spore that gives rise to the female gametophyte in a heterosporous plant.\nWhich of these identifications are correctly matched?",
+    "review": "check whether same learning objective or legitimate retrieval variant"
+  },
+  {
+    "id1": "NEET-BIO11-003223",
+    "id2": "NEET-BIO11-003225",
+    "similarity": 0.8265,
+    "stem1": "For main axis growth and sequence, consider the following proposed identifications.\nI. Basipetal floral sequence - Older flowers occur lower on an elongated axis and younger flowers nearer its tip.\nII. Cymose inflorescence - Older flower near the centre and younger flowers toward the outside.\nIII. Centrifugal floral sequence - Older flower near the centre and younger flowers toward the outside.\nIV. Acropetal floral sequence - Main axis typically continues growing while flowers arise laterally.\nWhich of these identifications are correctly matched?",
+    "stem2": "For main axis growth and sequence, consider the following proposed identifications.\nI. Basipetal floral sequence - Older flowers occur lower on an elongated axis and younger flowers nearer its tip.\nII. Acropetal floral sequence - Older flowers occur lower on an elongated axis and younger flowers nearer its tip.\nIII. Centripetal floral sequence - Older flowers toward the outside and younger flowers toward the centre.\nIV. Centrifugal floral sequence - Older flower near the centre and younger flowers toward the outside.\nV. Cymose inflorescence - Main axis terminates in a flower and subsequent growth occurs from lateral axes.\nWhich of these identifications are correctly matched?",
+    "review": "check whether same learning objective or legitimate retrieval variant"
+  },
+  {
+    "id1": "NEET-BIO11-003307",
+    "id2": "NEET-BIO11-003308",
+    "similarity": 0.8262,
+    "stem1": "For diagnostic flower categories, consider the following proposed identifications.\nI. Actinomorphic flower - Flower without a plane producing comparable mirror halves.\nII. Bisexual flower - Flower divisible into equivalent mirror halves by one principal plane.\nIII. Asymmetric flower - Flower divisible into equivalent mirror halves by one principal plane.\nIV. Pistillate flower - Unisexual flower bearing functional carpels but no functional stamens.\nWhich of these identifications are correctly matched?",
+    "stem2": "For diagnostic flower categories, consider the following proposed identifications.\nI. Zygomorphic flower - Flower divisible into equivalent mirror halves by one principal plane.\nII. Actinomorphic flower - Flower divisible into similar halves by several planes through its centre.\nIII. Staminate flower - Unisexual flower bearing functional carpels but no functional stamens.\nIV. Bisexual flower - Flower without a plane producing comparable mirror halves.\nWhich of these identifications are correctly matched?",
+    "review": "check whether same learning objective or legitimate retrieval variant"
+  },
+  {
+    "id1": "NEET-BIO11-001012",
+    "id2": "NEET-BIO11-001015",
+    "similarity": 0.826,
+    "stem1": "Match the terms and distinguishing clues for pigments and colour.\nList I: P. Fucoxanthin; Q. Chlorophyll a; R. Phycoerythrin; S. Chlorophyll c\nList II: 1. Xanthophyll chiefly responsible for the characteristic brown colour of brown algae; 2. Accessory chlorophyll characteristic of brown algae in the textbook comparison; 3. Red phycobiliprotein contributing to colour in red algae; 4. Core photosynthetic pigment present across the three major textbook algal classes\nChoose the correct complete mapping.",
+    "stem2": "Match the terms and distinguishing clues for pigments and colour.\nList I: P. Fucoxanthin; Q. Chlorophyll b; R. Chlorophyll a; S. Phycoerythrin; T. Phycocyanin\nList II: 1. Xanthophyll chiefly responsible for the characteristic brown colour of brown algae; 2. Blue light-harvesting phycobiliprotein, contrasting with red phycoerythrin; 3. Red phycobiliprotein contributing to colour in red algae; 4. Accessory chlorophyll characteristic of green algae rather than brown or red algae; 5. Core photosynthetic pigment present across the three major textbook algal classes\nChoose the correct complete mapping.",
+    "review": "check whether same learning objective or legitimate retrieval variant"
+  },
+  {
+    "id1": "NEET-BIO11-002830",
+    "id2": "NEET-BIO11-002835",
+    "similarity": 0.8256,
+    "stem1": "For origin and organisation of roots, consider the following proposed identifications.\nI. Root hair - Root developing directly from the embryonic radicle.\nII. Adventitious root - Root developing from a plant organ other than the primary root system, such as a stem.\nIII. Fibrous root system - Root developing directly from the embryonic radicle.\nIV. Taproot system - Root arising as a branch from an existing root.\nWhich of these identifications are correctly matched?",
+    "stem2": "For origin and organisation of roots, consider the following proposed identifications.\nI. Adventitious root - Root developing from a plant organ other than the primary root system, such as a stem.\nII. Primary root - Root developing directly from the embryonic radicle.\nIII. Fibrous root system - Root developing directly from the embryonic radicle.\nIV. Lateral root - Root arising as a branch from an existing root.\nV. Taproot system - Primary root persists and gives rise to lateral branches in a typical dicot seedling.\nWhich of these identifications are correctly matched?",
+    "review": "check whether same learning objective or legitimate retrieval variant"
+  },
+  {
+    "id1": "NEET-BIO11-000749",
+    "id2": "NEET-BIO11-000753",
+    "similarity": 0.8253,
+    "stem1": "Match the terms and distinguishing clues for habitats and diagnostic biology.\nList I: P. Amoeba; Q. Radiolarian; R. Paramecium; S. Entamoeba histolytica\nList II: 1. Marine amoeboid protist commonly bearing a mineral skeleton; 2. Intestinal amoeboid parasite causing amoebic dysentery; 3. Free-living freshwater amoeboid commonly used to illustrate pseudopodial feeding; 4. Freshwater ciliate with an oral groove\nChoose the correct complete mapping.",
+    "stem2": "Match the terms and distinguishing clues for habitats and diagnostic biology.\nList I: P. Radiolarian; Q. Entamoeba histolytica; R. Plasmodium; S. Amoeba; T. Paramecium\nList II: 1. Marine amoeboid protist commonly bearing a mineral skeleton; 2. Intestinal amoeboid parasite causing amoebic dysentery; 3. Protozoan genus responsible for malaria; 4. Free-living freshwater amoeboid commonly used to illustrate pseudopodial feeding; 5. Freshwater ciliate with an oral groove\nChoose the correct complete mapping.",
+    "review": "check whether same learning objective or legitimate retrieval variant"
+  },
+  {
+    "id1": "NEET-BIO11-002918",
+    "id2": "NEET-BIO11-002921",
+    "similarity": 0.8251,
+    "stem1": "For specialised root modifications, consider the following proposed identifications.\nI. Haustorium - Specialised intrusive organ connecting a parasitic plant to host tissues.\nII. Climbing root - Oblique supporting root arising from lower stem nodes, as in maize.\nIII. Stilt root - Oblique supporting root arising from lower stem nodes, as in maize.\nIV. Contractile root - Specialised intrusive organ connecting a parasitic plant to host tissues.\nWhich of these identifications are correctly matched?",
+    "stem2": "For specialised root modifications, consider the following proposed identifications.\nI. Pneumatophore - Specialised intrusive organ connecting a parasitic plant to host tissues.\nII. Climbing root - Supporting root growing downward from aerial branches, as in banyan.\nIII. Haustorium - Specialised intrusive organ connecting a parasitic plant to host tissues.\nIV. Stilt root - Oblique supporting root arising from lower stem nodes, as in maize.\nWhich of these identifications are correctly matched?",
+    "review": "check whether same learning objective or legitimate retrieval variant"
+  },
+  {
+    "id1": "NEET-BIO11-001037",
+    "id2": "NEET-BIO11-001040",
+    "similarity": 0.8248,
+    "stem1": "For food reserves and storage structures, consider the following proposed identifications.\nI. Green algae - Starch as the principal stored carbohydrate in the standard three-class comparison.\nII. Mannitol - Chloroplast-associated structure commonly linked to carbon fixation and starch formation in green algae.\nIII. Pyrenoid - Starch as the principal stored carbohydrate in the standard three-class comparison.\nIV. Brown algae - Floridean starch as characteristic food reserve.\nWhich of these identifications are correctly matched?",
+    "stem2": "For food reserves and storage structures, consider the following proposed identifications.\nI. Green algae - Starch as the principal stored carbohydrate in the standard three-class comparison.\nII. Pyrenoid - Beta-glucan reserve characteristic of many brown algae.\nIII. Red algae - Chloroplast-associated structure commonly linked to carbon fixation and starch formation in green algae.\nIV. Brown algae - Floridean starch as characteristic food reserve.\nWhich of these identifications are correctly matched?",
+    "review": "check whether same learning objective or legitimate retrieval variant"
+  },
+  {
+    "id1": "NEET-BIO11-003406",
+    "id2": "NEET-BIO11-003408",
+    "similarity": 0.8242,
+    "stem1": "In fusion of reproductive organs, which term or example is most specifically identified by this clue?\nStamen filaments united into more than two bundles, as in Citrus.",
+    "stem2": "In fusion of reproductive organs, which term or example is most specifically identified by this clue?\nStamen filaments united into two bundles, as in typical pea.",
+    "review": "check whether same learning objective or legitimate retrieval variant"
+  },
+  {
+    "id1": "NEET-BIO11-003399",
+    "id2": "NEET-BIO11-003402",
+    "similarity": 0.8237,
+    "stem1": "Match the terms and distinguishing clues for stamen parts and attachment.\nList I: P. Filament; Q. Anther; R. Connective; S. Epiphyllous condition\nList II: 1. Tissue connecting the two anther lobes in a typical dithecous anther; 2. Slender stalk supporting the anther of a typical stamen; 3. Stamens attached to undifferentiated perianth members, as in lily; 4. Pollen-bearing terminal region of a typical stamen\nChoose the correct complete mapping.",
+    "stem2": "Match the terms and distinguishing clues for stamen parts and attachment.\nList I: P. Connective; Q. Filament; R. Anther; S. Epipetalous condition\nList II: 1. Tissue connecting the two anther lobes in a typical dithecous anther; 2. Slender stalk supporting the anther of a typical stamen; 3. Stamens attached to petals, as in brinjal; 4. Pollen-bearing terminal region of a typical stamen\nChoose the correct complete mapping.",
+    "review": "check whether same learning objective or legitimate retrieval variant"
+  },
+  {
+    "id1": "NEET-BIO11-000363",
+    "id2": "NEET-BIO11-000365",
+    "similarity": 0.8236,
+    "stem1": "Match the terms and distinguishing clues for human and cat taxonomic categories.\nList I: P. sapiens; Q. Primates; R. Hominidae; S. Felidae; T. Carnivora\nList II: 1. Specific epithet of modern humans; 2. Order to which humans belong; 3. Family including domestic cats, lions and tigers; 4. Family including humans and other great apes; 5. Order including felids and canids\nChoose the correct complete mapping.",
+    "stem2": "Match the terms and distinguishing clues for human and cat taxonomic categories.\nList I: P. Homo; Q. Primates; R. Hominidae; S. Felidae; T. Carnivora\nList II: 1. Family including humans and other great apes; 2. Order to which humans belong; 3. Order including felids and canids; 4. Genus of modern humans; 5. Family including domestic cats, lions and tigers\nChoose the correct complete mapping.",
+    "review": "check whether same learning objective or legitimate retrieval variant"
+  },
+  {
+    "id1": "NEET-BIO11-001838",
+    "id2": "NEET-BIO11-001840",
+    "similarity": 0.8218,
+    "stem1": "For embryonic layers and spaces, consider the following proposed identifications.\nI. Triploblastic organisation - Inner embryonic germ layer lining the primitive digestive region.\nII. Ectoderm - Outer embryonic germ layer.\nIII. Mesoglea - Outer embryonic germ layer.\nIV. Mesoderm - Middle germ layer in triploblastic animals.\nWhich of these identifications are correctly matched?",
+    "stem2": "For embryonic layers and spaces, consider the following proposed identifications.\nI. Mesoderm - Middle germ layer in triploblastic animals.\nII. Mesoglea - Inner embryonic germ layer lining the primitive digestive region.\nIII. Endoderm - Outer embryonic germ layer.\nIV. Ectoderm - Middle germ layer in triploblastic animals.\nWhich of these identifications are correctly matched?",
+    "review": "check whether same learning objective or legitimate retrieval variant"
+  },
+  {
+    "id1": "NEET-BIO11-001372",
+    "id2": "NEET-BIO11-001375",
+    "similarity": 0.8217,
+    "stem1": "Match the terms and distinguishing clues for mosses and liverworts in context.\nList I: P. Polytrichum; Q. Sphagnum; R. Peat; S. Riccia\nList II: 1. Peat moss notable for high water-holding capacity; 2. Partially decomposed organic material accumulating in waterlogged habitats, often with Sphagnum; 3. Thalloid liverwort with sporophyte embedded in the gametophyte; 4. Haircap moss with conspicuous lamellae on the leaves\nChoose the correct complete mapping.",
+    "stem2": "Match the terms and distinguishing clues for mosses and liverworts in context.\nList I: P. Funaria; Q. Riccia; R. Sphagnum; S. Peat; T. Polytrichum\nList II: 1. Peat moss notable for high water-holding capacity; 2. Common textbook moss with a seta and an asymmetrical capsule; 3. Partially decomposed organic material accumulating in waterlogged habitats, often with Sphagnum; 4. Thalloid liverwort with sporophyte embedded in the gametophyte; 5. Haircap moss with conspicuous lamellae on the leaves\nChoose the correct complete mapping.",
+    "review": "check whether same learning objective or legitimate retrieval variant"
+  },
+  {
+    "id1": "NEET-BIO11-003206",
+    "id2": "NEET-BIO11-003210",
+    "similarity": 0.8216,
+    "stem1": "Two clues from main axis growth and sequence are given.\nI. Older flowers toward the outside and younger flowers toward the centre.\nII. Older flowers occur lower on an elongated axis and younger flowers nearer its tip.\nWhich terms or examples match I and II, respectively?",
+    "stem2": "Two clues from main axis growth and sequence are given.\nI. Older flower near the apex and younger flowers toward the base in typical cymes.\nII. Older flowers occur lower on an elongated axis and younger flowers nearer its tip.\nWhich terms or examples match I and II, respectively?",
+    "review": "check whether same learning objective or legitimate retrieval variant"
+  },
+  {
+    "id1": "NEET-BIO11-001430",
+    "id2": "NEET-BIO11-001431",
+    "similarity": 0.8214,
+    "stem1": "For diagnostic genera, consider the following proposed identifications.\nI. Adiantum - Heterosporous lycophyte with ligulate microphylls.\nII. Psilotum - Maidenhair fern with fan-like pinnae and dark slender stipes.\nIII. Dryopteris - Terrestrial fern with large divided fronds and sori on the leaf undersides.\nIV. Equisetum - Clubmoss bearing small single-veined leaves and typically homosporous sporangia.\nWhich of these identifications are correctly matched?",
+    "stem2": "For diagnostic genera, consider the following proposed identifications.\nI. Psilotum - Terrestrial fern with large divided fronds and sori on the leaf undersides.\nII. Adiantum - Maidenhair fern with fan-like pinnae and dark slender stipes.\nIII. Dryopteris - Terrestrial fern with large divided fronds and sori on the leaf undersides.\nIV. Equisetum - Clubmoss bearing small single-veined leaves and typically homosporous sporangia.\nWhich of these identifications are correctly matched?",
+    "review": "check whether same learning objective or legitimate retrieval variant"
+  },
+  {
+    "id1": "NEET-BIO11-002319",
+    "id2": "NEET-BIO11-002324",
+    "similarity": 0.8209,
+    "stem1": "Match the terms and distinguishing clues for shell and feeding examples.\nList I: P. Octopus; Q. Sepia; R. Pinctada; S. Dentalium\nList II: 1. Cephalopod with eight arms and no large external chambered shell; 2. Pearl oyster with two shell valves and suspension feeding; 3. Cuttlefish with an internal calcareous cuttlebone; 4. Tusk shell mollusc with an elongated curved tubular shell\nChoose the correct complete mapping.",
+    "stem2": "Match the terms and distinguishing clues for shell and feeding examples.\nList I: P. Loligo; Q. Pinctada; R. Dentalium; S. Octopus; T. Sepia\nList II: 1. Cephalopod with eight arms and no large external chambered shell; 2. Squid with eight arms plus two longer tentacles and an internal pen; 3. Cuttlefish with an internal calcareous cuttlebone; 4. Tusk shell mollusc with an elongated curved tubular shell; 5. Pearl oyster with two shell valves and suspension feeding\nChoose the correct complete mapping.",
+    "review": "check whether same learning objective or legitimate retrieval variant"
+  },
+  {
+    "id1": "NEET-BIO11-000638",
+    "id2": "NEET-BIO11-000639",
+    "similarity": 0.8201,
+    "stem1": "In diagnostic structures and phenomena, which term or example is most specifically identified by this clue?\nDinoflagellate flagellum lying in a groove around the cell.",
+    "stem2": "In diagnostic structures and phenomena, which term or example is most specifically identified by this clue?\nDinoflagellate flagellum lying along a longitudinal groove.",
+    "review": "check whether same learning objective or legitimate retrieval variant"
+  },
+  {
+    "id1": "NEET-BIO11-003370",
+    "id2": "NEET-BIO11-003373",
+    "similarity": 0.8196,
+    "stem1": "For sepal and petal arrangement in a bud, consider the following proposed identifications.\nI. Imbricate aestivation - Each member overlaps the next on one margin and is overlapped on the other.\nII. Twisted aestivation - Overlapping arrangement not following the regular one-directional twisted pattern.\nIII. Vexillary aestivation - Adjacent perianth members meet at their margins without overlap.\nIV. Calotropis - Standard example of valvate aestivation.\nWhich of these identifications are correctly matched?",
+    "stem2": "For sepal and petal arrangement in a bud, consider the following proposed identifications.\nI. Twisted aestivation - Overlapping arrangement not following the regular one-directional twisted pattern.\nII. Vexillary aestivation - Standard example of valvate aestivation.\nIII. Valvate aestivation - Adjacent perianth members meet at their margins without overlap.\nIV. Calotropis - Standard example of twisted aestivation.\nWhich of these identifications are correctly matched?",
+    "review": "check whether same learning objective or legitimate retrieval variant"
+  },
+  {
+    "id1": "NEET-BIO11-003312",
+    "id2": "NEET-BIO11-003314",
+    "similarity": 0.8195,
+    "stem1": "Match the terms and distinguishing clues for diagnostic flower categories.\nList I: P. Asymmetric flower; Q. Actinomorphic flower; R. Pistillate flower; S. Staminate flower\nList II: 1. Unisexual flower bearing functional carpels but no functional stamens; 2. Unisexual flower bearing functional stamens but no functional carpels; 3. Flower without a plane producing comparable mirror halves; 4. Flower divisible into similar halves by several planes through its centre\nChoose the correct complete mapping.",
+    "stem2": "Match the terms and distinguishing clues for diagnostic flower categories.\nList I: P. Bisexual flower; Q. Actinomorphic flower; R. Zygomorphic flower; S. Staminate flower; T. Pistillate flower\nList II: 1. Flower divisible into equivalent mirror halves by one principal plane; 2. Flower containing both functional male and female reproductive organs in the usual morphological sense; 3. Flower divisible into similar halves by several planes through its centre; 4. Unisexual flower bearing functional stamens but no functional carpels; 5. Unisexual flower bearing functional carpels but no functional stamens\nChoose the correct complete mapping.",
+    "review": "check whether same learning objective or legitimate retrieval variant"
+  },
+  {
+    "id1": "NEET-BIO11-000397",
+    "id2": "NEET-BIO11-000399",
+    "similarity": 0.8193,
+    "stem1": "In reading binomial names, which term or example is most specifically identified by this clue?\nConvention for the first letter of the genus name.",
+    "stem2": "In reading binomial names, which term or example is most specifically identified by this clue?\nConvention for the first letter of the specific epithet.",
+    "review": "check whether same learning objective or legitimate retrieval variant"
+  },
+  {
+    "id1": "NEET-BIO11-002831",
+    "id2": "NEET-BIO11-002835",
+    "similarity": 0.8193,
+    "stem1": "For origin and organisation of roots, consider the following proposed identifications.\nI. Adventitious root - Root developing directly from the embryonic radicle.\nII. Primary root - Root developing directly from the embryonic radicle.\nIII. Fibrous root system - Primary root persists and gives rise to lateral branches in a typical dicot seedling.\nIV. Root hair - Unicellular extension of a root epidermal cell increasing absorptive surface.\nWhich of these identifications are correctly matched?",
+    "stem2": "For origin and organisation of roots, consider the following proposed identifications.\nI. Adventitious root - Root developing from a plant organ other than the primary root system, such as a stem.\nII. Primary root - Root developing directly from the embryonic radicle.\nIII. Fibrous root system - Root developing directly from the embryonic radicle.\nIV. Lateral root - Root arising as a branch from an existing root.\nV. Taproot system - Primary root persists and gives rise to lateral branches in a typical dicot seedling.\nWhich of these identifications are correctly matched?",
+    "review": "check whether same learning objective or legitimate retrieval variant"
+  },
+  {
+    "id1": "NEET-BIO11-000657",
+    "id2": "NEET-BIO11-000660",
+    "similarity": 0.8191,
+    "stem1": "For diagnostic structures and phenomena, consider the following proposed identifications.\nI. Gonyaulax - Flagellate with photosynthesis in light and heterotrophic capability under suitable conditions.\nII. Pellicle - Flexible protein-rich covering of a euglenoid.\nIII. Dinoflagellate theca - Dinoflagellate associated with certain red tide events.\nIV. Euglena - Flexible protein-rich covering of a euglenoid.\nWhich of these identifications are correctly matched?",
+    "stem2": "For diagnostic structures and phenomena, consider the following proposed identifications.\nI. Gonyaulax - Flagellate with photosynthesis in light and heterotrophic capability under suitable conditions.\nII. Pellicle - Flexible protein-rich covering of a euglenoid.\nIII. Transverse flagellum - Flexible protein-rich covering of a euglenoid.\nIV. Dinoflagellate theca - Flexible protein-rich covering of a euglenoid.\nWhich of these identifications are correctly matched?",
+    "review": "check whether same learning objective or legitimate retrieval variant"
+  },
+  {
+    "id1": "NEET-BIO11-001044",
+    "id2": "NEET-BIO11-001045",
+    "similarity": 0.8189,
+    "stem1": "For food reserves and storage structures, consider the following proposed identifications.\nI. Laminarin - Beta-glucan reserve characteristic of many brown algae.\nII. Pyrenoid - Chloroplast-associated structure commonly linked to carbon fixation and starch formation in green algae.\nIII. Green algae - Starch as the principal stored carbohydrate in the standard three-class comparison.\nIV. Red algae - Laminarin and mannitol as characteristic food reserves.\nV. Mannitol - Sugar alcohol serving as a reserve in many brown algae.\nWhich of these identifications are correctly matched?",
+    "stem2": "Match the terms and distinguishing clues for food reserves and storage structures.\nList I: P. Pyrenoid; Q. Green algae; R. Brown algae; S. Laminarin; T. Mannitol\nList II: 1. Laminarin and mannitol as characteristic food reserves; 2. Sugar alcohol serving as a reserve in many brown algae; 3. Chloroplast-associated structure commonly linked to carbon fixation and starch formation in green algae; 4. Starch as the principal stored carbohydrate in the standard three-class comparison; 5. Beta-glucan reserve characteristic of many brown algae\nChoose the correct complete mapping.",
+    "review": "check whether same learning objective or legitimate retrieval variant"
+  },
+  {
+    "id1": "NEET-BIO11-003266",
+    "id2": "NEET-BIO11-003269",
+    "similarity": 0.8181,
+    "stem1": "Two clues from whorls and specialised parts are given.\nI. Male reproductive whorl composed of stamens.\nII. Whorl of petals in a flower with differentiated perianth.\nWhich terms or examples match I and II, respectively?",
+    "stem2": "Two clues from whorls and specialised parts are given.\nI. Female reproductive whorl composed of carpels.\nII. Whorl of petals in a flower with differentiated perianth.\nWhich terms or examples match I and II, respectively?",
+    "review": "check whether same learning objective or legitimate retrieval variant"
+  },
+  {
+    "id1": "NEET-BIO11-003162",
+    "id2": "NEET-BIO11-003164",
+    "similarity": 0.8178,
+    "stem1": "Match the terms and distinguishing clues for leaf arrangements at nodes.\nList I: P. Whorled phyllotaxy; Q. Alstonia; R. Alternate phyllotaxy; S. Opposite phyllotaxy\nList II: 1. One leaf per node in the conventional comparison; 2. Textbook example of whorled phyllotaxy; 3. Two leaves borne at the same node on opposite sides of the stem; 4. More than two leaves borne at one node in a ring\nChoose the correct complete mapping.",
+    "stem2": "Match the terms and distinguishing clues for leaf arrangements at nodes.\nList I: P. Alstonia; Q. Opposite phyllotaxy; R. Whorled phyllotaxy; S. Alternate phyllotaxy; T. Calotropis\nList II: 1. Two leaves borne at the same node on opposite sides of the stem; 2. Textbook example of opposite phyllotaxy; 3. Textbook example of whorled phyllotaxy; 4. One leaf per node in the conventional comparison; 5. More than two leaves borne at one node in a ring\nChoose the correct complete mapping.",
+    "review": "check whether same learning objective or legitimate retrieval variant"
+  },
+  {
+    "id1": "NEET-BIO11-000663",
+    "id2": "NEET-BIO11-000665",
+    "similarity": 0.8172,
+    "stem1": "Match the terms and distinguishing clues for diagnostic structures and phenomena.\nList I: P. Pellicle; Q. Euglena; R. Gonyaulax; S. Longitudinal flagellum; T. Transverse flagellum\nList II: 1. Flexible protein-rich covering of a euglenoid; 2. Dinoflagellate associated with certain red tide events; 3. Dinoflagellate flagellum lying along a longitudinal groove; 4. Flagellate with photosynthesis in light and heterotrophic capability under suitable conditions; 5. Dinoflagellate flagellum lying in a groove around the cell\nChoose the correct complete mapping.",
+    "stem2": "Match the terms and distinguishing clues for diagnostic structures and phenomena.\nList I: P. Pellicle; Q. Longitudinal flagellum; R. Dinoflagellate theca; S. Euglena; T. Transverse flagellum\nList II: 1. Flexible protein-rich covering of a euglenoid; 2. Dinoflagellate flagellum lying along a longitudinal groove; 3. Armour of cellulose plates in many dinoflagellates; 4. Flagellate with photosynthesis in light and heterotrophic capability under suitable conditions; 5. Dinoflagellate flagellum lying in a groove around the cell\nChoose the correct complete mapping.",
+    "review": "check whether same learning objective or legitimate retrieval variant"
+  },
+  {
+    "id1": "NEET-BIO11-002997",
+    "id2": "NEET-BIO11-003010",
+    "similarity": 0.8172,
+    "stem1": "Two clues from vegetative spread are given.\nI. Branch arising from the basal underground stem and growing upward to form a new aerial shoot.\nII. Lateral branch that arches or trails to form a new plant where it contacts soil.\nWhich terms or examples match I and II, respectively?",
+    "stem2": "For vegetative spread, consider the following proposed identifications.\nI. Stolon - Lateral branch that arches or trails to form a new plant where it contacts soil.\nII. Sucker - Lateral branch that arches or trails to form a new plant where it contacts soil.\nIII. Runner node - Branch arising from the basal underground stem and growing upward to form a new aerial shoot.\nIV. Runner - Branch arising from the basal underground stem and growing upward to form a new aerial shoot.\nWhich of these identifications are correctly matched?",
+    "review": "check whether same learning objective or legitimate retrieval variant"
+  },
+  {
+    "id1": "NEET-BIO11-001839",
+    "id2": "NEET-BIO11-001842",
+    "similarity": 0.8165,
+    "stem1": "Match the terms and distinguishing clues for embryonic layers and spaces.\nList I: P. Endoderm; Q. Mesoglea; R. Triploblastic organisation; S. Diploblastic organisation\nList II: 1. Inner embryonic germ layer lining the primitive digestive region; 2. Gelatinous layer between epidermal and gastrodermal layers in cnidarians; 3. Embryonic body construction with three primary germ layers; 4. Embryonic body construction with two primary germ layers\nChoose the correct complete mapping.",
+    "stem2": "Match the terms and distinguishing clues for embryonic layers and spaces.\nList I: P. Triploblastic organisation; Q. Mesoderm; R. Endoderm; S. Mesoglea\nList II: 1. Middle germ layer in triploblastic animals; 2. Inner embryonic germ layer lining the primitive digestive region; 3. Gelatinous layer between epidermal and gastrodermal layers in cnidarians; 4. Embryonic body construction with three primary germ layers\nChoose the correct complete mapping.",
+    "review": "check whether same learning objective or legitimate retrieval variant"
+  },
+  {
+    "id1": "NEET-BIO11-001013",
+    "id2": "NEET-BIO11-001015",
+    "similarity": 0.8159,
+    "stem1": "Match the terms and distinguishing clues for pigments and colour.\nList I: P. Phycocyanin; Q. Chlorophyll b; R. Chlorophyll a; S. Phycoerythrin; T. Chlorophyll c\nList II: 1. Core photosynthetic pigment present across the three major textbook algal classes; 2. Blue light-harvesting phycobiliprotein, contrasting with red phycoerythrin; 3. Accessory chlorophyll characteristic of green algae rather than brown or red algae; 4. Accessory chlorophyll characteristic of brown algae in the textbook comparison; 5. Red phycobiliprotein contributing to colour in red algae\nChoose the correct complete mapping.",
+    "stem2": "Match the terms and distinguishing clues for pigments and colour.\nList I: P. Fucoxanthin; Q. Chlorophyll b; R. Chlorophyll a; S. Phycoerythrin; T. Phycocyanin\nList II: 1. Xanthophyll chiefly responsible for the characteristic brown colour of brown algae; 2. Blue light-harvesting phycobiliprotein, contrasting with red phycoerythrin; 3. Red phycobiliprotein contributing to colour in red algae; 4. Accessory chlorophyll characteristic of green algae rather than brown or red algae; 5. Core photosynthetic pigment present across the three major textbook algal classes\nChoose the correct complete mapping.",
+    "review": "check whether same learning objective or legitimate retrieval variant"
+  },
+  {
+    "id1": "NEET-BIO11-000899",
+    "id2": "NEET-BIO11-000905",
+    "similarity": 0.8158,
+    "stem1": "Match the terms and distinguishing clues for reproductive structures by group.\nList I: P. Basidiomycetes; Q. Ascomycetes; R. Phycomycetes; S. Ascocarp\nList II: 1. Fungal group characterised by sexual spores produced in asci; 2. Fruiting structure containing asci; 3. Fungal group characterised by sexual spores borne on basidia; 4. Traditional group including fungi with nonseptate coenocytic mycelium and sporangial spores\nChoose the correct complete mapping.",
+    "stem2": "Match the terms and distinguishing clues for reproductive structures by group.\nList I: P. Basidiomycetes; Q. Ascocarp; R. Ascomycetes; S. Phycomycetes; T. Deuteromycetes\nList II: 1. Fungal group characterised by sexual spores produced in asci; 2. Fungal group characterised by sexual spores borne on basidia; 3. Fruiting structure containing asci; 4. Traditional group including fungi with nonseptate coenocytic mycelium and sporangial spores; 5. Historical grouping for fungi classified using known asexual stages only\nChoose the correct complete mapping.",
+    "review": "check whether same learning objective or legitimate retrieval variant"
+  },
+  {
+    "id1": "NEET-BIO11-001427",
+    "id2": "NEET-BIO11-001434",
+    "similarity": 0.8158,
+    "stem1": "For diagnostic genera, consider the following proposed identifications.\nI. Selaginella - Terrestrial fern with large divided fronds and sori on the leaf undersides.\nII. Adiantum - Maidenhair fern with fan-like pinnae and dark slender stipes.\nIII. Psilotum - Terrestrial fern with large divided fronds and sori on the leaf undersides.\nIV. Dryopteris - Whisk fern with dichotomously branching aerial stems and no true roots.\nWhich of these identifications are correctly matched?",
+    "stem2": "For diagnostic genera, consider the following proposed identifications.\nI. Psilotum - Whisk fern with dichotomously branching aerial stems and no true roots.\nII. Dryopteris - Terrestrial fern with large divided fronds and sori on the leaf undersides.\nIII. Adiantum - Maidenhair fern with fan-like pinnae and dark slender stipes.\nIV. Equisetum - Horsetail with jointed stems and whorls of reduced leaves.\nV. Selaginella - Terrestrial fern with large divided fronds and sori on the leaf undersides.\nWhich of these identifications are correctly matched?",
+    "review": "check whether same learning objective or legitimate retrieval variant"
+  },
+  {
+    "id1": "NEET-BIO11-001010",
+    "id2": "NEET-BIO11-001014",
+    "similarity": 0.8154,
+    "stem1": "For pigments and colour, consider the following proposed identifications.\nI. Fucoxanthin - Accessory chlorophyll characteristic of green algae rather than brown or red algae.\nII. Chlorophyll a - Core photosynthetic pigment present across the three major textbook algal classes.\nIII. Phycocyanin - Accessory chlorophyll characteristic of green algae rather than brown or red algae.\nIV. Phycoerythrin - Accessory chlorophyll characteristic of brown algae in the textbook comparison.\nWhich of these identifications are correctly matched?",
+    "stem2": "For pigments and colour, consider the following proposed identifications.\nI. Phycocyanin - Accessory chlorophyll characteristic of brown algae in the textbook comparison.\nII. Chlorophyll b - Accessory chlorophyll characteristic of green algae rather than brown or red algae.\nIII. Fucoxanthin - Xanthophyll chiefly responsible for the characteristic brown colour of brown algae.\nIV. Chlorophyll c - Accessory chlorophyll characteristic of brown algae in the textbook comparison.\nV. Chlorophyll a - Core photosynthetic pigment present across the three major textbook algal classes.\nWhich of these identifications are correctly matched?",
+    "review": "check whether same learning objective or legitimate retrieval variant"
+  },
+  {
+    "id1": "NEET-BIO11-001043",
+    "id2": "NEET-BIO11-001045",
+    "similarity": 0.8153,
+    "stem1": "Match the terms and distinguishing clues for food reserves and storage structures.\nList I: P. Brown algae; Q. Red algae; R. Laminarin; S. Green algae; T. Pyrenoid\nList II: 1. Floridean starch as characteristic food reserve; 2. Chloroplast-associated structure commonly linked to carbon fixation and starch formation in green algae; 3. Laminarin and mannitol as characteristic food reserves; 4. Starch as the principal stored carbohydrate in the standard three-class comparison; 5. Beta-glucan reserve characteristic of many brown algae\nChoose the correct complete mapping.",
+    "stem2": "Match the terms and distinguishing clues for food reserves and storage structures.\nList I: P. Pyrenoid; Q. Green algae; R. Brown algae; S. Laminarin; T. Mannitol\nList II: 1. Laminarin and mannitol as characteristic food reserves; 2. Sugar alcohol serving as a reserve in many brown algae; 3. Chloroplast-associated structure commonly linked to carbon fixation and starch formation in green algae; 4. Starch as the principal stored carbohydrate in the standard three-class comparison; 5. Beta-glucan reserve characteristic of many brown algae\nChoose the correct complete mapping.",
+    "review": "check whether same learning objective or legitimate retrieval variant"
+  },
+  {
+    "id1": "NEET-BIO11-002742",
+    "id2": "NEET-BIO11-002744",
+    "similarity": 0.8152,
+    "stem1": "Match the terms and distinguishing clues for representative birds.\nList I: P. Columba; Q. Neophron; R. Struthio; S. Pavo\nList II: 1. Egyptian vulture genus with a bare facial region and scavenging habits; 2. Ostrich genus with two toes per foot and no powered flight; 3. Pigeon genus with a crop capable of producing crop milk in both sexes; 4. Peafowl genus whose adult males develop an elaborate display train\nChoose the correct complete mapping.",
+    "stem2": "Match the terms and distinguishing clues for representative birds.\nList I: P. Columba; Q. Neophron; R. Struthio; S. Aptenodytes; T. Pavo\nList II: 1. Egyptian vulture genus with a bare facial region and scavenging habits; 2. Penguin genus including the emperor penguin, with wings modified as flippers; 3. Ostrich genus with two toes per foot and no powered flight; 4. Peafowl genus whose adult males develop an elaborate display train; 5. Pigeon genus with a crop capable of producing crop milk in both sexes\nChoose the correct complete mapping.",
+    "review": "check whether same learning objective or legitimate retrieval variant"
+  },
+  {
+    "id1": "NEET-BIO11-000932",
+    "id2": "NEET-BIO11-000935",
+    "similarity": 0.8151,
+    "stem1": "Match the terms and distinguishing clues for structure and genetic material.\nList I: P. Capsomere; Q. Bacteriophage; R. Tobacco mosaic virus; S. Capsid\nList II: 1. Virus that infects bacteria; 2. Repeating structural subunit of a viral capsid; 3. Plant virus classically containing RNA in a helical protein coat; 4. Protein shell enclosing viral genetic material\nChoose the correct complete mapping.",
+    "stem2": "Match the terms and distinguishing clues for structure and genetic material.\nList I: P. Bacteriophage; Q. Tobacco mosaic virus; R. Capsomere; S. Capsid; T. Viroid\nList II: 1. Small infectious RNA lacking a protein capsid; 2. Repeating structural subunit of a viral capsid; 3. Virus that infects bacteria; 4. Plant virus classically containing RNA in a helical protein coat; 5. Protein shell enclosing viral genetic material\nChoose the correct complete mapping.",
+    "review": "check whether same learning objective or legitimate retrieval variant"
+  },
+  {
+    "id1": "NEET-BIO11-001992",
+    "id2": "NEET-BIO11-001994",
+    "similarity": 0.8138,
+    "stem1": "Match the terms and distinguishing clues for body forms and life cycle.\nList I: P. Polyp; Q. Medusa; R. Aurelia; S. Adamsia\nList II: 1. Sea anemone commonly discussed for its association with a hermit crab; 2. Typically cylindrical sessile cnidarian body with mouth directed away from the attachment surface; 3. Scyphozoan jellyfish commonly studied as an umbrella-shaped medusa; 4. Typically free-swimming umbrella-shaped cnidarian body\nChoose the correct complete mapping.",
+    "stem2": "Match the terms and distinguishing clues for body forms and life cycle.\nList I: P. Polyp; Q. Obelia; R. Aurelia; S. Adamsia; T. Medusa\nList II: 1. Typically free-swimming umbrella-shaped cnidarian body; 2. Scyphozoan jellyfish commonly studied as an umbrella-shaped medusa; 3. Typically cylindrical sessile cnidarian body with mouth directed away from the attachment surface; 4. Sea anemone commonly discussed for its association with a hermit crab; 5. Hydrozoan example with colonial polyp and free medusa phases\nChoose the correct complete mapping.",
+    "review": "check whether same learning objective or legitimate retrieval variant"
+  },
+  {
+    "id1": "NEET-BIO11-000598",
+    "id2": "NEET-BIO11-000600",
+    "similarity": 0.8136,
+    "stem1": "For cell functions and environmental roles, consider the following proposed identifications.\nI. Nitrogen fixation - Conversion of atmospheric nitrogen into biologically usable reduced compounds.\nII. Water bloom - Ordinary cyanobacterial filament cell performing growth and oxygenic photosynthesis rather than specialised heterocyst function.\nIII. Vegetative cell - Ordinary cyanobacterial filament cell performing growth and oxygenic photosynthesis rather than specialised heterocyst function.\nIV. Mucilaginous sheath - Specialised cell supporting nitrogen fixation in certain filamentous cyanobacteria.\nWhich of these identifications are correctly matched?",
+    "stem2": "For cell functions and environmental roles, consider the following proposed identifications.\nI. Water bloom - Photosynthetic pigment shared by cyanobacteria and green plants.\nII. Vegetative cell - Ordinary cyanobacterial filament cell performing growth and oxygenic photosynthesis rather than specialised heterocyst function.\nIII. Heterocyst - Conversion of atmospheric nitrogen into biologically usable reduced compounds.\nIV. Mucilaginous sheath - Ordinary cyanobacterial filament cell performing growth and oxygenic photosynthesis rather than specialised heterocyst function.\nWhich of these identifications are correctly matched?",
+    "review": "check whether same learning objective or legitimate retrieval variant"
+  },
+  {
+    "id1": "NEET-BIO11-000465",
+    "id2": "NEET-BIO11-000469",
+    "similarity": 0.8133,
+    "stem1": "Two clues from shapes and arrangements are given.\nI. Rod-shaped bacterial cell.\nII. Spherical bacterial cell.\nWhich terms or examples match I and II, respectively?",
+    "stem2": "Two clues from shapes and arrangements are given.\nI. Curved comma-shaped bacterial cell.\nII. Spherical bacterial cell.\nWhich terms or examples match I and II, respectively?",
+    "review": "check whether same learning objective or legitimate retrieval variant"
+  },
+  {
+    "id1": "NEET-BIO11-001342",
+    "id2": "NEET-BIO11-001345",
+    "similarity": 0.8128,
+    "stem1": "Match the terms and distinguishing clues for capsule organisation.\nList I: P. Operculum; Q. Seta; R. Foot; S. Calyptra\nList II: 1. Protective cap derived from the archegonial tissue over a developing moss capsule; 2. Basal sporophyte part embedded in maternal gametophyte tissue; 3. Lid-like structure covering the mouth of many moss capsules; 4. Stalk elevating the moss capsule\nChoose the correct complete mapping.",
+    "stem2": "Match the terms and distinguishing clues for capsule organisation.\nList I: P. Seta; Q. Foot; R. Calyptra; S. Operculum; T. Capsule\nList II: 1. Lid-like structure covering the mouth of many moss capsules; 2. Protective cap derived from the archegonial tissue over a developing moss capsule; 3. Stalk elevating the moss capsule; 4. Basal sporophyte part embedded in maternal gametophyte tissue; 5. Spore-producing terminal part of the moss sporophyte\nChoose the correct complete mapping.",
+    "review": "check whether same learning objective or legitimate retrieval variant"
+  },
+  {
+    "id1": "NEET-BIO11-003267",
+    "id2": "NEET-BIO11-003270",
+    "similarity": 0.8128,
+    "stem1": "Two clues from whorls and specialised parts are given.\nI. Female reproductive whorl composed of carpels.\nII. Receptacular stem region on which floral organs are borne.\nWhich terms or examples match I and II, respectively?",
+    "stem2": "Two clues from whorls and specialised parts are given.\nI. Male reproductive whorl composed of stamens.\nII. Receptacular stem region on which floral organs are borne.\nWhich terms or examples match I and II, respectively?",
+    "review": "check whether same learning objective or legitimate retrieval variant"
+  },
+  {
+    "id1": "NEET-BIO11-000498",
+    "id2": "NEET-BIO11-000500",
+    "similarity": 0.8127,
+    "stem1": "Two clues from energy and carbon sources are given.\nI. Uses light energy and inorganic carbon to synthesise organic food.\nII. Feeds on dead organic matter through external digestion and absorption.\nWhich terms or examples match I and II, respectively?",
+    "stem2": "Two clues from energy and carbon sources are given.\nI. Uses light as an energy source but requires organic carbon.\nII. Feeds on dead organic matter through external digestion and absorption.\nWhich terms or examples match I and II, respectively?",
+    "review": "check whether same learning objective or legitimate retrieval variant"
+  },
+  {
+    "id1": "NEET-BIO11-001517",
+    "id2": "NEET-BIO11-001518",
+    "similarity": 0.8116,
+    "stem1": "For fertilisation and generation transitions, consider the following proposed identifications.\nI. Fern spore - Haploid dispersal cell capable of germinating into a prothallus.\nII. Fern embryo - Gametophyte structure releasing motile sperm.\nIII. Fern zygote - Gametophyte structure housing the egg and receiving sperm.\nIV. Fern sporangium - Young sporophyte developing from the fertilised egg on the gametophyte.\nWhich of these identifications are correctly matched?",
+    "stem2": "For fertilisation and generation transitions, consider the following proposed identifications.\nI. Fern zygote - Haploid dispersal cell capable of germinating into a prothallus.\nII. Fern antheridium - Gametophyte structure releasing motile sperm.\nIII. Fern sporangium - Gametophyte structure housing the egg and receiving sperm.\nIV. Fern spore - Haploid dispersal cell capable of germinating into a prothallus.\nWhich of these identifications are correctly matched?",
+    "review": "check whether same learning objective or legitimate retrieval variant"
+  },
+  {
+    "id1": "NEET-BIO11-003039",
+    "id2": "NEET-BIO11-003044",
+    "similarity": 0.8103,
+    "stem1": "Match the terms and distinguishing clues for protection, climbing and photosynthesis.\nList I: P. Stem tendril; Q. Phylloclade; R. Cladode; S. Prickle\nList II: 1. Superficial sharp outgrowth of epidermal or cortical tissue, as in a rose; 2. Photosynthetic branch generally limited to one internode in the traditional textbook comparison; 3. Flattened or cylindrical photosynthetic stem with multiple nodes or internodes, as in Opuntia; 4. Slender coiling branch of stem origin aiding climbing, as in grapevine\nChoose the correct complete mapping.",
+    "stem2": "Match the terms and distinguishing clues for protection, climbing and photosynthesis.\nList I: P. Phylloclade; Q. Stem tendril; R. Prickle; S. Cladode; T. Spine of Opuntia\nList II: 1. Slender coiling branch of stem origin aiding climbing, as in grapevine; 2. Superficial sharp outgrowth of epidermal or cortical tissue, as in a rose; 3. Photosynthetic branch generally limited to one internode in the traditional textbook comparison; 4. Flattened or cylindrical photosynthetic stem with multiple nodes or internodes, as in Opuntia; 5. Modified leaf rather than the flattened photosynthetic stem\nChoose the correct complete mapping.",
+    "review": "check whether same learning objective or legitimate retrieval variant"
+  },
+  {
+    "id1": "NEET-BIO11-001290",
+    "id2": "NEET-BIO11-001291",
+    "similarity": 0.8098,
+    "stem1": "In gametophyte development, which term or example is most specifically identified by this clue?\nMale sex organs borne on the moss gametophyte.",
+    "stem2": "In gametophyte development, which term or example is most specifically identified by this clue?\nFemale sex organs borne on the moss gametophyte.",
+    "review": "check whether same learning objective or legitimate retrieval variant"
+  },
+  {
+    "id1": "NEET-BIO11-001490",
+    "id2": "NEET-BIO11-001494",
+    "similarity": 0.8097,
+    "stem1": "For homosporous and heterosporous forms, consider the following proposed identifications.\nI. Homospory - Production of one morphological type of spore.\nII. Microsporangium - Larger spore that gives rise to the female gametophyte in a heterosporous plant.\nIII. Megaspore - Smaller spore that gives rise to the male gametophyte in a heterosporous plant.\nIV. Megasporangium - Larger spore that gives rise to the female gametophyte in a heterosporous plant.\nWhich of these identifications are correctly matched?",
+    "stem2": "For homosporous and heterosporous forms, consider the following proposed identifications.\nI. Megasporangium - Sporangium in which megaspores develop.\nII. Homospory - Larger spore that gives rise to the female gametophyte in a heterosporous plant.\nIII. Megaspore - Larger spore that gives rise to the female gametophyte in a heterosporous plant.\nIV. Heterospory - Production of separate microspores and megaspores.\nV. Microspore - Smaller spore that gives rise to the male gametophyte in a heterosporous plant.\nWhich of these identifications are correctly matched?",
+    "review": "check whether same learning objective or legitimate retrieval variant"
+  },
+  {
+    "id1": "NEET-BIO11-001252",
+    "id2": "NEET-BIO11-001255",
+    "similarity": 0.8096,
+    "stem1": "Match the terms and distinguishing clues for life form and structures.\nList I: P. Sporophyte; Q. Archegonium; R. Gametophyte; S. Antheridium\nList II: 1. Male gametangium producing motile male gametes; 2. Diploid spore-producing generation dependent to varying degrees on the gametophyte; 3. Dominant photosynthetic haploid generation in typical bryophytes; 4. Female gametangium containing the egg\nChoose the correct complete mapping.",
+    "stem2": "Match the terms and distinguishing clues for life form and structures.\nList I: P. Rhizoid; Q. Sporophyte; R. Archegonium; S. Gametophyte; T. Antheridium\nList II: 1. Thread-like anchoring structure lacking the organisation of a true vascular root; 2. Female gametangium containing the egg; 3. Male gametangium producing motile male gametes; 4. Diploid spore-producing generation dependent to varying degrees on the gametophyte; 5. Dominant photosynthetic haploid generation in typical bryophytes\nChoose the correct complete mapping.",
+    "review": "check whether same learning objective or legitimate retrieval variant"
+  },
+  {
+    "id1": "NEET-BIO11-003219",
+    "id2": "NEET-BIO11-003222",
+    "similarity": 0.8096,
+    "stem1": "Match the terms and distinguishing clues for main axis growth and sequence.\nList I: P. Centripetal floral sequence; Q. Centrifugal floral sequence; R. Racemose inflorescence; S. Basipetal floral sequence\nList II: 1. Older flower near the centre and younger flowers toward the outside; 2. Main axis typically continues growing while flowers arise laterally; 3. Older flower near the apex and younger flowers toward the base in typical cymes; 4. Older flowers toward the outside and younger flowers toward the centre\nChoose the correct complete mapping.",
+    "stem2": "Match the terms and distinguishing clues for main axis growth and sequence.\nList I: P. Centrifugal floral sequence; Q. Centripetal floral sequence; R. Basipetal floral sequence; S. Cymose inflorescence\nList II: 1. Older flowers toward the outside and younger flowers toward the centre; 2. Older flower near the apex and younger flowers toward the base in typical cymes; 3. Main axis terminates in a flower and subsequent growth occurs from lateral axes; 4. Older flower near the centre and younger flowers toward the outside\nChoose the correct complete mapping.",
+    "review": "check whether same learning objective or legitimate retrieval variant"
+  },
+  {
+    "id1": "NEET-BIO11-001751",
+    "id2": "NEET-BIO11-001753",
+    "similarity": 0.8095,
+    "stem1": "For identification by representative reproductive traits, consider the following proposed identifications.\nI. Cycas female plant - Gymnosperm with loose megasporophylls rather than a compact female cone.\nII. Heterosporous Selaginella - Photosynthetic body without differentiation into true roots, stems and leaves in the textbook overview.\nIII. Bryophyte moss - Gametophyte-dominant land plant without true vascular tissues, bearing a capsule on the sporophyte.\nIV. Pinus sporophyte - Gametophyte-dominant land plant without true vascular tissues, bearing a capsule on the sporophyte.\nWhich of these identifications are correctly matched?",
+    "stem2": "For identification by representative reproductive traits, consider the following proposed identifications.\nI. Cycas female plant - Gymnosperm with loose megasporophylls rather than a compact female cone.\nII. Pinus sporophyte - Gametophyte-dominant land plant without true vascular tissues, bearing a capsule on the sporophyte.\nIII. Bryophyte moss - Photosynthetic body without differentiation into true roots, stems and leaves in the textbook overview.\nIV. Heterosporous Selaginella - Gymnosperm with loose megasporophylls rather than a compact female cone.\nWhich of these identifications are correctly matched?",
+    "review": "check whether same learning objective or legitimate retrieval variant"
+  },
+  {
+    "id1": "NEET-BIO11-003217",
+    "id2": "NEET-BIO11-003225",
+    "similarity": 0.8095,
+    "stem1": "For main axis growth and sequence, consider the following proposed identifications.\nI. Racemose inflorescence - Older flowers toward the outside and younger flowers toward the centre.\nII. Centrifugal floral sequence - Older flowers occur lower on an elongated axis and younger flowers nearer its tip.\nIII. Cymose inflorescence - Older flower near the apex and younger flowers toward the base in typical cymes.\nIV. Centripetal floral sequence - Older flowers toward the outside and younger flowers toward the centre.\nWhich of these identifications are correctly matched?",
+    "stem2": "For main axis growth and sequence, consider the following proposed identifications.\nI. Basipetal floral sequence - Older flowers occur lower on an elongated axis and younger flowers nearer its tip.\nII. Acropetal floral sequence - Older flowers occur lower on an elongated axis and younger flowers nearer its tip.\nIII. Centripetal floral sequence - Older flowers toward the outside and younger flowers toward the centre.\nIV. Centrifugal floral sequence - Older flower near the centre and younger flowers toward the outside.\nV. Cymose inflorescence - Main axis terminates in a flower and subsequent growth occurs from lateral axes.\nWhich of these identifications are correctly matched?",
+    "review": "check whether same learning objective or legitimate retrieval variant"
+  },
+  {
+    "id1": "NEET-BIO11-001697",
+    "id2": "NEET-BIO11-001705",
+    "similarity": 0.8091,
+    "stem1": "For female reproductive structures, consider the following proposed identifications.\nI. Female gametophyte - Small opening in the integument through which pollen or a pollen tube gains access in relevant plants.\nII. Nucellus - Megasporangial tissue enclosed by integument in an ovule.\nIII. Megaspore mother cell - Female reproductive cone bearing ovule-supporting structures in many gymnosperms.\nIV. Integument - Haploid tissue within a gymnosperm ovule that produces eggs and later nourishes the embryo.\nWhich of these identifications are correctly matched?",
+    "stem2": "For female reproductive structures, consider the following proposed identifications.\nI. Female gametophyte - Haploid tissue within a gymnosperm ovule that produces eggs and later nourishes the embryo.\nII. Integument - Protective tissue surrounding the nucellus and leaving an opening.\nIII. Megaspore mother cell - Small opening in the integument through which pollen or a pollen tube gains access in relevant plants.\nIV. Nucellus - Megasporangial tissue enclosed by integument in an ovule.\nV. Megastrobilus - Female reproductive cone bearing ovule-supporting structures in many gymnosperms.\nWhich of these identifications are correctly matched?",
+    "review": "check whether same learning objective or legitimate retrieval variant"
+  },
+  {
+    "id1": "NEET-BIO11-001312",
+    "id2": "NEET-BIO11-001315",
+    "similarity": 0.808,
+    "stem1": "Match the terms and distinguishing clues for gametophyte development.\nList I: P. Antheridia; Q. Gametophore bud; R. Protonema; S. Archegonia\nList II: 1. Male sex organs borne on the moss gametophyte; 2. Local outgrowth on a protonemal filament that can develop into a leafy shoot; 3. First filamentous gametophyte stage arising from a germinating moss spore; 4. Female sex organs borne on the moss gametophyte\nChoose the correct complete mapping.",
+    "stem2": "Match the terms and distinguishing clues for gametophyte development.\nList I: P. Protonema; Q. Antheridia; R. Leafy gametophore; S. Archegonia; T. Gametophore bud\nList II: 1. Upright leafy shoot that develops from a bud on the protonema; 2. Male sex organs borne on the moss gametophyte; 3. Female sex organs borne on the moss gametophyte; 4. Local outgrowth on a protonemal filament that can develop into a leafy shoot; 5. First filamentous gametophyte stage arising from a germinating moss spore\nChoose the correct complete mapping.",
+    "review": "check whether same learning objective or legitimate retrieval variant"
+  },
+  {
+    "id1": "NEET-BIO11-003248",
+    "id2": "NEET-BIO11-003250",
+    "similarity": 0.8077,
+    "stem1": "For flower attachment and axis form, consider the following proposed identifications.\nI. Umbel - Flattened receptacle carrying many sessile florets and often surrounded by an involucre.\nII. Spadix - Fleshy axis bearing small flowers and often subtended by a large spathe.\nIII. Panicle - Fleshy axis bearing small flowers and often subtended by a large spathe.\nIV. Capitulum - Flattened receptacle carrying many sessile florets and often surrounded by an involucre.\nWhich of these identifications are correctly matched?",
+    "stem2": "For flower attachment and axis form, consider the following proposed identifications.\nI. Umbel - Fleshy axis bearing small flowers and often subtended by a large spathe.\nII. Capitulum - Elongated main axis bearing stalked lateral flowers.\nIII. Spadix - Fleshy axis bearing small flowers and often subtended by a large spathe.\nIV. Panicle - Flattened receptacle carrying many sessile florets and often surrounded by an involucre.\nWhich of these identifications are correctly matched?",
+    "review": "check whether same learning objective or legitimate retrieval variant"
+  },
+  {
+    "id1": "NEET-BIO11-000513",
+    "id2": "NEET-BIO11-000515",
+    "similarity": 0.8059,
+    "stem1": "Match the terms and distinguishing clues for energy and carbon sources.\nList I: P. Photoautotroph; Q. Chemoautotroph; R. Saprotroph; S. Mutualist; T. Photoheterotroph\nList II: 1. Uses light energy and inorganic carbon to synthesise organic food; 2. Feeds on dead organic matter through external digestion and absorption; 3. Participates in a relationship that benefits both biological partners; 4. Uses light as an energy source but requires organic carbon; 5. Obtains energy from oxidation of inorganic substances and fixes carbon dioxide\nChoose the correct complete mapping.",
+    "stem2": "Match the terms and distinguishing clues for energy and carbon sources.\nList I: P. Photoautotroph; Q. Photoheterotroph; R. Chemoautotroph; S. Mutualist; T. Parasite\nList II: 1. Uses light as an energy source but requires organic carbon; 2. Obtains nourishment at the expense of a living host; 3. Participates in a relationship that benefits both biological partners; 4. Uses light energy and inorganic carbon to synthesise organic food; 5. Obtains energy from oxidation of inorganic substances and fixes carbon dioxide\nChoose the correct complete mapping.",
+    "review": "check whether same learning objective or legitimate retrieval variant"
+  },
+  {
+    "id1": "NEET-BIO11-001193",
+    "id2": "NEET-BIO11-001195",
+    "similarity": 0.8059,
+    "stem1": "Match the terms and distinguishing clues for representative genera.\nList I: P. Polysiphonia; Q. Gracilaria; R. Gelidium; S. Chondrus; T. Porphyra\nList II: 1. Filamentous red alga named for multiple pericentral cellular strands; 2. Red algal genus commonly harvested from rocky coasts for high-quality agar; 3. Red algal genus commonly cultivated as a fleshy branched seaweed for agar production; 4. Thin sheet-like red alga traditionally used as edible laver; 5. Red alga traditionally harvested for carrageenan\nChoose the correct complete mapping.",
+    "stem2": "Match the terms and distinguishing clues for representative genera.\nList I: P. Chondrus; Q. Gracilaria; R. Polysiphonia; S. Gelidium; T. Corallina\nList II: 1. Filamentous red alga named for multiple pericentral cellular strands; 2. Calcified red alga with a segmented thallus; 3. Red algal genus commonly harvested from rocky coasts for high-quality agar; 4. Red algal genus commonly cultivated as a fleshy branched seaweed for agar production; 5. Red alga traditionally harvested for carrageenan\nChoose the correct complete mapping.",
+    "review": "check whether same learning objective or legitimate retrieval variant"
+  },
+  {
+    "id1": "NEET-BIO11-003148",
+    "id2": "NEET-BIO11-003150",
+    "similarity": 0.8059,
+    "stem1": "Two clues from leaf arrangements at nodes are given.\nI. More than two leaves borne at one node in a ring.\nII. One leaf per node in the conventional comparison.\nWhich terms or examples match I and II, respectively?",
+    "stem2": "Two clues from leaf arrangements at nodes are given.\nI. Two leaves borne at the same node on opposite sides of the stem.\nII. One leaf per node in the conventional comparison.\nWhich terms or examples match I and II, respectively?",
+    "review": "check whether same learning objective or legitimate retrieval variant"
+  },
+  {
+    "id1": "NEET-BIO11-000839",
+    "id2": "NEET-BIO11-000845",
+    "similarity": 0.8057,
+    "stem1": "Match the terms and distinguishing clues for nuclear stages and sexual spores.\nList I: P. Meiosis; Q. Basidiospore; R. Dikaryon; S. Zygospore\nList II: 1. Thick-walled sexual resting spore associated with examples such as Rhizopus; 2. Reduction division restoring haploid nuclei after diploid stage; 3. Cell condition containing two separate compatible haploid nuclei; 4. Sexual spore typically borne externally on a basidium\nChoose the correct complete mapping.",
+    "stem2": "Match the terms and distinguishing clues for nuclear stages and sexual spores.\nList I: P. Basidiospore; Q. Dikaryon; R. Zygospore; S. Karyogamy; T. Meiosis\nList II: 1. Thick-walled sexual resting spore associated with examples such as Rhizopus; 2. Sexual spore typically borne externally on a basidium; 3. Fusion of haploid nuclei to form a diploid nucleus; 4. Cell condition containing two separate compatible haploid nuclei; 5. Reduction division restoring haploid nuclei after diploid stage\nChoose the correct complete mapping.",
+    "review": "check whether same learning objective or legitimate retrieval variant"
+  },
+  {
+    "id1": "NEET-BIO11-001549",
+    "id2": "NEET-BIO11-001555",
+    "similarity": 0.8048,
+    "stem1": "Match the terms and distinguishing clues for sporangial organisation and habitat.\nList I: P. Annulus of fern sporangium; Q. Salvinia; R. Strobilus of Equisetum; S. Sporangiophore\nList II: 1. Specialised row of thick-walled cells aiding spore discharge in many ferns; 2. Terminal cone-like reproductive structure with sporangiophores; 3. Floating aquatic heterosporous fern with paired floating leaves and submerged divided leaf; 4. Spore-bearing structure in the horsetail strobilus\nChoose the correct complete mapping.",
+    "stem2": "Match the terms and distinguishing clues for sporangial organisation and habitat.\nList I: P. Sporocarp of Marsilea; Q. Annulus of fern sporangium; R. Sporangiophore; S. Salvinia; T. Strobilus of Equisetum\nList II: 1. Specialised row of thick-walled cells aiding spore discharge in many ferns; 2. Hard protective reproductive structure containing sori; 3. Floating aquatic heterosporous fern with paired floating leaves and submerged divided leaf; 4. Terminal cone-like reproductive structure with sporangiophores; 5. Spore-bearing structure in the horsetail strobilus\nChoose the correct complete mapping.",
+    "review": "check whether same learning objective or legitimate retrieval variant"
+  },
+  {
+    "id1": "NEET-BIO11-001130",
+    "id2": "NEET-BIO11-001134",
+    "similarity": 0.8047,
+    "stem1": "For thallus structures, consider the following proposed identifications.\nI. Conceptacle - Gas-containing float contributing to buoyancy in many marine brown algae.\nII. Receptacle of Fucus - Basal attachment structure anchoring a brown algal thallus to a substrate.\nIII. Frond - Stalk-like part supporting the expanded blade of many brown algae.\nIV. Holdfast - Basal attachment structure anchoring a brown algal thallus to a substrate.\nWhich of these identifications are correctly matched?",
+    "stem2": "For thallus structures, consider the following proposed identifications.\nI. Holdfast - Basal attachment structure anchoring a brown algal thallus to a substrate.\nII. Conceptacle - Basal attachment structure anchoring a brown algal thallus to a substrate.\nIII. Stipe - Stalk-like part supporting the expanded blade of many brown algae.\nIV. Air vesicle - Gas-containing float contributing to buoyancy in many marine brown algae.\nV. Receptacle of Fucus - Swollen terminal thallus region containing conceptacles.\nWhich of these identifications are correctly matched?",
+    "review": "check whether same learning objective or legitimate retrieval variant"
+  },
+  {
+    "id1": "NEET-BIO11-002626",
+    "id2": "NEET-BIO11-002641",
+    "similarity": 0.8039,
+    "stem1": "In representative amphibians, which term or example is most specifically identified by this clue?\nTrue frog genus traditionally illustrated by a streamlined aquatic frog with long jumping hind limbs.",
+    "stem2": "A student is revising representative amphibians and has attached the label \"Hyla\" to the clue \"True frog genus traditionally illustrated by a streamlined aquatic frog with long jumping hind limbs\". Which correction is most appropriate?",
+    "review": "check whether same learning objective or legitimate retrieval variant"
+  },
+  {
+    "id1": "NEET-BIO11-000333",
+    "id2": "NEET-BIO11-000335",
+    "similarity": 0.8035,
+    "stem1": "Match the terms and distinguishing clues for ranks and relative inclusiveness.\nList I: P. Order; Q. Species; R. Kingdom; S. Class; T. Family\nList II: 1. Rank immediately above genus and below order; 2. Rank between family and class; 3. Rank between order and phylum or division; 4. Basic rank below genus; 5. Rank above phylum or division in the conventional hierarchy\nChoose the correct complete mapping.",
+    "stem2": "Match the terms and distinguishing clues for ranks and relative inclusiveness.\nList I: P. Order; Q. Species; R. Class; S. Kingdom; T. Genus\nList II: 1. Rank immediately above species and below family; 2. Rank above phylum or division in the conventional hierarchy; 3. Rank between order and phylum or division; 4. Rank between family and class; 5. Basic rank below genus\nChoose the correct complete mapping.",
+    "review": "check whether same learning objective or legitimate retrieval variant"
+  },
+  {
+    "id1": "NEET-BIO11-002047",
+    "id2": "NEET-BIO11-002053",
+    "similarity": 0.803,
+    "stem1": "For flatworm body plan, consider the following proposed identifications.\nI. Tegument - Anterior attachment organ of a tapeworm.\nII. Dorsoventral flattening - Ciliated terminal component of a protonephridial excretory system.\nIII. Scolex - Ciliated terminal component of a protonephridial excretory system.\nIV. Flame cell - Ciliated terminal component of a protonephridial excretory system.\nWhich of these identifications are correctly matched?",
+    "stem2": "For flatworm body plan, consider the following proposed identifications.\nI. Flame cell - Ciliated terminal component of a protonephridial excretory system.\nII. Scolex - Ciliated terminal component of a protonephridial excretory system.\nIII. Protonephridium - Protective syncytial outer covering of many parasitic flatworms.\nIV. Proglottid - Ciliated terminal component of a protonephridial excretory system.\nWhich of these identifications are correctly matched?",
+    "review": "check whether same learning objective or legitimate retrieval variant"
+  },
+  {
+    "id1": "NEET-BIO11-003371",
+    "id2": "NEET-BIO11-003375",
+    "similarity": 0.8028,
+    "stem1": "For sepal and petal arrangement in a bud, consider the following proposed identifications.\nI. China rose - Standard example of twisted aestivation.\nII. Imbricate aestivation - Adjacent perianth members meet at their margins without overlap.\nIII. Valvate aestivation - Overlapping arrangement not following the regular one-directional twisted pattern.\nIV. Vexillary aestivation - Large standard overlaps wings which overlap the two keel petals in a typical pea flower.\nWhich of these identifications are correctly matched?",
+    "stem2": "For sepal and petal arrangement in a bud, consider the following proposed identifications.\nI. Twisted aestivation - Each member overlaps the next on one margin and is overlapped on the other.\nII. Valvate aestivation - Adjacent perianth members meet at their margins without overlap.\nIII. China rose - Standard example of twisted aestivation.\nIV. Vexillary aestivation - Large standard overlaps wings which overlap the two keel petals in a typical pea flower.\nV. Imbricate aestivation - Large standard overlaps wings which overlap the two keel petals in a typical pea flower.\nWhich of these identifications are correctly matched?",
+    "review": "check whether same learning objective or legitimate retrieval variant"
+  },
+  {
+    "id1": "NEET-BIO11-000662",
+    "id2": "NEET-BIO11-000663",
+    "similarity": 0.8027,
+    "stem1": "Match the terms and distinguishing clues for diagnostic structures and phenomena.\nList I: P. Gonyaulax; Q. Euglena; R. Pellicle; S. Longitudinal flagellum\nList II: 1. Flexible protein-rich covering of a euglenoid; 2. Dinoflagellate flagellum lying along a longitudinal groove; 3. Dinoflagellate associated with certain red tide events; 4. Flagellate with photosynthesis in light and heterotrophic capability under suitable conditions\nChoose the correct complete mapping.",
+    "stem2": "Match the terms and distinguishing clues for diagnostic structures and phenomena.\nList I: P. Pellicle; Q. Euglena; R. Gonyaulax; S. Longitudinal flagellum; T. Transverse flagellum\nList II: 1. Flexible protein-rich covering of a euglenoid; 2. Dinoflagellate associated with certain red tide events; 3. Dinoflagellate flagellum lying along a longitudinal groove; 4. Flagellate with photosynthesis in light and heterotrophic capability under suitable conditions; 5. Dinoflagellate flagellum lying in a groove around the cell\nChoose the correct complete mapping.",
+    "review": "check whether same learning objective or legitimate retrieval variant"
+  },
+  {
+    "id1": "NEET-BIO11-001492",
+    "id2": "NEET-BIO11-001493",
+    "similarity": 0.8023,
+    "stem1": "Match the terms and distinguishing clues for homosporous and heterosporous forms.\nList I: P. Megasporangium; Q. Homospory; R. Megaspore; S. Microspore\nList II: 1. Production of one morphological type of spore; 2. Larger spore that gives rise to the female gametophyte in a heterosporous plant; 3. Smaller spore that gives rise to the male gametophyte in a heterosporous plant; 4. Sporangium in which megaspores develop\nChoose the correct complete mapping.",
+    "stem2": "Match the terms and distinguishing clues for homosporous and heterosporous forms.\nList I: P. Megaspore; Q. Megasporangium; R. Microsporangium; S. Microspore; T. Homospory\nList II: 1. Sporangium in which megaspores develop; 2. Sporangium in which microspores develop; 3. Production of one morphological type of spore; 4. Larger spore that gives rise to the female gametophyte in a heterosporous plant; 5. Smaller spore that gives rise to the male gametophyte in a heterosporous plant\nChoose the correct complete mapping.",
+    "review": "check whether same learning objective or legitimate retrieval variant"
+  },
+  {
+    "id1": "NEET-BIO11-002558",
+    "id2": "NEET-BIO11-002565",
+    "similarity": 0.8019,
+    "stem1": "For bony fish organisation, consider the following proposed identifications.\nI. Cycloid scale - Predominantly ossified supporting skeleton in typical bony fishes.\nII. Ctenoid scale - Sensory system detecting water movements along the body of many fishes.\nIII. Lateral line - Sensory system detecting water movements along the body of many fishes.\nIV. Bony endoskeleton - Predominantly ossified supporting skeleton in typical bony fishes.\nWhich of these identifications are correctly matched?",
+    "stem2": "For bony fish organisation, consider the following proposed identifications.\nI. Operculum - Covering over the gills of most bony fishes.\nII. Bony endoskeleton - Predominantly ossified supporting skeleton in typical bony fishes.\nIII. Lateral line - Sensory system detecting water movements along the body of many fishes.\nIV. Swim bladder - Predominantly ossified supporting skeleton in typical bony fishes.\nV. Cycloid scale - Thin overlapping scale with a relatively smooth exposed margin.\nWhich of these identifications are correctly matched?",
+    "review": "check whether same learning objective or legitimate retrieval variant"
+  },
+  {
+    "id1": "NEET-BIO11-003068",
+    "id2": "NEET-BIO11-003071",
+    "similarity": 0.8018,
+    "stem1": "For leaf parts and attachment, consider the following proposed identifications.\nI. Leaf base - Stalk connecting a leaf blade to its base in a typical petiolate leaf.\nII. Stipule - Stalk connecting a leaf blade to its base in a typical petiolate leaf.\nIII. Leaf sheath - Expanded basal leaf region surrounding a stem, common in grasses.\nIV. Lamina - Expanded flattened blade of a typical foliage leaf.\nWhich of these identifications are correctly matched?",
+    "stem2": "For leaf parts and attachment, consider the following proposed identifications.\nI. Leaf base - Stalk connecting a leaf blade to its base in a typical petiolate leaf.\nII. Stipule - Appendage arising near the leaf base in many flowering plants.\nIII. Leaf sheath - Expanded flattened blade of a typical foliage leaf.\nIV. Lamina - Expanded flattened blade of a typical foliage leaf.\nWhich of these identifications are correctly matched?",
+    "review": "check whether same learning objective or legitimate retrieval variant"
+  },
+  {
+    "id1": "NEET-BIO11-001187",
+    "id2": "NEET-BIO11-001190",
+    "similarity": 0.8009,
+    "stem1": "For representative genera, consider the following proposed identifications.\nI. Corallina - Red algal genus commonly harvested from rocky coasts for high-quality agar.\nII. Gracilaria - Red algal genus commonly harvested from rocky coasts for high-quality agar.\nIII. Polysiphonia - Filamentous red alga named for multiple pericentral cellular strands.\nIV. Gelidium - Filamentous red alga named for multiple pericentral cellular strands.\nWhich of these identifications are correctly matched?",
+    "stem2": "For representative genera, consider the following proposed identifications.\nI. Gracilaria - Thin sheet-like red alga traditionally used as edible laver.\nII. Chondrus - Filamentous red alga named for multiple pericentral cellular strands.\nIII. Polysiphonia - Filamentous red alga named for multiple pericentral cellular strands.\nIV. Corallina - Red algal genus commonly harvested from rocky coasts for high-quality agar.\nWhich of these identifications are correctly matched?",
+    "review": "check whether same learning objective or legitimate retrieval variant"
+  },
+  {
+    "id1": "NEET-BIO11-000659",
+    "id2": "NEET-BIO11-000665",
+    "similarity": 0.8007,
+    "stem1": "Match the terms and distinguishing clues for diagnostic structures and phenomena.\nList I: P. Transverse flagellum; Q. Longitudinal flagellum; R. Pellicle; S. Dinoflagellate theca\nList II: 1. Dinoflagellate flagellum lying along a longitudinal groove; 2. Armour of cellulose plates in many dinoflagellates; 3. Flexible protein-rich covering of a euglenoid; 4. Dinoflagellate flagellum lying in a groove around the cell\nChoose the correct complete mapping.",
+    "stem2": "Match the terms and distinguishing clues for diagnostic structures and phenomena.\nList I: P. Pellicle; Q. Longitudinal flagellum; R. Dinoflagellate theca; S. Euglena; T. Transverse flagellum\nList II: 1. Flexible protein-rich covering of a euglenoid; 2. Dinoflagellate flagellum lying along a longitudinal groove; 3. Armour of cellulose plates in many dinoflagellates; 4. Flagellate with photosynthesis in light and heterotrophic capability under suitable conditions; 5. Dinoflagellate flagellum lying in a groove around the cell\nChoose the correct complete mapping.",
+    "review": "check whether same learning objective or legitimate retrieval variant"
+  },
+  {
+    "id1": "NEET-BIO11-002379",
+    "id2": "NEET-BIO11-002384",
+    "similarity": 0.8005,
+    "stem1": "Match the terms and distinguishing clues for body structures and examples.\nList I: P. Collar; Q. Proboscis; R. Stomochord; S. Balanoglossus\nList II: 1. Anterior buccal diverticulum historically confused with the chordate notochord; 2. Marine burrowing acorn worm used as a hemichordate example; 3. Anterior region of the tripartite body of an acorn worm; 4. Short body region between the proboscis and trunk of an acorn worm\nChoose the correct complete mapping.",
+    "stem2": "Match the terms and distinguishing clues for body structures and examples.\nList I: P. Stomochord; Q. Trunk; R. Proboscis; S. Balanoglossus; T. Collar\nList II: 1. Anterior buccal diverticulum historically confused with the chordate notochord; 2. Posterior body region containing much of the gut and gonadal tissue; 3. Anterior region of the tripartite body of an acorn worm; 4. Marine burrowing acorn worm used as a hemichordate example; 5. Short body region between the proboscis and trunk of an acorn worm\nChoose the correct complete mapping.",
+    "review": "check whether same learning objective or legitimate retrieval variant"
+  },
+  {
+    "id1": "NEET-BIO11-003207",
+    "id2": "NEET-BIO11-003209",
+    "similarity": 0.8003,
+    "stem1": "Two clues from main axis growth and sequence are given.\nI. Older flower near the centre and younger flowers toward the outside.\nII. Older flowers toward the outside and younger flowers toward the centre.\nWhich terms or examples match I and II, respectively?",
+    "stem2": "Two clues from main axis growth and sequence are given.\nI. Older flowers toward the outside and younger flowers toward the centre.\nII. Older flower near the apex and younger flowers toward the base in typical cymes.\nWhich terms or examples match I and II, respectively?",
+    "review": "check whether same learning objective or legitimate retrieval variant"
+  },
+  {
+    "id1": "NEET-BIO11-003295",
+    "id2": "NEET-BIO11-003298",
+    "similarity": 0.8003,
+    "stem1": "Two clues from diagnostic flower categories are given.\nI. Flower divisible into equivalent mirror halves by one principal plane.\nII. Flower containing both functional male and female reproductive organs in the usual morphological sense.\nWhich terms or examples match I and II, respectively?",
+    "stem2": "Two clues from diagnostic flower categories are given.\nI. Flower without a plane producing comparable mirror halves.\nII. Flower containing both functional male and female reproductive organs in the usual morphological sense.\nWhich terms or examples match I and II, respectively?",
+    "review": "check whether same learning objective or legitimate retrieval variant"
+  }
+]

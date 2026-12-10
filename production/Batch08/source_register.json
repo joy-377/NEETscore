@@ -1,0 +1,46 @@
+{
+ "official": {
+  "NMC-2026": "https://www.nmc.org.in/MCIRest/open/getDocument?path=%2FDocuments%2FPublic%2FPortal%2FLatestNews%2FPublic+Notice_NEET_removed.pdf",
+  "NTA-2026": "https://neet.nta.nic.in/document/syllabus-for-neet-ug-2026-examination/",
+  "NCERT-EXEMPLAR": "https://www.ncert.nic.in/exemplar-problems.php?ln=en",
+  "PW-PATTERN": "https://www.pw.live/neet/exams/neet-physics-pyq"
+ },
+ "ncertChapters": [
+  {
+   "chapter": "Units and Measurements",
+   "url": "https://ncert.nic.in/textbook/pdf/keph101.pdf",
+   "access": "Direct PDF inaccessible; syllabus scope used"
+  },
+  {
+   "chapter": "Motion in a Straight Line",
+   "url": "https://ncert.nic.in/textbook/pdf/keph102.pdf",
+   "access": "PDF opened, first page checked; not exhaustive claim-level verification"
+  },
+  {
+   "chapter": "Motion in a Plane",
+   "url": "https://ncert.nic.in/textbook/pdf/keph103.pdf",
+   "access": "PDF opened, first page checked; not exhaustive claim-level verification"
+  },
+  {
+   "chapter": "Laws of Motion",
+   "url": "https://ncert.nic.in/textbook/pdf/keph104.pdf",
+   "access": "PDF opened, first page checked; not exhaustive claim-level verification"
+  },
+  {
+   "chapter": "Work, Energy and Power",
+   "url": "https://ncert.nic.in/textbook/pdf/keph105.pdf",
+   "access": "PDF opened, first page checked; not exhaustive claim-level verification"
+  },
+  {
+   "chapter": "System of Particles and Rotational Motion",
+   "url": "https://ncert.nic.in/textbook/pdf/keph106.pdf",
+   "access": "PDF opened, first page checked; not exhaustive claim-level verification"
+  },
+  {
+   "chapter": "Gravitation",
+   "url": "https://ncert.nic.in/textbook/pdf/keph107.pdf",
+   "access": "PDF opened, first page checked; not exhaustive claim-level verification"
+  }
+ ],
+ "notes": "PW public chapter index examined for question styles. No coaching questions copied. Exact 2027 syllabus not verified."
+}
