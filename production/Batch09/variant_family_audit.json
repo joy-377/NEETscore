@@ -1,0 +1,4172 @@
+[
+ {
+  "microtopicId": "PHY11-C07-M02",
+  "micro": "Gravity and mean density",
+  "targetFamilies": [
+   {
+    "id": "PHY11-C07-M02-N01",
+    "prompt": "Find its surface gravity as a multiple of Earth’s.",
+    "expression": "a/b**2",
+    "availableDistinctValues": 53,
+    "count": 8
+   },
+   {
+    "id": "PHY11-C07-M02-N02",
+    "prompt": "Find its mean density as a multiple of Earth’s.",
+    "expression": "a/b**3",
+    "availableDistinctValues": 56,
+    "count": 8
+   },
+   {
+    "id": "PHY11-C07-M02-N03",
+    "prompt": "Find its escape speed as a multiple of Earth’s.",
+    "expression": "sqrt(a/b)",
+    "availableDistinctValues": 40,
+    "count": 8
+   }
+  ],
+  "conceptualCount": 1,
+  "difficultyCounts": {
+   "Medium": 16,
+   "Hard": 8,
+   "Easy": 1
+  },
+  "scopeStatus": "Core"
+ },
+ {
+  "microtopicId": "PHY11-C07-M03",
+  "micro": "Exact gravity at altitude",
+  "targetFamilies": [
+   {
+    "id": "PHY11-C07-M03-N01",
+    "prompt": "Find the gravitational acceleration of the probe.",
+    "expression": "(a+5)/b**2",
+    "availableDistinctValues": 70,
+    "count": 9
+   },
+   {
+    "id": "PHY11-C07-M03-N02",
+    "prompt": "Find the percentage decrease from surface gravity.",
+    "expression": "100*(1-1/b**2)",
+    "availableDistinctValues": 7,
+    "count": 7
+   },
+   {
+    "id": "PHY11-C07-M03-N03",
+    "prompt": "Find the probe’s weight if its mass is 12 kg.",
+    "expression": "12*(a+5)/b**2",
+    "availableDistinctValues": 70,
+    "count": 8
+   }
+  ],
+  "conceptualCount": 1,
+  "difficultyCounts": {
+   "Medium": 15,
+   "Easy": 10
+  },
+  "scopeStatus": "Core"
+ },
+ {
+  "microtopicId": "PHY11-C07-M04",
+  "micro": "Uniform-density planet interior",
+  "targetFamilies": [
+   {
+    "id": "PHY11-C07-M04-N01",
+    "prompt": "Find g at the point.",
+    "expression": "a*(1-b/10)",
+    "availableDistinctValues": 88,
+    "count": 8
+   },
+   {
+    "id": "PHY11-C07-M04-N02",
+    "prompt": "Find the ratio of enclosed mass to total mass at that point.",
+    "expression": "(1-b/10)**3",
+    "availableDistinctValues": 9,
+    "count": 8
+   },
+   {
+    "id": "PHY11-C07-M04-N03",
+    "prompt": "A 4 kg object is moved there from the surface. Find the decrease in its weight.",
+    "expression": "4*a*b/10",
+    "availableDistinctValues": 88,
+    "count": 8
+   }
+  ],
+  "conceptualCount": 1,
+  "difficultyCounts": {
+   "Easy": 9,
+   "Medium": 16
+  },
+  "scopeStatus": "Core"
+ },
+ {
+  "microtopicId": "PHY11-C07-M05",
+  "micro": "Small height approximation",
+  "targetFamilies": [
+   {
+    "id": "PHY11-C07-M05-N01",
+    "prompt": "Use the first-order approximation to find g.",
+    "expression": "a*(1-2*b*8/6400)",
+    "availableDistinctValues": 72,
+    "count": 8
+   },
+   {
+    "id": "PHY11-C07-M05-N02",
+    "prompt": "Find the approximate percentage decrease.",
+    "expression": "200*b*8/6400",
+    "availableDistinctValues": 9,
+    "count": 8
+   },
+   {
+    "id": "PHY11-C07-M05-N03",
+    "prompt": "Find the approximate change in weight of a 50 kg body (magnitude).",
+    "expression": "50*a*2*b*8/6400",
+    "availableDistinctValues": 58,
+    "count": 8
+   }
+  ],
+  "conceptualCount": 1,
+  "difficultyCounts": {
+   "Medium": 16,
+   "Easy": 9
+  },
+  "scopeStatus": "Core"
+ },
+ {
+  "microtopicId": "PHY11-C07-M06",
+  "micro": "Collinear field cancellation",
+  "targetFamilies": [
+   {
+    "id": "PHY11-C07-M06-N01",
+    "prompt": "Find the distance from the smaller mass to the zero-field point between them.",
+    "expression": "b",
+    "availableDistinctValues": 9,
+    "count": 8
+   },
+   {
+    "id": "PHY11-C07-M06-N02",
+    "prompt": "Find the distance of this point from the larger mass.",
+    "expression": "a*b",
+    "availableDistinctValues": 36,
+    "count": 8
+   },
+   {
+    "id": "PHY11-C07-M06-N03",
+    "prompt": "Find the ratio of the magnitudes of their individual potentials at the zero-field point (larger/smaller).",
+    "expression": "a",
+    "availableDistinctValues": 8,
+    "count": 8
+   }
+  ],
+  "conceptualCount": 1,
+  "difficultyCounts": {
+   "Hard": 16,
+   "Medium": 8,
+   "Easy": 1
+  },
+  "scopeStatus": "Core"
+ },
+ {
+  "microtopicId": "PHY11-C07-M07",
+  "micro": "Potential and potential energy",
+  "targetFamilies": [
+   {
+    "id": "PHY11-C07-M07-N01",
+    "prompt": "Find its gravitational potential energy.",
+    "expression": "-a*1000*b/20",
+    "availableDistinctValues": 62,
+    "count": 8
+   },
+   {
+    "id": "PHY11-C07-M07-N02",
+    "prompt": "Find the magnitude of gravitational force.",
+    "expression": "a*1000*b/400",
+    "availableDistinctValues": 62,
+    "count": 8
+   },
+   {
+    "id": "PHY11-C07-M07-N03",
+    "prompt": "Find the minimum external work to move it slowly to radius 40 m.",
+    "expression": "a*1000*b/40",
+    "availableDistinctValues": 62,
+    "count": 8
+   }
+  ],
+  "conceptualCount": 1,
+  "difficultyCounts": {
+   "Easy": 9,
+   "Hard": 8,
+   "Medium": 8
+  },
+  "scopeStatus": "Core"
+ },
+ {
+  "microtopicId": "PHY11-C07-M08",
+  "micro": "Escape from surface",
+  "targetFamilies": [
+   {
+    "id": "PHY11-C07-M08-N01",
+    "prompt": "Find the minimum escape speed from its surface.",
+    "expression": "sqrt(2*a*b*100000)",
+    "availableDistinctValues": 59,
+    "count": 8
+   },
+   {
+    "id": "PHY11-C07-M08-N02",
+    "prompt": "Find minimum escape kinetic energy per kilogram.",
+    "expression": "a*b*100000",
+    "availableDistinctValues": 59,
+    "count": 8
+   },
+   {
+    "id": "PHY11-C07-M08-N03",
+    "prompt": "Find escape speed at altitude R.",
+    "expression": "sqrt(a*b*100000)",
+    "availableDistinctValues": 59,
+    "count": 8
+   }
+  ],
+  "conceptualCount": 1,
+  "difficultyCounts": {
+   "Medium": 16,
+   "Hard": 8,
+   "Easy": 1
+  },
+  "scopeStatus": "Core"
+ },
+ {
+  "microtopicId": "PHY11-C07-M09",
+  "micro": "Sub-escape vertical launch",
+  "targetFamilies": [
+   {
+    "id": "PHY11-C07-M09-N01",
+    "prompt": "Find the maximum radius as a multiple of R.",
+    "expression": "1/(1-a/10)",
+    "availableDistinctValues": 7,
+    "count": 7
+   },
+   {
+    "id": "PHY11-C07-M09-N02",
+    "prompt": "Find the maximum altitude as a multiple of R.",
+    "expression": "(a/10)/(1-a/10)",
+    "availableDistinctValues": 7,
+    "count": 7
+   },
+   {
+    "id": "PHY11-C07-M09-N03",
+    "prompt": "Find gravity at the highest point.",
+    "expression": "(b+5)*(1-a/10)**2",
+    "availableDistinctValues": 63,
+    "count": 10
+   }
+  ],
+  "conceptualCount": 1,
+  "difficultyCounts": {
+   "Hard": 14,
+   "Rank Booster": 10,
+   "Easy": 1
+  },
+  "scopeStatus": "Core"
+ },
+ {
+  "microtopicId": "PHY11-C07-M10",
+  "micro": "Orbital speed and acceleration",
+  "targetFamilies": [
+   {
+    "id": "PHY11-C07-M10-N01",
+    "prompt": "Find orbital speed.",
+    "expression": "sqrt(a*10000000/(b*1000))",
+    "availableDistinctValues": 45,
+    "count": 8
+   },
+   {
+    "id": "PHY11-C07-M10-N02",
+    "prompt": "Find centripetal acceleration.",
+    "expression": "a*10000000/(b*1000)**2",
+    "availableDistinctValues": 58,
+    "count": 8
+   },
+   {
+    "id": "PHY11-C07-M10-N03",
+    "prompt": "Find angular speed.",
+    "expression": "sqrt(a*10000000/(b*1000)**3)",
+    "availableDistinctValues": 64,
+    "count": 8
+   }
+  ],
+  "conceptualCount": 1,
+  "difficultyCounts": {
+   "Medium": 16,
+   "Hard": 8,
+   "Easy": 1
+  },
+  "scopeStatus": "Core"
+ },
+ {
+  "microtopicId": "PHY11-C07-M11",
+  "micro": "Kepler period scaling",
+  "targetFamilies": [
+   {
+    "id": "PHY11-C07-M11-N01",
+    "prompt": "Find the outer period.",
+    "expression": "a*b**1.5",
+    "availableDistinctValues": 56,
+    "count": 10
+   },
+   {
+    "id": "PHY11-C07-M11-N02",
+    "prompt": "Find outer-to-inner orbital speed ratio.",
+    "expression": "1/sqrt(b)",
+    "availableDistinctValues": 7,
+    "count": 7
+   },
+   {
+    "id": "PHY11-C07-M11-N03",
+    "prompt": "Find the outer-to-inner centripetal acceleration ratio.",
+    "expression": "1/b**2",
+    "availableDistinctValues": 7,
+    "count": 7
+   }
+  ],
+  "conceptualCount": 1,
+  "difficultyCounts": {
+   "Medium": 24,
+   "Easy": 1
+  },
+  "scopeStatus": "Core"
+ },
+ {
+  "microtopicId": "PHY11-C07-M12",
+  "micro": "Circular satellite energy",
+  "targetFamilies": [
+   {
+    "id": "PHY11-C07-M12-N01",
+    "prompt": "Find its kinetic energy.",
+    "expression": "a*b*100/2",
+    "availableDistinctValues": 47,
+    "count": 8
+   },
+   {
+    "id": "PHY11-C07-M12-N02",
+    "prompt": "Find its total mechanical energy.",
+    "expression": "-a*b*100/2",
+    "availableDistinctValues": 47,
+    "count": 8
+   },
+   {
+    "id": "PHY11-C07-M12-N03",
+    "prompt": "Find the energy that must be supplied to just escape from that orbit.",
+    "expression": "a*b*100/2",
+    "availableDistinctValues": 47,
+    "count": 8
+   }
+  ],
+  "conceptualCount": 1,
+  "difficultyCounts": {
+   "Hard": 8,
+   "Easy": 9,
+   "Medium": 8
+  },
+  "scopeStatus": "Core"
+ },
+ {
+  "microtopicId": "PHY11-C07-M13",
+  "micro": "Circular orbit transfer energetics",
+  "targetFamilies": [
+   {
+    "id": "PHY11-C07-M13-N01",
+    "prompt": "Find its kinetic energy in the outer circular orbit.",
+    "expression": "a*100/b",
+    "availableDistinctValues": 40,
+    "count": 8
+   },
+   {
+    "id": "PHY11-C07-M13-N02",
+    "prompt": "Find net increase in mechanical energy between the two circular states.",
+    "expression": "a*100*(1-1/b)",
+    "availableDistinctValues": 44,
+    "count": 8
+   },
+   {
+    "id": "PHY11-C07-M13-N03",
+    "prompt": "Find the increase in potential energy.",
+    "expression": "2*a*100*(1-1/b)",
+    "availableDistinctValues": 44,
+    "count": 8
+   }
+  ],
+  "conceptualCount": 1,
+  "difficultyCounts": {
+   "Hard": 16,
+   "Medium": 8,
+   "Easy": 1
+  },
+  "scopeStatus": "Core"
+ },
+ {
+  "microtopicId": "PHY11-C07-M14",
+  "micro": "Synchronous orbit scaling",
+  "targetFamilies": [
+   {
+    "id": "PHY11-C07-M14-N01",
+    "prompt": "Find the synchronous radius for B relative to r.",
+    "expression": "(a*b*b)**(1/3)",
+    "availableDistinctValues": 44,
+    "count": 9
+   },
+   {
+    "id": "PHY11-C07-M14-N02",
+    "prompt": "Find its synchronous angular speed relative to that around A.",
+    "expression": "1/b",
+    "availableDistinctValues": 6,
+    "count": 6
+   },
+   {
+    "id": "PHY11-C07-M14-N03",
+    "prompt": "Find its synchronous orbital speed relative to that around A.",
+    "expression": "(a/b)**(1/3)",
+    "availableDistinctValues": 35,
+    "count": 9
+   }
+  ],
+  "conceptualCount": 1,
+  "difficultyCounts": {
+   "Easy": 7,
+   "Hard": 18
+  },
+  "scopeStatus": "Core"
+ },
+ {
+  "microtopicId": "PHY11-C07-M15",
+  "micro": "Areal velocity",
+  "targetFamilies": [
+   {
+    "id": "PHY11-C07-M15-N01",
+    "prompt": "Find its areal velocity.",
+    "expression": "a*100/b",
+    "availableDistinctValues": 43,
+    "count": 9
+   },
+   {
+    "id": "PHY11-C07-M15-N02",
+    "prompt": "Find the area swept in 15 days anywhere on its orbit.",
+    "expression": "a*100*15/b",
+    "availableDistinctValues": 43,
+    "count": 8
+   },
+   {
+    "id": "PHY11-C07-M15-N03",
+    "prompt": "Find speed at the nearer apsis divided by speed at the farther apsis.",
+    "expression": "a+1",
+    "availableDistinctValues": 7,
+    "count": 7
+   }
+  ],
+  "conceptualCount": 1,
+  "difficultyCounts": {
+   "Easy": 10,
+   "Medium": 15
+  },
+  "scopeStatus": "Core"
+ },
+ {
+  "microtopicId": "PHY11-C07-M16",
+  "micro": "Elliptical orbit semi-major axis",
+  "targetFamilies": [
+   {
+    "id": "PHY11-C07-M16-N01",
+    "prompt": "Find the semi-major axis.",
+    "expression": "(a+b)/2",
+    "availableDistinctValues": 15,
+    "count": 8
+   },
+   {
+    "id": "PHY11-C07-M16-N02",
+    "prompt": "Find orbital period relative to a circular orbit at 1 AU around the same star.",
+    "expression": "((a+b)/2)**1.5",
+    "availableDistinctValues": 15,
+    "count": 8
+   },
+   {
+    "id": "PHY11-C07-M16-N03",
+    "prompt": "Find speed ratio at periapsis to apoapsis.",
+    "expression": "b/a",
+    "availableDistinctValues": 54,
+    "count": 8
+   }
+  ],
+  "conceptualCount": 1,
+  "difficultyCounts": {
+   "Medium": 16,
+   "Easy": 9
+  },
+  "scopeStatus": "Core"
+ },
+ {
+  "microtopicId": "PHY11-C07-M17",
+  "micro": "Escape impulse from circular orbit",
+  "targetFamilies": [
+   {
+    "id": "PHY11-C07-M17-N01",
+    "prompt": "Find the new speed for just escaping.",
+    "expression": "sqrt(2)*a*100",
+    "availableDistinctValues": 11,
+    "count": 8
+   },
+   {
+    "id": "PHY11-C07-M17-N02",
+    "prompt": "Find the minimum increment in speed.",
+    "expression": "(sqrt(2)-1)*a*100",
+    "availableDistinctValues": 11,
+    "count": 8
+   },
+   {
+    "id": "PHY11-C07-M17-N03",
+    "prompt": "Find the required increase in kinetic energy.",
+    "expression": "0.5*b*(a*100)**2",
+    "availableDistinctValues": 72,
+    "count": 8
+   }
+  ],
+  "conceptualCount": 1,
+  "difficultyCounts": {
+   "Hard": 8,
+   "Medium": 8,
+   "Rank Booster": 8,
+   "Easy": 1
+  },
+  "scopeStatus": "Core"
+ },
+ {
+  "microtopicId": "PHY11-C07-M18",
+  "micro": "Potential difference and slow lifting",
+  "targetFamilies": [
+   {
+    "id": "PHY11-C07-M18-N01",
+    "prompt": "Find V_B−V_A.",
+    "expression": "a*1e6*(1/100-1/(b*100))",
+    "availableDistinctValues": 44,
+    "count": 8
+   },
+   {
+    "id": "PHY11-C07-M18-N02",
+    "prompt": "Find the work done by gravity.",
+    "expression": "-3*a*1e6*(1/100-1/(b*100))",
+    "availableDistinctValues": 44,
+    "count": 8
+   },
+   {
+    "id": "PHY11-C07-M18-N03",
+    "prompt": "Find the work done by the external agent.",
+    "expression": "3*a*1e6*(1/100-1/(b*100))",
+    "availableDistinctValues": 44,
+    "count": 8
+   }
+  ],
+  "conceptualCount": 1,
+  "difficultyCounts": {
+   "Hard": 8,
+   "Medium": 16,
+   "Easy": 1
+  },
+  "scopeStatus": "Core"
+ },
+ {
+  "microtopicId": "PHY11-C08-M01",
+  "micro": "Tensile stress and strain",
+  "targetFamilies": [
+   {
+    "id": "PHY11-C08-M01-N01",
+    "prompt": "Find tensile stress.",
+    "expression": "120/a",
+    "availableDistinctValues": 11,
+    "count": 8
+   },
+   {
+    "id": "PHY11-C08-M01-N02",
+    "prompt": "Find longitudinal strain.",
+    "expression": "c/(1000*b)",
+    "availableDistinctValues": 40,
+    "count": 8
+   },
+   {
+    "id": "PHY11-C08-M01-N03",
+    "prompt": "Find Young’s modulus.",
+    "expression": "120/a/(c/(1000*b))/1000",
+    "availableDistinctValues": 192,
+    "count": 8
+   }
+  ],
+  "conceptualCount": 1,
+  "difficultyCounts": {
+   "Easy": 17,
+   "Medium": 8
+  },
+  "scopeStatus": "Core"
+ },
+ {
+  "microtopicId": "PHY11-C08-M02",
+  "micro": "Extension under known load",
+  "targetFamilies": [
+   {
+    "id": "PHY11-C08-M02-N01",
+    "prompt": "Find elongation.",
+    "expression": "100*a/(b*c*10)",
+    "availableDistinctValues": 134,
+    "count": 8
+   },
+   {
+    "id": "PHY11-C08-M02-N02",
+    "prompt": "Find effective axial spring constant.",
+    "expression": "b*c*10000/a",
+    "availableDistinctValues": 134,
+    "count": 8
+   },
+   {
+    "id": "PHY11-C08-M02-N03",
+    "prompt": "Find the elastic energy stored.",
+    "expression": "0.5*100*(100*a/(b*c*10))/1000",
+    "availableDistinctValues": 134,
+    "count": 8
+   }
+  ],
+  "conceptualCount": 1,
+  "difficultyCounts": {
+   "Hard": 8,
+   "Medium": 16,
+   "Easy": 1
+  },
+  "scopeStatus": "Core"
+ },
+ {
+  "microtopicId": "PHY11-C08-M03",
+  "micro": "Wires and area scaling",
+  "targetFamilies": [
+   {
+    "id": "PHY11-C08-M03-N01",
+    "prompt": "Find extension ratio ΔL_B/ΔL_A.",
+    "expression": "a/b**2",
+    "availableDistinctValues": 53,
+    "count": 8
+   },
+   {
+    "id": "PHY11-C08-M03-N02",
+    "prompt": "Find stress ratio σ_B/σ_A.",
+    "expression": "1/b**2",
+    "availableDistinctValues": 8,
+    "count": 8
+   },
+   {
+    "id": "PHY11-C08-M03-N03",
+    "prompt": "Find stiffness ratio k_B/k_A.",
+    "expression": "b**2/a",
+    "availableDistinctValues": 53,
+    "count": 8
+   }
+  ],
+  "conceptualCount": 1,
+  "difficultyCounts": {
+   "Easy": 9,
+   "Medium": 16
+  },
+  "scopeStatus": "Core"
+ },
+ {
+  "microtopicId": "PHY11-C08-M04",
+  "micro": "Compression of a solid",
+  "targetFamilies": [
+   {
+    "id": "PHY11-C08-M04-N01",
+    "prompt": "Find fractional decrease in volume.",
+    "expression": "c/(1000*b)",
+    "availableDistinctValues": 40,
+    "count": 9
+   },
+   {
+    "id": "PHY11-C08-M04-N02",
+    "prompt": "Find decrease in volume.",
+    "expression": "a*c/(1000*b)",
+    "availableDistinctValues": 185,
+    "count": 8
+   },
+   {
+    "id": "PHY11-C08-M04-N03",
+    "prompt": "Find compressibility.",
+    "expression": "1/(b*10)",
+    "availableDistinctValues": 7,
+    "count": 7
+   }
+  ],
+  "conceptualCount": 1,
+  "difficultyCounts": {
+   "Easy": 17,
+   "Medium": 8
+  },
+  "scopeStatus": "Core"
+ },
+ {
+  "microtopicId": "PHY11-C08-M05",
+  "micro": "Shear displacement",
+  "targetFamilies": [
+   {
+    "id": "PHY11-C08-M05-N01",
+    "prompt": "Find shear strain.",
+    "expression": "c/(100*b)",
+    "availableDistinctValues": 40,
+    "count": 8
+   },
+   {
+    "id": "PHY11-C08-M05-N02",
+    "prompt": "Find shear stress.",
+    "expression": "50000/a",
+    "availableDistinctValues": 8,
+    "count": 8
+   },
+   {
+    "id": "PHY11-C08-M05-N03",
+    "prompt": "Find shear modulus.",
+    "expression": "50000/a/(c/(100*b))/1e6",
+    "availableDistinctValues": 134,
+    "count": 8
+   }
+  ],
+  "conceptualCount": 1,
+  "difficultyCounts": {
+   "Easy": 9,
+   "Medium": 16
+  },
+  "scopeStatus": "Core"
+ },
+ {
+  "microtopicId": "PHY11-C08-M06",
+  "micro": "Stress–strain graph in linear regime",
+  "targetFamilies": [
+   {
+    "id": "PHY11-C08-M06-N01",
+    "prompt": "Find Young’s modulus in GPa.",
+    "expression": "a*10/(b*0.001)/1000",
+    "availableDistinctValues": 45,
+    "count": 8
+   },
+   {
+    "id": "PHY11-C08-M06-N02",
+    "prompt": "Find the strain at half the maximum shown stress.",
+    "expression": "b*0.001/2",
+    "availableDistinctValues": 8,
+    "count": 8
+   },
+   {
+    "id": "PHY11-C08-M06-N03",
+    "prompt": "Find strain energy density at the end of the plotted line.",
+    "expression": "0.5*a*10*1e6*b*0.001",
+    "availableDistinctValues": 31,
+    "count": 8
+   }
+  ],
+  "conceptualCount": 1,
+  "difficultyCounts": {
+   "Easy": 9,
+   "Medium": 8,
+   "Hard": 8
+  },
+  "scopeStatus": "Core"
+ },
+ {
+  "microtopicId": "PHY11-C08-M07",
+  "micro": "Strain energy per unit volume",
+  "targetFamilies": [
+   {
+    "id": "PHY11-C08-M07-N01",
+    "prompt": "Find stress.",
+    "expression": "b*10*1000*a*0.001",
+    "availableDistinctValues": 31,
+    "count": 8
+   },
+   {
+    "id": "PHY11-C08-M07-N02",
+    "prompt": "Find elastic energy per unit volume.",
+    "expression": "0.5*b*10*1e9*(a*0.001)**2",
+    "availableDistinctValues": 58,
+    "count": 8
+   },
+   {
+    "id": "PHY11-C08-M07-N03",
+    "prompt": "If strain is doubled within the elastic range, find the new energy density.",
+    "expression": "2*b*10*1e9*(a*0.001)**2",
+    "availableDistinctValues": 58,
+    "count": 8
+   }
+  ],
+  "conceptualCount": 1,
+  "difficultyCounts": {
+   "Easy": 9,
+   "Medium": 8,
+   "Hard": 8
+  },
+  "scopeStatus": "Core"
+ },
+ {
+  "microtopicId": "PHY11-C08-M08",
+  "micro": "Two wire segments in series",
+  "targetFamilies": [
+   {
+    "id": "PHY11-C08-M08-N01",
+    "prompt": "Find total elongation.",
+    "expression": "c*10/(a*100)+c*10/(b*100)",
+    "availableDistinctValues": 167,
+    "count": 8
+   },
+   {
+    "id": "PHY11-C08-M08-N02",
+    "prompt": "Find equivalent stiffness.",
+    "expression": "100*a*b/(a+b)",
+    "availableDistinctValues": 34,
+    "count": 8
+   },
+   {
+    "id": "PHY11-C08-M08-N03",
+    "prompt": "Find total elastic energy.",
+    "expression": "0.5*(c*10)**2*(1/(a*100)+1/(b*100))",
+    "availableDistinctValues": 217,
+    "count": 8
+   }
+  ],
+  "conceptualCount": 1,
+  "difficultyCounts": {
+   "Medium": 16,
+   "Hard": 8,
+   "Easy": 1
+  },
+  "scopeStatus": "Core"
+ },
+ {
+  "microtopicId": "PHY11-C08-M09",
+  "micro": "Parallel elastic supports",
+  "targetFamilies": [
+   {
+    "id": "PHY11-C08-M09-N01",
+    "prompt": "Find total restoring force magnitude.",
+    "expression": "(a+b)*100*c/100",
+    "availableDistinctValues": 64,
+    "count": 8
+   },
+   {
+    "id": "PHY11-C08-M09-N02",
+    "prompt": "Find fraction of total force carried by the first wire.",
+    "expression": "a/(a+b)",
+    "availableDistinctValues": 45,
+    "count": 8
+   },
+   {
+    "id": "PHY11-C08-M09-N03",
+    "prompt": "Find total stored energy.",
+    "expression": "0.5*(a+b)*100*(c/100)**2",
+    "availableDistinctValues": 97,
+    "count": 8
+   }
+  ],
+  "conceptualCount": 1,
+  "difficultyCounts": {
+   "Hard": 8,
+   "Medium": 16,
+   "Easy": 1
+  },
+  "scopeStatus": "Core"
+ },
+ {
+  "microtopicId": "PHY11-C08-M10",
+  "micro": "Safety stress and breaking load",
+  "targetFamilies": [
+   {
+    "id": "PHY11-C08-M10-N01",
+    "prompt": "Find the maximum permitted force.",
+    "expression": "a*b*50/c",
+    "availableDistinctValues": 82,
+    "count": 8
+   },
+   {
+    "id": "PHY11-C08-M10-N02",
+    "prompt": "Find allowed tensile stress.",
+    "expression": "b*50/c",
+    "availableDistinctValues": 25,
+    "count": 8
+   },
+   {
+    "id": "PHY11-C08-M10-N03",
+    "prompt": "Find the area of a replacement wire to carry twice that permitted force at the same stress.",
+    "expression": "2*a",
+    "availableDistinctValues": 8,
+    "count": 8
+   }
+  ],
+  "conceptualCount": 1,
+  "difficultyCounts": {
+   "Easy": 9,
+   "Medium": 16
+  },
+  "scopeStatus": "Application of NEET unit; extension review pending"
+ },
+ {
+  "microtopicId": "PHY11-C09-M01",
+  "micro": "Pressure with depth",
+  "targetFamilies": [
+   {
+    "id": "PHY11-C09-M01-N01",
+    "prompt": "Find gauge pressure at the bottom.",
+    "expression": "a*b",
+    "availableDistinctValues": 52,
+    "count": 8
+   },
+   {
+    "id": "PHY11-C09-M01-N02",
+    "prompt": "Find absolute pressure at the bottom.",
+    "expression": "100+a*b",
+    "availableDistinctValues": 52,
+    "count": 8
+   },
+   {
+    "id": "PHY11-C09-M01-N03",
+    "prompt": "Find the force due to gauge pressure on a small horizontal plate of area 0.02 m² there.",
+    "expression": "20*a*b",
+    "availableDistinctValues": 52,
+    "count": 8
+   }
+  ],
+  "conceptualCount": 1,
+  "difficultyCounts": {
+   "Easy": 9,
+   "Medium": 16
+  },
+  "scopeStatus": "Core"
+ },
+ {
+  "microtopicId": "PHY11-C09-M02",
+  "micro": "Pressure at a liquid interface",
+  "targetFamilies": [
+   {
+    "id": "PHY11-C09-M02-N01",
+    "prompt": "Find gauge pressure at the interface.",
+    "expression": "800*a",
+    "availableDistinctValues": 7,
+    "count": 7
+   },
+   {
+    "id": "PHY11-C09-M02-N02",
+    "prompt": "Find gauge pressure at the bottom.",
+    "expression": "800*a+1000*b",
+    "availableDistinctValues": 48,
+    "count": 9
+   },
+   {
+    "id": "PHY11-C09-M02-N03",
+    "prompt": "Find gauge force on the bottom plate.",
+    "expression": "(800*a+1000*b)*c/100",
+    "availableDistinctValues": 232,
+    "count": 8
+   }
+  ],
+  "conceptualCount": 1,
+  "difficultyCounts": {
+   "Hard": 8,
+   "Medium": 9,
+   "Easy": 8
+  },
+  "scopeStatus": "Core"
+ },
+ {
+  "microtopicId": "PHY11-C09-M03",
+  "micro": "Hydraulic press force and travel",
+  "targetFamilies": [
+   {
+    "id": "PHY11-C09-M03-N01",
+    "prompt": "Find the output force.",
+    "expression": "a*b*20",
+    "availableDistinctValues": 31,
+    "count": 8
+   },
+   {
+    "id": "PHY11-C09-M03-N02",
+    "prompt": "Find output piston travel.",
+    "expression": "0.12/a",
+    "availableDistinctValues": 8,
+    "count": 8
+   },
+   {
+    "id": "PHY11-C09-M03-N03",
+    "prompt": "Find work transferred to the load.",
+    "expression": "b*20*0.12",
+    "availableDistinctValues": 8,
+    "count": 8
+   }
+  ],
+  "conceptualCount": 1,
+  "difficultyCounts": {
+   "Medium": 16,
+   "Easy": 9
+  },
+  "scopeStatus": "Core"
+ },
+ {
+  "microtopicId": "PHY11-C09-M04",
+  "micro": "Floating solid and submerged fraction",
+  "targetFamilies": [
+   {
+    "id": "PHY11-C09-M04-N01",
+    "prompt": "Find the submerged volume.",
+    "expression": "a*b*10",
+    "availableDistinctValues": 31,
+    "count": 8
+   },
+   {
+    "id": "PHY11-C09-M04-N02",
+    "prompt": "Find buoyant force on the floating solid.",
+    "expression": "a*b/10",
+    "availableDistinctValues": 31,
+    "count": 8
+   },
+   {
+    "id": "PHY11-C09-M04-N03",
+    "prompt": "Find additional downward force required to hold the solid fully submerged.",
+    "expression": "b*(1-a/10)",
+    "availableDistinctValues": 34,
+    "count": 8
+   }
+  ],
+  "conceptualCount": 1,
+  "difficultyCounts": {
+   "Medium": 16,
+   "Hard": 8,
+   "Easy": 1
+  },
+  "scopeStatus": "Core"
+ },
+ {
+  "microtopicId": "PHY11-C09-M05",
+  "micro": "Apparent weight under immersion",
+  "targetFamilies": [
+   {
+    "id": "PHY11-C09-M05-N01",
+    "prompt": "Find its actual weight.",
+    "expression": "a*b",
+    "availableDistinctValues": 30,
+    "count": 9
+   },
+   {
+    "id": "PHY11-C09-M05-N02",
+    "prompt": "Find its apparent weight.",
+    "expression": "b*(a-1)",
+    "availableDistinctValues": 32,
+    "count": 8
+   },
+   {
+    "id": "PHY11-C09-M05-N03",
+    "prompt": "Find percentage loss of weight.",
+    "expression": "100/a",
+    "availableDistinctValues": 7,
+    "count": 7
+   }
+  ],
+  "conceptualCount": 1,
+  "difficultyCounts": {
+   "Medium": 15,
+   "Easy": 10
+  },
+  "scopeStatus": "Core"
+ },
+ {
+  "microtopicId": "PHY11-C09-M06",
+  "micro": "Flow through a varying cross-section",
+  "targetFamilies": [
+   {
+    "id": "PHY11-C09-M06-N01",
+    "prompt": "Find volume flow rate.",
+    "expression": "a*b/10",
+    "availableDistinctValues": 31,
+    "count": 8
+   },
+   {
+    "id": "PHY11-C09-M06-N02",
+    "prompt": "Find narrow-section speed.",
+    "expression": "b/5",
+    "availableDistinctValues": 8,
+    "count": 8
+   },
+   {
+    "id": "PHY11-C09-M06-N03",
+    "prompt": "Find volume passing a section in 30 s.",
+    "expression": "3*a*b",
+    "availableDistinctValues": 31,
+    "count": 8
+   }
+  ],
+  "conceptualCount": 1,
+  "difficultyCounts": {
+   "Easy": 9,
+   "Medium": 16
+  },
+  "scopeStatus": "Core"
+ },
+ {
+  "microtopicId": "PHY11-C09-M07",
+  "micro": "Circular pipe radius change",
+  "targetFamilies": [
+   {
+    "id": "PHY11-C09-M07-N01",
+    "prompt": "Find the speed in the narrow section.",
+    "expression": "b/10*a*a",
+    "availableDistinctValues": 44,
+    "count": 12
+   },
+   {
+    "id": "PHY11-C09-M07-N02",
+    "prompt": "Find ratio of dynamic pressures in narrow and wide sections.",
+    "expression": "a**4",
+    "availableDistinctValues": 6,
+    "count": 6
+   },
+   {
+    "id": "PHY11-C09-M07-N03",
+    "prompt": "Find ratio of cross-sectional areas narrow/wide.",
+    "expression": "1/a**2",
+    "availableDistinctValues": 6,
+    "count": 6
+   }
+  ],
+  "conceptualCount": 1,
+  "difficultyCounts": {
+   "Easy": 7,
+   "Medium": 12,
+   "Hard": 6
+  },
+  "scopeStatus": "Core"
+ },
+ {
+  "microtopicId": "PHY11-C09-M08",
+  "micro": "Horizontal pipe pressure change",
+  "targetFamilies": [
+   {
+    "id": "PHY11-C09-M08-N01",
+    "prompt": "Find the drop in static pressure from slow to fast section.",
+    "expression": "0.5*((a+b)**2-a*a)",
+    "availableDistinctValues": 36,
+    "count": 8
+   },
+   {
+    "id": "PHY11-C09-M08-N02",
+    "prompt": "Find the kinetic energy per unit volume at the fast section.",
+    "expression": "0.5*(a+b)**2",
+    "availableDistinctValues": 12,
+    "count": 8
+   },
+   {
+    "id": "PHY11-C09-M08-N03",
+    "prompt": "If slow-section gauge pressure is 150 kPa, find fast-section gauge pressure.",
+    "expression": "150-0.5*((a+b)**2-a*a)",
+    "availableDistinctValues": 36,
+    "count": 8
+   }
+  ],
+  "conceptualCount": 1,
+  "difficultyCounts": {
+   "Medium": 8,
+   "Easy": 9,
+   "Hard": 8
+  },
+  "scopeStatus": "Core"
+ },
+ {
+  "microtopicId": "PHY11-C09-M09",
+  "micro": "Efflux and liquid jet",
+  "targetFamilies": [
+   {
+    "id": "PHY11-C09-M09-N01",
+    "prompt": "Find exit speed.",
+    "expression": "a",
+    "availableDistinctValues": 9,
+    "count": 8
+   },
+   {
+    "id": "PHY11-C09-M09-N02",
+    "prompt": "Find volume flow rate.",
+    "expression": "a*b/10",
+    "availableDistinctValues": 34,
+    "count": 8
+   },
+   {
+    "id": "PHY11-C09-M09-N03",
+    "prompt": "Find initial flow rate of mass.",
+    "expression": "a*b/10",
+    "availableDistinctValues": 34,
+    "count": 8
+   }
+  ],
+  "conceptualCount": 1,
+  "difficultyCounts": {
+   "Medium": 16,
+   "Easy": 9
+  },
+  "scopeStatus": "Core"
+ },
+ {
+  "microtopicId": "PHY11-C09-M10",
+  "micro": "Pitot stagnation pressure",
+  "targetFamilies": [
+   {
+    "id": "PHY11-C09-M10-N01",
+    "prompt": "Find flow speed.",
+    "expression": "b",
+    "availableDistinctValues": 8,
+    "count": 8
+   },
+   {
+    "id": "PHY11-C09-M10-N02",
+    "prompt": "Find kinetic energy per unit volume.",
+    "expression": "a*b*b/4",
+    "availableDistinctValues": 58,
+    "count": 8
+   },
+   {
+    "id": "PHY11-C09-M10-N03",
+    "prompt": "If flow speed doubles at unchanged density, find stagnation excess pressure.",
+    "expression": "a*b*b",
+    "availableDistinctValues": 58,
+    "count": 8
+   }
+  ],
+  "conceptualCount": 1,
+  "difficultyCounts": {
+   "Easy": 9,
+   "Medium": 16
+  },
+  "scopeStatus": "Application of NEET unit; extension review pending"
+ },
+ {
+  "microtopicId": "PHY11-C09-M11",
+  "micro": "Parallel-layer viscosity",
+  "targetFamilies": [
+   {
+    "id": "PHY11-C09-M11-N01",
+    "prompt": "Find velocity gradient magnitude.",
+    "expression": "20/c",
+    "availableDistinctValues": 7,
+    "count": 7
+   },
+   {
+    "id": "PHY11-C09-M11-N02",
+    "prompt": "Find tangential viscous stress.",
+    "expression": "2*a/c",
+    "availableDistinctValues": 40,
+    "count": 9
+   },
+   {
+    "id": "PHY11-C09-M11-N03",
+    "prompt": "Find viscous force magnitude on the top plate.",
+    "expression": "0.02*a*b/c",
+    "availableDistinctValues": 125,
+    "count": 8
+   }
+  ],
+  "conceptualCount": 1,
+  "difficultyCounts": {
+   "Easy": 8,
+   "Medium": 9,
+   "Hard": 8
+  },
+  "scopeStatus": "Core"
+ },
+ {
+  "microtopicId": "PHY11-C09-M12",
+  "micro": "Stokes force scaling",
+  "targetFamilies": [
+   {
+    "id": "PHY11-C09-M12-N01",
+    "prompt": "Find the drag force magnitude.",
+    "expression": "6*pi*(a/10000)*(b/100)*(c/10)",
+    "availableDistinctValues": 75,
+    "count": 8
+   },
+   {
+    "id": "PHY11-C09-M12-N02",
+    "prompt": "Find drag force if speed triples at fixed radius.",
+    "expression": "18*pi*(a/10000)*(b/100)*(c/10)",
+    "availableDistinctValues": 75,
+    "count": 8
+   },
+   {
+    "id": "PHY11-C09-M12-N03",
+    "prompt": "Find power dissipated against drag at original speed.",
+    "expression": "6*pi*(a/10000)*(b/100)**2*(c/10)",
+    "availableDistinctValues": 158,
+    "count": 8
+   }
+  ],
+  "conceptualCount": 1,
+  "difficultyCounts": {
+   "Hard": 8,
+   "Medium": 16,
+   "Easy": 1
+  },
+  "scopeStatus": "Core"
+ },
+ {
+  "microtopicId": "PHY11-C09-M13",
+  "micro": "Terminal fall of small spheres",
+  "targetFamilies": [
+   {
+    "id": "PHY11-C09-M13-N01",
+    "prompt": "Find downward terminal speed.",
+    "expression": "2*(a/10000)**2*(b*100)*10/(9*c/10)",
+    "availableDistinctValues": 195,
+    "count": 8
+   },
+   {
+    "id": "PHY11-C09-M13-N02",
+    "prompt": "Find apparent downward weight before viscous drag is included.",
+    "expression": "4*pi*(a/10000)**3/3*b*100*10",
+    "availableDistinctValues": 49,
+    "count": 8
+   },
+   {
+    "id": "PHY11-C09-M13-N03",
+    "prompt": "Find terminal speed if viscosity doubles.",
+    "expression": "(a/10000)**2*(b*100)*10/(9*c/10)",
+    "availableDistinctValues": 195,
+    "count": 8
+   }
+  ],
+  "conceptualCount": 1,
+  "difficultyCounts": {
+   "Hard": 8,
+   "Medium": 16,
+   "Easy": 1
+  },
+  "scopeStatus": "Core"
+ },
+ {
+  "microtopicId": "PHY11-C09-M14",
+  "micro": "Reynolds number and critical speed",
+  "targetFamilies": [
+   {
+    "id": "PHY11-C09-M14-N01",
+    "prompt": "Find Reynolds number.",
+    "expression": "100*b*c/a",
+    "availableDistinctValues": 139,
+    "count": 8
+   },
+   {
+    "id": "PHY11-C09-M14-N02",
+    "prompt": "Using critical Re=2000, find the corresponding speed.",
+    "expression": "2*a/c",
+    "availableDistinctValues": 45,
+    "count": 8
+   },
+   {
+    "id": "PHY11-C09-M14-N03",
+    "prompt": "Find Re after viscosity is tripled at fixed speed and diameter.",
+    "expression": "100*b*c/(3*a)",
+    "availableDistinctValues": 139,
+    "count": 8
+   }
+  ],
+  "conceptualCount": 1,
+  "difficultyCounts": {
+   "Medium": 24,
+   "Easy": 1
+  },
+  "scopeStatus": "Core"
+ },
+ {
+  "microtopicId": "PHY11-C09-M15",
+  "micro": "Soap film force and work",
+  "targetFamilies": [
+   {
+    "id": "PHY11-C09-M15-N01",
+    "prompt": "Find force due to both film surfaces.",
+    "expression": "2*a*0.005*b/100",
+    "availableDistinctValues": 31,
+    "count": 8
+   },
+   {
+    "id": "PHY11-C09-M15-N02",
+    "prompt": "Find total increase of film surface area.",
+    "expression": "2*b*c",
+    "availableDistinctValues": 30,
+    "count": 8
+   },
+   {
+    "id": "PHY11-C09-M15-N03",
+    "prompt": "Find minimum work to increase the film area.",
+    "expression": "2*a*0.005*b*c/10000",
+    "availableDistinctValues": 84,
+    "count": 8
+   }
+  ],
+  "conceptualCount": 1,
+  "difficultyCounts": {
+   "Easy": 9,
+   "Medium": 16
+  },
+  "scopeStatus": "Core"
+ },
+ {
+  "microtopicId": "PHY11-C09-M16",
+  "micro": "Drop and soap-bubble comparison",
+  "targetFamilies": [
+   {
+    "id": "PHY11-C09-M16-N01",
+    "prompt": "Find excess pressure inside the drop.",
+    "expression": "20*a/b",
+    "availableDistinctValues": 45,
+    "count": 8
+   },
+   {
+    "id": "PHY11-C09-M16-N02",
+    "prompt": "Find excess pressure inside the soap bubble.",
+    "expression": "40*a/b",
+    "availableDistinctValues": 45,
+    "count": 8
+   },
+   {
+    "id": "PHY11-C09-M16-N03",
+    "prompt": "Find difference between the bubble and drop excess pressures.",
+    "expression": "20*a/b",
+    "availableDistinctValues": 45,
+    "count": 8
+   }
+  ],
+  "conceptualCount": 1,
+  "difficultyCounts": {
+   "Medium": 24,
+   "Easy": 1
+  },
+  "scopeStatus": "Core"
+ },
+ {
+  "microtopicId": "PHY11-C09-M17",
+  "micro": "Capillary rise and tube radius",
+  "targetFamilies": [
+   {
+    "id": "PHY11-C09-M17-N01",
+    "prompt": "Find capillary rise.",
+    "expression": "2*a/b",
+    "availableDistinctValues": 35,
+    "count": 8
+   },
+   {
+    "id": "PHY11-C09-M17-N02",
+    "prompt": "Find capillary rise if radius triples.",
+    "expression": "2*a/(3*b)",
+    "availableDistinctValues": 35,
+    "count": 8
+   },
+   {
+    "id": "PHY11-C09-M17-N03",
+    "prompt": "Find the rise if cosθ changes to 0.5 while other data stay fixed.",
+    "expression": "a/b",
+    "availableDistinctValues": 35,
+    "count": 8
+   }
+  ],
+  "conceptualCount": 1,
+  "difficultyCounts": {
+   "Medium": 24,
+   "Easy": 1
+  },
+  "scopeStatus": "Core"
+ },
+ {
+  "microtopicId": "PHY11-C09-M18",
+  "micro": "Coalescence of identical drops",
+  "targetFamilies": [
+   {
+    "id": "PHY11-C09-M18-N01",
+    "prompt": "Find radius of the new drop.",
+    "expression": "2*b",
+    "availableDistinctValues": 8,
+    "count": 8
+   },
+   {
+    "id": "PHY11-C09-M18-N02",
+    "prompt": "Find decrease in total surface area.",
+    "expression": "16*pi*(b/1000)**2",
+    "availableDistinctValues": 8,
+    "count": 8
+   },
+   {
+    "id": "PHY11-C09-M18-N03",
+    "prompt": "Find decrease in surface energy.",
+    "expression": "16*pi*(b/1000)**2*a*0.01",
+    "availableDistinctValues": 53,
+    "count": 8
+   }
+  ],
+  "conceptualCount": 1,
+  "difficultyCounts": {
+   "Hard": 8,
+   "Rank Booster": 8,
+   "Medium": 8,
+   "Easy": 1
+  },
+  "scopeStatus": "Core"
+ },
+ {
+  "microtopicId": "PHY11-C10-M01",
+  "micro": "Celsius, Fahrenheit and Kelvin",
+  "targetFamilies": [
+   {
+    "id": "PHY11-C10-M01-N01",
+    "prompt": "Convert the reading to kelvin using 273.15.",
+    "expression": "a*10+b+273.15",
+    "availableDistinctValues": 64,
+    "count": 8
+   },
+   {
+    "id": "PHY11-C10-M01-N02",
+    "prompt": "Convert the reading to Fahrenheit.",
+    "expression": "(a*10+b)*1.8+32",
+    "availableDistinctValues": 64,
+    "count": 8
+   },
+   {
+    "id": "PHY11-C10-M01-N03",
+    "prompt": "If the temperature rises by the same number of Celsius degrees as the original reading, find the corresponding Fahrenheit temperature interval.",
+    "expression": "(a*10+b)*1.8",
+    "availableDistinctValues": 64,
+    "count": 8
+   }
+  ],
+  "conceptualCount": 1,
+  "difficultyCounts": {
+   "Easy": 17,
+   "Medium": 8
+  },
+  "scopeStatus": "Core"
+ },
+ {
+  "microtopicId": "PHY11-C10-M02",
+  "micro": "Heated metal rod",
+  "targetFamilies": [
+   {
+    "id": "PHY11-C10-M02-N01",
+    "prompt": "Find increase in length.",
+    "expression": "a*b*c/100",
+    "availableDistinctValues": 84,
+    "count": 8
+   },
+   {
+    "id": "PHY11-C10-M02-N02",
+    "prompt": "Find linear strain.",
+    "expression": "b*c*1e-5",
+    "availableDistinctValues": 30,
+    "count": 8
+   },
+   {
+    "id": "PHY11-C10-M02-N03",
+    "prompt": "Express the increase in length in micrometres.",
+    "expression": "a*b*c*10",
+    "availableDistinctValues": 84,
+    "count": 8
+   }
+  ],
+  "conceptualCount": 1,
+  "difficultyCounts": {
+   "Medium": 16,
+   "Easy": 9
+  },
+  "scopeStatus": "Core"
+ },
+ {
+  "microtopicId": "PHY11-C10-M03",
+  "micro": "Isotropic solid volume and area expansion",
+  "targetFamilies": [
+   {
+    "id": "PHY11-C10-M03-N01",
+    "prompt": "Find fractional increase in the area of a face.",
+    "expression": "4*a*b*1e-5",
+    "availableDistinctValues": 30,
+    "count": 8
+   },
+   {
+    "id": "PHY11-C10-M03-N02",
+    "prompt": "Find fractional increase in volume.",
+    "expression": "6*a*b*1e-5",
+    "availableDistinctValues": 30,
+    "count": 8
+   },
+   {
+    "id": "PHY11-C10-M03-N03",
+    "prompt": "For initial volume 200 cm³, find volume increase.",
+    "expression": "200*6*a*b*1e-5",
+    "availableDistinctValues": 30,
+    "count": 8
+   }
+  ],
+  "conceptualCount": 1,
+  "difficultyCounts": {
+   "Medium": 24,
+   "Easy": 1
+  },
+  "scopeStatus": "Core"
+ },
+ {
+  "microtopicId": "PHY11-C10-M04",
+  "micro": "Thermal stress",
+  "targetFamilies": [
+   {
+    "id": "PHY11-C10-M04-N01",
+    "prompt": "Find magnitude of compressive stress.",
+    "expression": "a*20*1000*b*2e-6*c*10",
+    "availableDistinctValues": 84,
+    "count": 8
+   },
+   {
+    "id": "PHY11-C10-M04-N02",
+    "prompt": "If cross-sectional area is 5 mm², find the constraint force.",
+    "expression": "5*a*20*1000*b*2e-6*c*10",
+    "availableDistinctValues": 84,
+    "count": 8
+   },
+   {
+    "id": "PHY11-C10-M04-N03",
+    "prompt": "Find magnitude of the elastic strain that offsets free expansion.",
+    "expression": "b*2e-6*c*10",
+    "availableDistinctValues": 30,
+    "count": 8
+   }
+  ],
+  "conceptualCount": 1,
+  "difficultyCounts": {
+   "Medium": 16,
+   "Hard": 8,
+   "Easy": 1
+  },
+  "scopeStatus": "Application of NEET unit; extension review pending"
+ },
+ {
+  "microtopicId": "PHY11-C10-M05",
+  "micro": "Apparent expansion in a container",
+  "targetFamilies": [
+   {
+    "id": "PHY11-C10-M05-N01",
+    "prompt": "Find the first-order liquid volume increase.",
+    "expression": "a*c/10",
+    "availableDistinctValues": 30,
+    "count": 8
+   },
+   {
+    "id": "PHY11-C10-M05-N02",
+    "prompt": "Find the vessel capacity increase.",
+    "expression": "b*c/10",
+    "availableDistinctValues": 13,
+    "count": 8
+   },
+   {
+    "id": "PHY11-C10-M05-N03",
+    "prompt": "Find the overflow volume to first order.",
+    "expression": "(a-b)*c/10",
+    "availableDistinctValues": 34,
+    "count": 8
+   }
+  ],
+  "conceptualCount": 1,
+  "difficultyCounts": {
+   "Easy": 17,
+   "Medium": 8
+  },
+  "scopeStatus": "Application of NEET unit; extension review pending"
+ },
+ {
+  "microtopicId": "PHY11-C10-M06",
+  "micro": "Heating a single body",
+  "targetFamilies": [
+   {
+    "id": "PHY11-C10-M06-N01",
+    "prompt": "Find supplied heat.",
+    "expression": "a*b*c*50",
+    "availableDistinctValues": 84,
+    "count": 8
+   },
+   {
+    "id": "PHY11-C10-M06-N02",
+    "prompt": "Find heat capacity of specimen.",
+    "expression": "a*b*10",
+    "availableDistinctValues": 31,
+    "count": 8
+   },
+   {
+    "id": "PHY11-C10-M06-N03",
+    "prompt": "If a heater supplies 200 W without losses, find time for the stated rise.",
+    "expression": "a*b*c/4",
+    "availableDistinctValues": 84,
+    "count": 8
+   }
+  ],
+  "conceptualCount": 1,
+  "difficultyCounts": {
+   "Medium": 8,
+   "Easy": 17
+  },
+  "scopeStatus": "Core"
+ },
+ {
+  "microtopicId": "PHY11-C10-M07",
+  "micro": "Adiabatic mixing of water",
+  "targetFamilies": [
+   {
+    "id": "PHY11-C10-M07-N01",
+    "prompt": "Find final equilibrium temperature.",
+    "expression": "(a*(c*5+40)+b*20)/(a+b)",
+    "availableDistinctValues": 196,
+    "count": 8
+   },
+   {
+    "id": "PHY11-C10-M07-N02",
+    "prompt": "Find heat gained by the cooler water.",
+    "expression": "b*100*4.2*((a*(c*5+40)+b*20)/(a+b)-20)",
+    "availableDistinctValues": 170,
+    "count": 8
+   },
+   {
+    "id": "PHY11-C10-M07-N03",
+    "prompt": "Find heat capacity of the mixture.",
+    "expression": "(a+b)*420",
+    "availableDistinctValues": 15,
+    "count": 8
+   }
+  ],
+  "conceptualCount": 1,
+  "difficultyCounts": {
+   "Easy": 9,
+   "Medium": 8,
+   "Hard": 8
+  },
+  "scopeStatus": "Core"
+ },
+ {
+  "microtopicId": "PHY11-C10-M08",
+  "micro": "Metal calorimetry",
+  "targetFamilies": [
+   {
+    "id": "PHY11-C10-M08-N01",
+    "prompt": "Find equilibrium temperature.",
+    "expression": "(a*80+10*b*20)/(a+10*b)",
+    "availableDistinctValues": 45,
+    "count": 8
+   },
+   {
+    "id": "PHY11-C10-M08-N02",
+    "prompt": "Find the heat lost by the metal.",
+    "expression": "42*a*(80-(a*80+10*b*20)/(a+10*b))",
+    "availableDistinctValues": 62,
+    "count": 8
+   },
+   {
+    "id": "PHY11-C10-M08-N03",
+    "prompt": "Find the ratio of water heat capacity to metal heat capacity.",
+    "expression": "10*b/a",
+    "availableDistinctValues": 45,
+    "count": 8
+   }
+  ],
+  "conceptualCount": 1,
+  "difficultyCounts": {
+   "Easy": 9,
+   "Medium": 8,
+   "Hard": 8
+  },
+  "scopeStatus": "Core"
+ },
+ {
+  "microtopicId": "PHY11-C10-M09",
+  "micro": "Melting ice at zero Celsius",
+  "targetFamilies": [
+   {
+    "id": "PHY11-C10-M09-N01",
+    "prompt": "Find energy needed just to melt the ice.",
+    "expression": "a*10*334",
+    "availableDistinctValues": 8,
+    "count": 8
+   },
+   {
+    "id": "PHY11-C10-M09-N02",
+    "prompt": "Find total energy supplied.",
+    "expression": "a*10*(334+4.2*b*5)",
+    "availableDistinctValues": 64,
+    "count": 8
+   },
+   {
+    "id": "PHY11-C10-M09-N03",
+    "prompt": "Find fraction of the total energy spent on melting.",
+    "expression": "334/(334+4.2*b*5)",
+    "availableDistinctValues": 8,
+    "count": 8
+   }
+  ],
+  "conceptualCount": 1,
+  "difficultyCounts": {
+   "Easy": 9,
+   "Hard": 8,
+   "Medium": 8
+  },
+  "scopeStatus": "Core"
+ },
+ {
+  "microtopicId": "PHY11-C10-M10",
+  "micro": "Vaporisation energy",
+  "targetFamilies": [
+   {
+    "id": "PHY11-C10-M10-N01",
+    "prompt": "Find heat to reach boiling point.",
+    "expression": "a*10*4.2*b*5",
+    "availableDistinctValues": 31,
+    "count": 8
+   },
+   {
+    "id": "PHY11-C10-M10-N02",
+    "prompt": "Find heat needed only for vaporisation.",
+    "expression": "a*10*2260",
+    "availableDistinctValues": 8,
+    "count": 8
+   },
+   {
+    "id": "PHY11-C10-M10-N03",
+    "prompt": "Find total heat supplied.",
+    "expression": "a*10*(2260+4.2*b*5)",
+    "availableDistinctValues": 64,
+    "count": 8
+   }
+  ],
+  "conceptualCount": 1,
+  "difficultyCounts": {
+   "Medium": 8,
+   "Easy": 17
+  },
+  "scopeStatus": "Core"
+ },
+ {
+  "microtopicId": "PHY11-C10-M11",
+  "micro": "Steady heat current through a slab",
+  "targetFamilies": [
+   {
+    "id": "PHY11-C10-M11-N01",
+    "prompt": "Find heat transfer rate.",
+    "expression": "a*b*400/c",
+    "availableDistinctValues": 125,
+    "count": 8
+   },
+   {
+    "id": "PHY11-C10-M11-N02",
+    "prompt": "Find thermal resistance.",
+    "expression": "c/(10*a*b)",
+    "availableDistinctValues": 125,
+    "count": 8
+   },
+   {
+    "id": "PHY11-C10-M11-N03",
+    "prompt": "Find heat energy transferred in 30 s.",
+    "expression": "12000*a*b/c",
+    "availableDistinctValues": 125,
+    "count": 8
+   }
+  ],
+  "conceptualCount": 1,
+  "difficultyCounts": {
+   "Medium": 24,
+   "Easy": 1
+  },
+  "scopeStatus": "Core"
+ },
+ {
+  "microtopicId": "PHY11-C10-M12",
+  "micro": "Composite slab thermal resistance",
+  "targetFamilies": [
+   {
+    "id": "PHY11-C10-M12-N01",
+    "prompt": "Find steady heat current.",
+    "expression": "(40+c*5)*10/(a+b)",
+    "availableDistinctValues": 88,
+    "count": 8
+   },
+   {
+    "id": "PHY11-C10-M12-N02",
+    "prompt": "Find interface temperature.",
+    "expression": "20+(40+c*5)*b/(a+b)",
+    "availableDistinctValues": 224,
+    "count": 8
+   },
+   {
+    "id": "PHY11-C10-M12-N03",
+    "prompt": "Find temperature drop across first slab.",
+    "expression": "(40+c*5)*a/(a+b)",
+    "availableDistinctValues": 224,
+    "count": 8
+   }
+  ],
+  "conceptualCount": 1,
+  "difficultyCounts": {
+   "Easy": 1,
+   "Medium": 16,
+   "Hard": 8
+  },
+  "scopeStatus": "Core"
+ },
+ {
+  "microtopicId": "PHY11-C10-M13",
+  "micro": "Blackbody net radiative exchange",
+  "targetFamilies": [
+   {
+    "id": "PHY11-C10-M13-N01",
+    "prompt": "Find emitted power.",
+    "expression": "5.67e-8*b/100*(a*100+300)**4",
+    "availableDistinctValues": 35,
+    "count": 10
+   },
+   {
+    "id": "PHY11-C10-M13-N02",
+    "prompt": "Find net outward radiative power.",
+    "expression": "5.67e-8*b/100*((a*100+300)**4-300**4)",
+    "availableDistinctValues": 35,
+    "count": 9
+   },
+   {
+    "id": "PHY11-C10-M13-N03",
+    "prompt": "Find emitted power relative to a surface of the same area at 300 K.",
+    "expression": "((a*100+300)/300)**4",
+    "availableDistinctValues": 5,
+    "count": 5
+   }
+  ],
+  "conceptualCount": 1,
+  "difficultyCounts": {
+   "Medium": 15,
+   "Hard": 9,
+   "Easy": 1
+  },
+  "scopeStatus": "Core"
+ },
+ {
+  "microtopicId": "PHY11-C10-M14",
+  "micro": "Wien displacement",
+  "targetFamilies": [
+   {
+    "id": "PHY11-C10-M14-N01",
+    "prompt": "Find peak wavelength of the first body.",
+    "expression": "2900/(a*500+1000)",
+    "availableDistinctValues": 8,
+    "count": 8
+   },
+   {
+    "id": "PHY11-C10-M14-N02",
+    "prompt": "Find peak wavelength of the second.",
+    "expression": "2900/((a*500+1000)*b)",
+    "availableDistinctValues": 38,
+    "count": 9
+   },
+   {
+    "id": "PHY11-C10-M14-N03",
+    "prompt": "Find emitted power per area ratio second/first.",
+    "expression": "b**4",
+    "availableDistinctValues": 7,
+    "count": 7
+   }
+  ],
+  "conceptualCount": 1,
+  "difficultyCounts": {
+   "Medium": 24,
+   "Easy": 1
+  },
+  "scopeStatus": "Application of NEET unit; extension review pending"
+ },
+ {
+  "microtopicId": "PHY11-C11-M01",
+  "micro": "Heat supplied and work by gas",
+  "targetFamilies": [
+   {
+    "id": "PHY11-C11-M01-N01",
+    "prompt": "Find internal energy change.",
+    "expression": "a*100",
+    "availableDistinctValues": 8,
+    "count": 8
+   },
+   {
+    "id": "PHY11-C11-M01-N02",
+    "prompt": "Find work fraction of supplied heat.",
+    "expression": "b*20/(a*100+b*20)",
+    "availableDistinctValues": 40,
+    "count": 8
+   },
+   {
+    "id": "PHY11-C11-M01-N03",
+    "prompt": "If the same gas instead does no work while receiving the same heat, find ΔU.",
+    "expression": "a*100+b*20",
+    "availableDistinctValues": 42,
+    "count": 8
+   }
+  ],
+  "conceptualCount": 1,
+  "difficultyCounts": {
+   "Easy": 9,
+   "Medium": 16
+  },
+  "scopeStatus": "Core"
+ },
+ {
+  "microtopicId": "PHY11-C11-M02",
+  "micro": "Work on a gas and heat rejection",
+  "targetFamilies": [
+   {
+    "id": "PHY11-C11-M02-N01",
+    "prompt": "Find the internal energy change.",
+    "expression": "a*100-b*20",
+    "availableDistinctValues": 42,
+    "count": 9
+   },
+   {
+    "id": "PHY11-C11-M02-N02",
+    "prompt": "Find the signed heat Q entering the gas.",
+    "expression": "-b*20",
+    "availableDistinctValues": 7,
+    "count": 7
+   },
+   {
+    "id": "PHY11-C11-M02-N03",
+    "prompt": "Find signed work W done by the gas.",
+    "expression": "-a*100",
+    "availableDistinctValues": 8,
+    "count": 8
+   }
+  ],
+  "conceptualCount": 1,
+  "difficultyCounts": {
+   "Medium": 9,
+   "Easy": 16
+  },
+  "scopeStatus": "Core"
+ },
+ {
+  "microtopicId": "PHY11-C11-M03",
+  "micro": "Energy balance over a cycle",
+  "targetFamilies": [
+   {
+    "id": "PHY11-C11-M03-N01",
+    "prompt": "Find net work output per cycle.",
+    "expression": "a*100",
+    "availableDistinctValues": 8,
+    "count": 8
+   },
+   {
+    "id": "PHY11-C11-M03-N02",
+    "prompt": "Find thermal efficiency.",
+    "expression": "a*100/(a*100+b*50)*100",
+    "availableDistinctValues": 40,
+    "count": 8
+   },
+   {
+    "id": "PHY11-C11-M03-N03",
+    "prompt": "If it executes 12 cycles per second, find average work output rate.",
+    "expression": "1200*a",
+    "availableDistinctValues": 8,
+    "count": 8
+   }
+  ],
+  "conceptualCount": 1,
+  "difficultyCounts": {
+   "Easy": 9,
+   "Medium": 16
+  },
+  "scopeStatus": "Core"
+ },
+ {
+  "microtopicId": "PHY11-C11-M04",
+  "micro": "Internal energy of a monatomic gas",
+  "targetFamilies": [
+   {
+    "id": "PHY11-C11-M04-N01",
+    "prompt": "Find internal energy.",
+    "expression": "1.5*a/2*8.314*(b*30+200)",
+    "availableDistinctValues": 64,
+    "count": 8
+   },
+   {
+    "id": "PHY11-C11-M04-N02",
+    "prompt": "Find increase in U for a temperature rise of 40 K.",
+    "expression": "1.5*a/2*8.314*40",
+    "availableDistinctValues": 8,
+    "count": 8
+   },
+   {
+    "id": "PHY11-C11-M04-N03",
+    "prompt": "Find total heat capacity at constant volume.",
+    "expression": "1.5*a/2*8.314",
+    "availableDistinctValues": 8,
+    "count": 8
+   }
+  ],
+  "conceptualCount": 1,
+  "difficultyCounts": {
+   "Medium": 16,
+   "Easy": 9
+  },
+  "scopeStatus": "Core"
+ },
+ {
+  "microtopicId": "PHY11-C11-M05",
+  "micro": "Constant-volume heating",
+  "targetFamilies": [
+   {
+    "id": "PHY11-C11-M05-N01",
+    "prompt": "Find heat added.",
+    "expression": "1.5*a/2*8.314*b*10",
+    "availableDistinctValues": 30,
+    "count": 8
+   },
+   {
+    "id": "PHY11-C11-M05-N02",
+    "prompt": "Find ratio of final to initial pressure.",
+    "expression": "(300+b*10)/300",
+    "availableDistinctValues": 8,
+    "count": 8
+   },
+   {
+    "id": "PHY11-C11-M05-N03",
+    "prompt": "Find internal energy increase.",
+    "expression": "1.5*a/2*8.314*b*10",
+    "availableDistinctValues": 30,
+    "count": 8
+   }
+  ],
+  "conceptualCount": 1,
+  "difficultyCounts": {
+   "Medium": 16,
+   "Easy": 9
+  },
+  "scopeStatus": "Core"
+ },
+ {
+  "microtopicId": "PHY11-C11-M06",
+  "micro": "Constant-pressure expansion",
+  "targetFamilies": [
+   {
+    "id": "PHY11-C11-M06-N01",
+    "prompt": "Find work done by the gas.",
+    "expression": "a/2*8.314*b*10",
+    "availableDistinctValues": 31,
+    "count": 8
+   },
+   {
+    "id": "PHY11-C11-M06-N02",
+    "prompt": "Find heat supplied.",
+    "expression": "2.5*a/2*8.314*b*10",
+    "availableDistinctValues": 32,
+    "count": 8
+   },
+   {
+    "id": "PHY11-C11-M06-N03",
+    "prompt": "Find internal energy change.",
+    "expression": "1.5*a/2*8.314*b*10",
+    "availableDistinctValues": 31,
+    "count": 8
+   }
+  ],
+  "conceptualCount": 1,
+  "difficultyCounts": {
+   "Medium": 24,
+   "Easy": 1
+  },
+  "scopeStatus": "Core"
+ },
+ {
+  "microtopicId": "PHY11-C11-M07",
+  "micro": "Isothermal ideal gas expansion",
+  "targetFamilies": [
+   {
+    "id": "PHY11-C11-M07-N01",
+    "prompt": "Find work by the gas.",
+    "expression": "a/2*8.314*300*log(b)",
+    "availableDistinctValues": 49,
+    "count": 9
+   },
+   {
+    "id": "PHY11-C11-M07-N02",
+    "prompt": "Find ratio of final to initial pressure.",
+    "expression": "1/b",
+    "availableDistinctValues": 7,
+    "count": 7
+   },
+   {
+    "id": "PHY11-C11-M07-N03",
+    "prompt": "Find heat absorbed.",
+    "expression": "a/2*8.314*300*log(b)",
+    "availableDistinctValues": 49,
+    "count": 8
+   }
+  ],
+  "conceptualCount": 1,
+  "difficultyCounts": {
+   "Hard": 9,
+   "Medium": 8,
+   "Easy": 8
+  },
+  "scopeStatus": "Core"
+ },
+ {
+  "microtopicId": "PHY11-C11-M08",
+  "micro": "Compression pressure ratio",
+  "targetFamilies": [
+   {
+    "id": "PHY11-C11-M08-N01",
+    "prompt": "Find final pressure.",
+    "expression": "a*10*b",
+    "availableDistinctValues": 30,
+    "count": 8
+   },
+   {
+    "id": "PHY11-C11-M08-N02",
+    "prompt": "Find work done on the gas.",
+    "expression": "a*20*log(b)",
+    "availableDistinctValues": 49,
+    "count": 8
+   },
+   {
+    "id": "PHY11-C11-M08-N03",
+    "prompt": "Find heat rejected (magnitude).",
+    "expression": "a*20*log(b)",
+    "availableDistinctValues": 49,
+    "count": 8
+   }
+  ],
+  "conceptualCount": 1,
+  "difficultyCounts": {
+   "Easy": 9,
+   "Hard": 8,
+   "Medium": 8
+  },
+  "scopeStatus": "Core"
+ },
+ {
+  "microtopicId": "PHY11-C11-M09",
+  "micro": "Adiabatic expansion ratios",
+  "targetFamilies": [
+   {
+    "id": "PHY11-C11-M09-N01",
+    "prompt": "Find final pressure.",
+    "expression": "a*100/b**(5/3)",
+    "availableDistinctValues": 28,
+    "count": 16
+   },
+   {
+    "id": "PHY11-C11-M09-N02",
+    "prompt": "Find final temperature.",
+    "expression": "450/b**(2/3)",
+    "availableDistinctValues": 4,
+    "count": 4
+   },
+   {
+    "id": "PHY11-C11-M09-N03",
+    "prompt": "Find fraction of original absolute temperature lost.",
+    "expression": "1-1/b**(2/3)",
+    "availableDistinctValues": 4,
+    "count": 4
+   }
+  ],
+  "conceptualCount": 1,
+  "difficultyCounts": {
+   "Hard": 24,
+   "Easy": 1
+  },
+  "scopeStatus": "Core"
+ },
+ {
+  "microtopicId": "PHY11-C11-M10",
+  "micro": "Adiabatic compression temperature and work",
+  "targetFamilies": [
+   {
+    "id": "PHY11-C11-M10-N01",
+    "prompt": "Find final absolute temperature.",
+    "expression": "300*b**(2/3)",
+    "availableDistinctValues": 4,
+    "count": 4
+   },
+   {
+    "id": "PHY11-C11-M10-N02",
+    "prompt": "Find work done on the gas.",
+    "expression": "1.5*a/2*8.314*300*(b**(2/3)-1)",
+    "availableDistinctValues": 24,
+    "count": 16
+   },
+   {
+    "id": "PHY11-C11-M10-N03",
+    "prompt": "Find final-to-initial pressure ratio.",
+    "expression": "b**(5/3)",
+    "availableDistinctValues": 4,
+    "count": 4
+   }
+  ],
+  "conceptualCount": 1,
+  "difficultyCounts": {
+   "Hard": 8,
+   "Rank Booster": 16,
+   "Easy": 1
+  },
+  "scopeStatus": "Core"
+ },
+ {
+  "microtopicId": "PHY11-C11-M11",
+  "micro": "Isobaric work from a graph",
+  "targetFamilies": [
+   {
+    "id": "PHY11-C11-M11-N01",
+    "prompt": "Find the work done by the gas.",
+    "expression": "a*10*b",
+    "availableDistinctValues": 31,
+    "count": 8
+   },
+   {
+    "id": "PHY11-C11-M11-N02",
+    "prompt": "Find the final-to-initial absolute-temperature ratio.",
+    "expression": "(b+2)/2",
+    "availableDistinctValues": 8,
+    "count": 8
+   },
+   {
+    "id": "PHY11-C11-M11-N03",
+    "prompt": "If the gas is monatomic, find ΔU for this path.",
+    "expression": "1.5*a*10*b",
+    "availableDistinctValues": 31,
+    "count": 8
+   }
+  ],
+  "conceptualCount": 1,
+  "difficultyCounts": {
+   "Hard": 8,
+   "Easy": 9,
+   "Medium": 8
+  },
+  "scopeStatus": "Core"
+ },
+ {
+  "microtopicId": "PHY11-C11-M12",
+  "micro": "Linear expansion path",
+  "targetFamilies": [
+   {
+    "id": "PHY11-C11-M12-N01",
+    "prompt": "Find boundary work.",
+    "expression": "(a*10+(a+4)*10)/2*b",
+    "availableDistinctValues": 41,
+    "count": 8
+   },
+   {
+    "id": "PHY11-C11-M12-N02",
+    "prompt": "For a monatomic ideal gas, find internal energy change.",
+    "expression": "1.5*((a+4)*10*(b+2)-a*10*2)",
+    "availableDistinctValues": 48,
+    "count": 8
+   },
+   {
+    "id": "PHY11-C11-M12-N03",
+    "prompt": "Find heat supplied to a monatomic ideal gas along this path.",
+    "expression": "1.5*((a+4)*10*(b+2)-a*10*2)+(a*10+(a+4)*10)/2*b",
+    "availableDistinctValues": 64,
+    "count": 8
+   }
+  ],
+  "conceptualCount": 1,
+  "difficultyCounts": {
+   "Hard": 8,
+   "Medium": 8,
+   "Rank Booster": 8,
+   "Easy": 1
+  },
+  "scopeStatus": "Core"
+ },
+ {
+  "microtopicId": "PHY11-C11-M13",
+  "micro": "Rectangular cycle and net work",
+  "targetFamilies": [
+   {
+    "id": "PHY11-C11-M13-N01",
+    "prompt": "Find net work done by the gas.",
+    "expression": "a*10*b",
+    "availableDistinctValues": 31,
+    "count": 8
+   },
+   {
+    "id": "PHY11-C11-M13-N02",
+    "prompt": "Find work on the top horizontal expansion.",
+    "expression": "(a+2)*10*b",
+    "availableDistinctValues": 41,
+    "count": 8
+   },
+   {
+    "id": "PHY11-C11-M13-N03",
+    "prompt": "Find magnitude of work done on gas during bottom compression.",
+    "expression": "20*b",
+    "availableDistinctValues": 8,
+    "count": 8
+   }
+  ],
+  "conceptualCount": 1,
+  "difficultyCounts": {
+   "Medium": 8,
+   "Easy": 17
+  },
+  "scopeStatus": "Core"
+ },
+ {
+  "microtopicId": "PHY11-C11-M14",
+  "micro": "Free expansion into vacuum",
+  "targetFamilies": [
+   {
+    "id": "PHY11-C11-M14-N01",
+    "prompt": "Find final equilibrium pressure.",
+    "expression": "a*20/b",
+    "availableDistinctValues": 45,
+    "count": 8
+   },
+   {
+    "id": "PHY11-C11-M14-N02",
+    "prompt": "Find final equilibrium volume.",
+    "expression": "2*b",
+    "availableDistinctValues": 8,
+    "count": 8
+   },
+   {
+    "id": "PHY11-C11-M14-N03",
+    "prompt": "Find initial pV product.",
+    "expression": "a*40",
+    "availableDistinctValues": 8,
+    "count": 8
+   }
+  ],
+  "conceptualCount": 1,
+  "difficultyCounts": {
+   "Easy": 17,
+   "Hard": 8
+  },
+  "scopeStatus": "Core"
+ },
+ {
+  "microtopicId": "PHY11-C11-M15",
+  "micro": "Thermometer calibration",
+  "targetFamilies": [
+   {
+    "id": "PHY11-C11-M15-N01",
+    "prompt": "Find temperature at reading {a*10+b*c*10} units.",
+    "expression": "c*10",
+    "availableDistinctValues": 8,
+    "count": 8
+   },
+   {
+    "id": "PHY11-C11-M15-N02",
+    "prompt": "Find reading at 60 °C.",
+    "expression": "a*10+b*60",
+    "availableDistinctValues": 44,
+    "count": 9
+   },
+   {
+    "id": "PHY11-C11-M15-N03",
+    "prompt": "Find change in reading for a rise of 15 °C.",
+    "expression": "15*b",
+    "availableDistinctValues": 7,
+    "count": 7
+   }
+  ],
+  "conceptualCount": 1,
+  "difficultyCounts": {
+   "Medium": 16,
+   "Easy": 9
+  },
+  "scopeStatus": "Core"
+ },
+ {
+  "microtopicId": "PHY11-C11-M16",
+  "micro": "Heat transfer between reservoirs",
+  "targetFamilies": [
+   {
+    "id": "PHY11-C11-M16-N01",
+    "prompt": "Find entropy increase of the cold reservoir.",
+    "expression": "a*100/300",
+    "availableDistinctValues": 8,
+    "count": 8
+   },
+   {
+    "id": "PHY11-C11-M16-N02",
+    "prompt": "Find entropy decrease magnitude of the hot reservoir.",
+    "expression": "a*100/(300+b*50)",
+    "availableDistinctValues": 41,
+    "count": 8
+   },
+   {
+    "id": "PHY11-C11-M16-N03",
+    "prompt": "Find net entropy change of the two reservoirs.",
+    "expression": "a*100*(1/300-1/(300+b*50))",
+    "availableDistinctValues": 41,
+    "count": 8
+   }
+  ],
+  "conceptualCount": 1,
+  "difficultyCounts": {
+   "Medium": 17,
+   "Hard": 8
+  },
+  "scopeStatus": "Supplementary: quantitative entropy, second-law extension"
+ },
+ {
+  "microtopicId": "PHY11-C11-M17",
+  "micro": "Reversible engine efficiency",
+  "targetFamilies": [
+   {
+    "id": "PHY11-C11-M17-N01",
+    "prompt": "Find efficiency.",
+    "expression": "100*(1-300/(400+b*50))",
+    "availableDistinctValues": 6,
+    "count": 6
+   },
+   {
+    "id": "PHY11-C11-M17-N02",
+    "prompt": "Find work output per cycle.",
+    "expression": "a*100*(1-300/(400+b*50))",
+    "availableDistinctValues": 42,
+    "count": 9
+   },
+   {
+    "id": "PHY11-C11-M17-N03",
+    "prompt": "Find heat rejected per cycle.",
+    "expression": "a*100*300/(400+b*50)",
+    "availableDistinctValues": 42,
+    "count": 9
+   }
+  ],
+  "conceptualCount": 1,
+  "difficultyCounts": {
+   "Medium": 25
+  },
+  "scopeStatus": "Supplementary: Carnot cycle not separately named in NEET 2026 Unit 8"
+ },
+ {
+  "microtopicId": "PHY11-C11-M18",
+  "micro": "Feasible cyclic heat-engine balances",
+  "targetFamilies": [
+   {
+    "id": "PHY11-C11-M18-N01",
+    "prompt": "Find the proposed work output by energy balance.",
+    "expression": "a*200",
+    "availableDistinctValues": 8,
+    "count": 8
+   },
+   {
+    "id": "PHY11-C11-M18-N02",
+    "prompt": "Find proposed efficiency.",
+    "expression": "100*a*200/(a*200+b*100)",
+    "availableDistinctValues": 45,
+    "count": 8
+   },
+   {
+    "id": "PHY11-C11-M18-N03",
+    "prompt": "Find maximum work compatible with a reversible engine between these reservoirs for the stated input heat.",
+    "expression": "0.5*(a*200+b*100)",
+    "availableDistinctValues": 22,
+    "count": 8
+   }
+  ],
+  "conceptualCount": 1,
+  "difficultyCounts": {
+   "Easy": 8,
+   "Medium": 9,
+   "Hard": 8
+  },
+  "scopeStatus": "Supplementary: Carnot bound as second-law application"
+ },
+ {
+  "microtopicId": "PHY11-C12-M01",
+  "micro": "Ideal gas amount and molecule count",
+  "targetFamilies": [
+   {
+    "id": "PHY11-C12-M01-N01",
+    "prompt": "Find the amount of gas.",
+    "expression": "20*a*b/(8.314*300)",
+    "availableDistinctValues": 31,
+    "count": 8
+   },
+   {
+    "id": "PHY11-C12-M01-N02",
+    "prompt": "Find molecule number.",
+    "expression": "20*a*b/(8.314*300)*6.022e23",
+    "availableDistinctValues": 31,
+    "count": 8
+   },
+   {
+    "id": "PHY11-C12-M01-N03",
+    "prompt": "Find pV product.",
+    "expression": "20*a*b",
+    "availableDistinctValues": 31,
+    "count": 8
+   }
+  ],
+  "conceptualCount": 1,
+  "difficultyCounts": {
+   "Medium": 16,
+   "Easy": 9
+  },
+  "scopeStatus": "Core"
+ },
+ {
+  "microtopicId": "PHY11-C12-M02",
+  "micro": "Boyle and Charles combined",
+  "targetFamilies": [
+   {
+    "id": "PHY11-C12-M02-N01",
+    "prompt": "Find final pressure.",
+    "expression": "a*10*(b*30+300)*4/(300*(b+5))",
+    "availableDistinctValues": 63,
+    "count": 8
+   },
+   {
+    "id": "PHY11-C12-M02-N02",
+    "prompt": "Find final-to-initial number density ratio.",
+    "expression": "4/(b+5)",
+    "availableDistinctValues": 8,
+    "count": 8
+   },
+   {
+    "id": "PHY11-C12-M02-N03",
+    "prompt": "At the new temperature, find pressure if the volume instead remained 4 L.",
+    "expression": "a*10*(b*30+300)/300",
+    "availableDistinctValues": 53,
+    "count": 8
+   }
+  ],
+  "conceptualCount": 1,
+  "difficultyCounts": {
+   "Easy": 9,
+   "Medium": 16
+  },
+  "scopeStatus": "Core"
+ },
+ {
+  "microtopicId": "PHY11-C12-M03",
+  "micro": "Gas density and molar mass",
+  "targetFamilies": [
+   {
+    "id": "PHY11-C12-M03-N01",
+    "prompt": "Find its density.",
+    "expression": "b*20*a*4/(8.314*300)",
+    "availableDistinctValues": 31,
+    "count": 8
+   },
+   {
+    "id": "PHY11-C12-M03-N02",
+    "prompt": "Find density at twice pressure and same temperature.",
+    "expression": "2*b*20*a*4/(8.314*300)",
+    "availableDistinctValues": 31,
+    "count": 8
+   },
+   {
+    "id": "PHY11-C12-M03-N03",
+    "prompt": "Find molar volume at the stated pressure and temperature.",
+    "expression": "8.314*300/(b*20)",
+    "availableDistinctValues": 8,
+    "count": 8
+   }
+  ],
+  "conceptualCount": 1,
+  "difficultyCounts": {
+   "Medium": 24,
+   "Easy": 1
+  },
+  "scopeStatus": "Core"
+ },
+ {
+  "microtopicId": "PHY11-C12-M04",
+  "micro": "Microscopic pressure and kinetic energy",
+  "targetFamilies": [
+   {
+    "id": "PHY11-C12-M04-N01",
+    "prompt": "Find gas pressure.",
+    "expression": "(a/2)*(b*100)**2/3",
+    "availableDistinctValues": 58,
+    "count": 8
+   },
+   {
+    "id": "PHY11-C12-M04-N02",
+    "prompt": "Find translational kinetic energy per unit volume.",
+    "expression": "0.5*(a/2)*(b*100)**2",
+    "availableDistinctValues": 58,
+    "count": 8
+   },
+   {
+    "id": "PHY11-C12-M04-N03",
+    "prompt": "If rms speed increases by a factor 1.5 at fixed mass density, find new pressure.",
+    "expression": "2.25*(a/2)*(b*100)**2/3",
+    "availableDistinctValues": 58,
+    "count": 8
+   }
+  ],
+  "conceptualCount": 1,
+  "difficultyCounts": {
+   "Easy": 1,
+   "Medium": 24
+  },
+  "scopeStatus": "Core"
+ },
+ {
+  "microtopicId": "PHY11-C12-M05",
+  "micro": "RMS speed from molar mass and temperature",
+  "targetFamilies": [
+   {
+    "id": "PHY11-C12-M05-N01",
+    "prompt": "Find rms molecular speed.",
+    "expression": "sqrt(3*8.314*(b*50+200)/(a*0.004))",
+    "availableDistinctValues": 52,
+    "count": 8
+   },
+   {
+    "id": "PHY11-C12-M05-N02",
+    "prompt": "Find its rms speed if temperature quadruples.",
+    "expression": "2*sqrt(3*8.314*(b*50+200)/(a*0.004))",
+    "availableDistinctValues": 52,
+    "count": 8
+   },
+   {
+    "id": "PHY11-C12-M05-N03",
+    "prompt": "Find rms speed of another gas with 4 times this molar mass at original temperature.",
+    "expression": "0.5*sqrt(3*8.314*(b*50+200)/(a*0.004))",
+    "availableDistinctValues": 52,
+    "count": 8
+   }
+  ],
+  "conceptualCount": 1,
+  "difficultyCounts": {
+   "Medium": 24,
+   "Easy": 1
+  },
+  "scopeStatus": "Core"
+ },
+ {
+  "microtopicId": "PHY11-C12-M06",
+  "micro": "Mean molecular kinetic energy",
+  "targetFamilies": [
+   {
+    "id": "PHY11-C12-M06-N01",
+    "prompt": "Find mean translational kinetic energy per molecule.",
+    "expression": "1.5*1.38e-23*(a*50+200)",
+    "availableDistinctValues": 8,
+    "count": 8
+   },
+   {
+    "id": "PHY11-C12-M06-N02",
+    "prompt": "Find total translational kinetic energy.",
+    "expression": "1.5*b*8.314*(a*50+200)",
+    "availableDistinctValues": 48,
+    "count": 8
+   },
+   {
+    "id": "PHY11-C12-M06-N03",
+    "prompt": "Find total translational energy increase if the gas is heated by 100 K.",
+    "expression": "1.5*b*8.314*100",
+    "availableDistinctValues": 8,
+    "count": 8
+   }
+  ],
+  "conceptualCount": 1,
+  "difficultyCounts": {
+   "Medium": 24,
+   "Easy": 1
+  },
+  "scopeStatus": "Core"
+ },
+ {
+  "microtopicId": "PHY11-C12-M07",
+  "micro": "Internal energy for active degrees of freedom",
+  "targetFamilies": [
+   {
+    "id": "PHY11-C12-M07-N01",
+    "prompt": "Find internal energy.",
+    "expression": "2.5*a/2*8.314*(b*50+200)",
+    "availableDistinctValues": 48,
+    "count": 8
+   },
+   {
+    "id": "PHY11-C12-M07-N02",
+    "prompt": "Find translational kinetic energy.",
+    "expression": "1.5*a/2*8.314*(b*50+200)",
+    "availableDistinctValues": 48,
+    "count": 8
+   },
+   {
+    "id": "PHY11-C12-M07-N03",
+    "prompt": "Find total energy in the two active rotational quadratic modes.",
+    "expression": "a/2*8.314*(b*50+200)",
+    "availableDistinctValues": 48,
+    "count": 8
+   }
+  ],
+  "conceptualCount": 1,
+  "difficultyCounts": {
+   "Medium": 24,
+   "Easy": 1
+  },
+  "scopeStatus": "Core"
+ },
+ {
+  "microtopicId": "PHY11-C12-M08",
+  "micro": "Heat capacities and gamma",
+  "targetFamilies": [
+   {
+    "id": "PHY11-C12-M08-N01",
+    "prompt": "Find molar constant-volume heat capacity.",
+    "expression": "(a+1)*8.314/2",
+    "availableDistinctValues": 5,
+    "count": 5
+   },
+   {
+    "id": "PHY11-C12-M08-N02",
+    "prompt": "Find molar constant-pressure heat capacity.",
+    "expression": "(a+3)*8.314/2",
+    "availableDistinctValues": 5,
+    "count": 5
+   },
+   {
+    "id": "PHY11-C12-M08-N03",
+    "prompt": "Find total heat capacity at constant volume.",
+    "expression": "b/2*(a+1)*8.314/2",
+    "availableDistinctValues": 27,
+    "count": 14
+   }
+  ],
+  "conceptualCount": 1,
+  "difficultyCounts": {
+   "Medium": 19,
+   "Easy": 6
+  },
+  "scopeStatus": "Core"
+ },
+ {
+  "microtopicId": "PHY11-C12-M09",
+  "micro": "Monatomic–diatomic mixture",
+  "targetFamilies": [
+   {
+    "id": "PHY11-C12-M09-N01",
+    "prompt": "Find total heat capacity at constant volume.",
+    "expression": "(1.5*a+2.5*b)*8.314",
+    "availableDistinctValues": 49,
+    "count": 8
+   },
+   {
+    "id": "PHY11-C12-M09-N02",
+    "prompt": "Find effective ratio γ for the mixture.",
+    "expression": "(2.5*a+3.5*b)/(1.5*a+2.5*b)",
+    "availableDistinctValues": 45,
+    "count": 8
+   },
+   {
+    "id": "PHY11-C12-M09-N03",
+    "prompt": "Find total heat needed for a 20 K rise at fixed volume.",
+    "expression": "20*(1.5*a+2.5*b)*8.314",
+    "availableDistinctValues": 49,
+    "count": 8
+   }
+  ],
+  "conceptualCount": 1,
+  "difficultyCounts": {
+   "Medium": 8,
+   "Hard": 16,
+   "Easy": 1
+  },
+  "scopeStatus": "Core"
+ },
+ {
+  "microtopicId": "PHY11-C12-M10",
+  "micro": "Mean free path from number density",
+  "targetFamilies": [
+   {
+    "id": "PHY11-C12-M10-N01",
+    "prompt": "Find mean free path.",
+    "expression": "1/(sqrt(2)*pi*(a*1e-10)**2*b*1e24)",
+    "availableDistinctValues": 58,
+    "count": 8
+   },
+   {
+    "id": "PHY11-C12-M10-N02",
+    "prompt": "Find mean free path if number density triples.",
+    "expression": "1/(3*sqrt(2)*pi*(a*1e-10)**2*b*1e24)",
+    "availableDistinctValues": 58,
+    "count": 8
+   },
+   {
+    "id": "PHY11-C12-M10-N03",
+    "prompt": "Find mean free path if diameter doubles at original number density.",
+    "expression": "1/(4*sqrt(2)*pi*(a*1e-10)**2*b*1e24)",
+    "availableDistinctValues": 58,
+    "count": 8
+   }
+  ],
+  "conceptualCount": 1,
+  "difficultyCounts": {
+   "Medium": 16,
+   "Hard": 8,
+   "Easy": 1
+  },
+  "scopeStatus": "Core"
+ },
+ {
+  "microtopicId": "PHY11-C12-M11",
+  "micro": "Collision interval estimate",
+  "targetFamilies": [
+   {
+    "id": "PHY11-C12-M11-N01",
+    "prompt": "Estimate time between collisions.",
+    "expression": "b*1e-7/(a*100)",
+    "availableDistinctValues": 45,
+    "count": 8
+   },
+   {
+    "id": "PHY11-C12-M11-N02",
+    "prompt": "Estimate collision frequency.",
+    "expression": "a*100/(b*1e-7)",
+    "availableDistinctValues": 45,
+    "count": 8
+   },
+   {
+    "id": "PHY11-C12-M11-N03",
+    "prompt": "Estimate collisions in 1 µs.",
+    "expression": "a*100/(b*1e-7)*1e-6",
+    "availableDistinctValues": 45,
+    "count": 8
+   }
+  ],
+  "conceptualCount": 1,
+  "difficultyCounts": {
+   "Medium": 16,
+   "Hard": 8,
+   "Easy": 1
+  },
+  "scopeStatus": "Core"
+ },
+ {
+  "microtopicId": "PHY11-C12-M12",
+  "micro": "Compression work at constant external pressure",
+  "targetFamilies": [
+   {
+    "id": "PHY11-C12-M12-N01",
+    "prompt": "Find work done on the gas.",
+    "expression": "a*20*b",
+    "availableDistinctValues": 31,
+    "count": 8
+   },
+   {
+    "id": "PHY11-C12-M12-N02",
+    "prompt": "Find signed work done by the gas.",
+    "expression": "-a*20*b",
+    "availableDistinctValues": 31,
+    "count": 8
+   },
+   {
+    "id": "PHY11-C12-M12-N03",
+    "prompt": "If 40 J of heat is rejected during compression, find ΔU.",
+    "expression": "a*20*b-40",
+    "availableDistinctValues": 31,
+    "count": 8
+   }
+  ],
+  "conceptualCount": 1,
+  "difficultyCounts": {
+   "Easy": 17,
+   "Medium": 8
+  },
+  "scopeStatus": "Core"
+ },
+ {
+  "microtopicId": "PHY11-C13-M01",
+  "micro": "Oscillation counts",
+  "targetFamilies": [
+   {
+    "id": "PHY11-C13-M01-N01",
+    "prompt": "Find frequency.",
+    "expression": "2*a",
+    "availableDistinctValues": 8,
+    "count": 8
+   },
+   {
+    "id": "PHY11-C13-M01-N02",
+    "prompt": "Find period.",
+    "expression": "1/(2*a)",
+    "availableDistinctValues": 8,
+    "count": 8
+   },
+   {
+    "id": "PHY11-C13-M01-N03",
+    "prompt": "Find angular frequency.",
+    "expression": "4*pi*a",
+    "availableDistinctValues": 8,
+    "count": 8
+   }
+  ],
+  "conceptualCount": 1,
+  "difficultyCounts": {
+   "Medium": 8,
+   "Easy": 17
+  },
+  "scopeStatus": "Core"
+ },
+ {
+  "microtopicId": "PHY11-C13-M02",
+  "micro": "Cosine displacement at a specified phase",
+  "targetFamilies": [
+   {
+    "id": "PHY11-C13-M02-N01",
+    "prompt": "Find displacement at t=T/6.",
+    "expression": "a",
+    "availableDistinctValues": 10,
+    "count": 8
+   },
+   {
+    "id": "PHY11-C13-M02-N02",
+    "prompt": "Find displacement at t=T/3.",
+    "expression": "-a",
+    "availableDistinctValues": 10,
+    "count": 8
+   },
+   {
+    "id": "PHY11-C13-M02-N03",
+    "prompt": "Find time of first passage through equilibrium.",
+    "expression": "b/2",
+    "availableDistinctValues": 10,
+    "count": 8
+   }
+  ],
+  "conceptualCount": 1,
+  "difficultyCounts": {
+   "Easy": 17,
+   "Medium": 8
+  },
+  "scopeStatus": "Core"
+ },
+ {
+  "microtopicId": "PHY11-C13-M03",
+  "micro": "Sine initial conditions",
+  "targetFamilies": [
+   {
+    "id": "PHY11-C13-M03-N01",
+    "prompt": "Find amplitude.",
+    "expression": "a",
+    "availableDistinctValues": 8,
+    "count": 8
+   },
+   {
+    "id": "PHY11-C13-M03-N02",
+    "prompt": "Find initial velocity.",
+    "expression": "a*b",
+    "availableDistinctValues": 31,
+    "count": 8
+   },
+   {
+    "id": "PHY11-C13-M03-N03",
+    "prompt": "Find period.",
+    "expression": "2*pi/b",
+    "availableDistinctValues": 8,
+    "count": 8
+   }
+  ],
+  "conceptualCount": 1,
+  "difficultyCounts": {
+   "Easy": 17,
+   "Medium": 8
+  },
+  "scopeStatus": "Core"
+ },
+ {
+  "microtopicId": "PHY11-C13-M04",
+  "micro": "Time and phase differences",
+  "targetFamilies": [
+   {
+    "id": "PHY11-C13-M04-N01",
+    "prompt": "Find time lag.",
+    "expression": "a*b/6",
+    "availableDistinctValues": 29,
+    "count": 8
+   },
+   {
+    "id": "PHY11-C13-M04-N02",
+    "prompt": "Find phase change of either oscillator over 1 s.",
+    "expression": "pi/a",
+    "availableDistinctValues": 8,
+    "count": 8
+   },
+   {
+    "id": "PHY11-C13-M04-N03",
+    "prompt": "Find angular frequency.",
+    "expression": "pi/a",
+    "availableDistinctValues": 8,
+    "count": 8
+   }
+  ],
+  "conceptualCount": 1,
+  "difficultyCounts": {
+   "Easy": 17,
+   "Medium": 8
+  },
+  "scopeStatus": "Core"
+ },
+ {
+  "microtopicId": "PHY11-C13-M05",
+  "micro": "Maximum speed and acceleration",
+  "targetFamilies": [
+   {
+    "id": "PHY11-C13-M05-N01",
+    "prompt": "Find maximum speed.",
+    "expression": "a*b",
+    "availableDistinctValues": 31,
+    "count": 8
+   },
+   {
+    "id": "PHY11-C13-M05-N02",
+    "prompt": "Find maximum acceleration magnitude.",
+    "expression": "a*b*b",
+    "availableDistinctValues": 58,
+    "count": 8
+   },
+   {
+    "id": "PHY11-C13-M05-N03",
+    "prompt": "Find speed at displacement A/2.",
+    "expression": "sqrt(3)*a*b/2",
+    "availableDistinctValues": 31,
+    "count": 8
+   }
+  ],
+  "conceptualCount": 1,
+  "difficultyCounts": {
+   "Medium": 16,
+   "Easy": 9
+  },
+  "scopeStatus": "Core"
+ },
+ {
+  "microtopicId": "PHY11-C13-M06",
+  "micro": "Speed from displacement and period",
+  "targetFamilies": [
+   {
+    "id": "PHY11-C13-M06-N01",
+    "prompt": "Find speed magnitude.",
+    "expression": "2*pi/b*a*4",
+    "availableDistinctValues": 45,
+    "count": 8
+   },
+   {
+    "id": "PHY11-C13-M06-N02",
+    "prompt": "Find acceleration magnitude.",
+    "expression": "(2*pi/b)**2*a*3",
+    "availableDistinctValues": 58,
+    "count": 8
+   },
+   {
+    "id": "PHY11-C13-M06-N03",
+    "prompt": "Find maximum speed during the cycle.",
+    "expression": "2*pi/b*a*5",
+    "availableDistinctValues": 45,
+    "count": 8
+   }
+  ],
+  "conceptualCount": 1,
+  "difficultyCounts": {
+   "Medium": 24,
+   "Easy": 1
+  },
+  "scopeStatus": "Core"
+ },
+ {
+  "microtopicId": "PHY11-C13-M07",
+  "micro": "Displacement–time graph",
+  "targetFamilies": [
+   {
+    "id": "PHY11-C13-M07-N01",
+    "prompt": "Find amplitude.",
+    "expression": "a",
+    "availableDistinctValues": 8,
+    "count": 8
+   },
+   {
+    "id": "PHY11-C13-M07-N02",
+    "prompt": "Find period.",
+    "expression": "b",
+    "availableDistinctValues": 8,
+    "count": 8
+   },
+   {
+    "id": "PHY11-C13-M07-N03",
+    "prompt": "Find maximum speed.",
+    "expression": "2*pi*a/b",
+    "availableDistinctValues": 45,
+    "count": 8
+   }
+  ],
+  "conceptualCount": 1,
+  "difficultyCounts": {
+   "Easy": 17,
+   "Medium": 8
+  },
+  "scopeStatus": "Core"
+ },
+ {
+  "microtopicId": "PHY11-C13-M08",
+  "micro": "Acceleration versus displacement slope",
+  "targetFamilies": [
+   {
+    "id": "PHY11-C13-M08-N01",
+    "prompt": "Find angular frequency.",
+    "expression": "b",
+    "availableDistinctValues": 8,
+    "count": 8
+   },
+   {
+    "id": "PHY11-C13-M08-N02",
+    "prompt": "Find period.",
+    "expression": "2*pi/b",
+    "availableDistinctValues": 8,
+    "count": 8
+   },
+   {
+    "id": "PHY11-C13-M08-N03",
+    "prompt": "Find acceleration magnitude at x equal to half the maximum positive plotted displacement.",
+    "expression": "b*b*a/2",
+    "availableDistinctValues": 58,
+    "count": 8
+   }
+  ],
+  "conceptualCount": 1,
+  "difficultyCounts": {
+   "Medium": 24,
+   "Easy": 1
+  },
+  "scopeStatus": "Core"
+ },
+ {
+  "microtopicId": "PHY11-C13-M09",
+  "micro": "Spring constant, mass and period",
+  "targetFamilies": [
+   {
+    "id": "PHY11-C13-M09-N01",
+    "prompt": "Find angular frequency.",
+    "expression": "sqrt(b*20/(a/2))",
+    "availableDistinctValues": 45,
+    "count": 8
+   },
+   {
+    "id": "PHY11-C13-M09-N02",
+    "prompt": "Find period.",
+    "expression": "2*pi*sqrt((a/2)/(b*20))",
+    "availableDistinctValues": 45,
+    "count": 8
+   },
+   {
+    "id": "PHY11-C13-M09-N03",
+    "prompt": "Find period if mass is quadrupled.",
+    "expression": "4*pi*sqrt((a/2)/(b*20))",
+    "availableDistinctValues": 45,
+    "count": 8
+   }
+  ],
+  "conceptualCount": 1,
+  "difficultyCounts": {
+   "Medium": 16,
+   "Easy": 9
+  },
+  "scopeStatus": "Core"
+ },
+ {
+  "microtopicId": "PHY11-C13-M10",
+  "micro": "Force and acceleration at displacement",
+  "targetFamilies": [
+   {
+    "id": "PHY11-C13-M10-N01",
+    "prompt": "Find signed restoring force.",
+    "expression": "-b*20*c/100",
+    "availableDistinctValues": 30,
+    "count": 8
+   },
+   {
+    "id": "PHY11-C13-M10-N02",
+    "prompt": "Find signed acceleration.",
+    "expression": "-b*20*c/(100*a)",
+    "availableDistinctValues": 134,
+    "count": 8
+   },
+   {
+    "id": "PHY11-C13-M10-N03",
+    "prompt": "Find potential energy relative to equilibrium.",
+    "expression": "0.5*b*20*(c/100)**2",
+    "availableDistinctValues": 51,
+    "count": 8
+   }
+  ],
+  "conceptualCount": 1,
+  "difficultyCounts": {
+   "Medium": 16,
+   "Easy": 9
+  },
+  "scopeStatus": "Core"
+ },
+ {
+  "microtopicId": "PHY11-C13-M11",
+  "micro": "Vertical spring equilibrium and oscillation",
+  "targetFamilies": [
+   {
+    "id": "PHY11-C13-M11-N01",
+    "prompt": "Find static extension.",
+    "expression": "a/(2*b)",
+    "availableDistinctValues": 45,
+    "count": 8
+   },
+   {
+    "id": "PHY11-C13-M11-N02",
+    "prompt": "Find small oscillation period about equilibrium.",
+    "expression": "2*pi*sqrt(a/(20*b))",
+    "availableDistinctValues": 45,
+    "count": 8
+   },
+   {
+    "id": "PHY11-C13-M11-N03",
+    "prompt": "Find period of same oscillator at a place with twice g.",
+    "expression": "2*pi*sqrt(a/(20*b))",
+    "availableDistinctValues": 45,
+    "count": 8
+   }
+  ],
+  "conceptualCount": 1,
+  "difficultyCounts": {
+   "Hard": 8,
+   "Medium": 16,
+   "Easy": 1
+  },
+  "scopeStatus": "Core"
+ },
+ {
+  "microtopicId": "PHY11-C13-M12",
+  "micro": "Two springs in series",
+  "targetFamilies": [
+   {
+    "id": "PHY11-C13-M12-N01",
+    "prompt": "Find effective stiffness.",
+    "expression": "20*a*b/(a+b)",
+    "availableDistinctValues": 34,
+    "count": 8
+   },
+   {
+    "id": "PHY11-C13-M12-N02",
+    "prompt": "Find period.",
+    "expression": "2*pi*sqrt(2*(a+b)/(20*a*b))",
+    "availableDistinctValues": 34,
+    "count": 8
+   },
+   {
+    "id": "PHY11-C13-M12-N03",
+    "prompt": "Find static stretch under 10 N total tension.",
+    "expression": "10*(a+b)/(20*a*b)",
+    "availableDistinctValues": 34,
+    "count": 8
+   }
+  ],
+  "conceptualCount": 1,
+  "difficultyCounts": {
+   "Medium": 16,
+   "Hard": 8,
+   "Easy": 1
+  },
+  "scopeStatus": "Core"
+ },
+ {
+  "microtopicId": "PHY11-C13-M13",
+  "micro": "Two springs in parallel",
+  "targetFamilies": [
+   {
+    "id": "PHY11-C13-M13-N01",
+    "prompt": "Find effective stiffness.",
+    "expression": "20*(a+b)",
+    "availableDistinctValues": 15,
+    "count": 8
+   },
+   {
+    "id": "PHY11-C13-M13-N02",
+    "prompt": "Find angular frequency.",
+    "expression": "sqrt(10*(a+b))",
+    "availableDistinctValues": 15,
+    "count": 8
+   },
+   {
+    "id": "PHY11-C13-M13-N03",
+    "prompt": "Find period.",
+    "expression": "2*pi/sqrt(10*(a+b))",
+    "availableDistinctValues": 15,
+    "count": 8
+   }
+  ],
+  "conceptualCount": 1,
+  "difficultyCounts": {
+   "Easy": 9,
+   "Medium": 16
+  },
+  "scopeStatus": "Core"
+ },
+ {
+  "microtopicId": "PHY11-C13-M14",
+  "micro": "Total, kinetic and potential energies",
+  "targetFamilies": [
+   {
+    "id": "PHY11-C13-M14-N01",
+    "prompt": "Find total mechanical energy.",
+    "expression": "0.5*a*20*(b/100)**2",
+    "availableDistinctValues": 58,
+    "count": 8
+   },
+   {
+    "id": "PHY11-C13-M14-N02",
+    "prompt": "Find potential energy at x=A/2.",
+    "expression": "0.125*a*20*(b/100)**2",
+    "availableDistinctValues": 58,
+    "count": 8
+   },
+   {
+    "id": "PHY11-C13-M14-N03",
+    "prompt": "Find kinetic energy at x=A/2.",
+    "expression": "0.375*a*20*(b/100)**2",
+    "availableDistinctValues": 58,
+    "count": 8
+   }
+  ],
+  "conceptualCount": 1,
+  "difficultyCounts": {
+   "Medium": 24,
+   "Easy": 1
+  },
+  "scopeStatus": "Core"
+ },
+ {
+  "microtopicId": "PHY11-C13-M15",
+  "micro": "Potential energy versus displacement",
+  "targetFamilies": [
+   {
+    "id": "PHY11-C13-M15-N01",
+    "prompt": "Find total oscillator energy.",
+    "expression": "a*10",
+    "availableDistinctValues": 8,
+    "count": 8
+   },
+   {
+    "id": "PHY11-C13-M15-N02",
+    "prompt": "Find spring stiffness.",
+    "expression": "2*a*10/(b/10)**2",
+    "availableDistinctValues": 58,
+    "count": 8
+   },
+   {
+    "id": "PHY11-C13-M15-N03",
+    "prompt": "Find kinetic energy at half amplitude.",
+    "expression": "a*10*0.75",
+    "availableDistinctValues": 8,
+    "count": 8
+   }
+  ],
+  "conceptualCount": 1,
+  "difficultyCounts": {
+   "Easy": 9,
+   "Medium": 16
+  },
+  "scopeStatus": "Core"
+ },
+ {
+  "microtopicId": "PHY11-C13-M16",
+  "micro": "Pendulum length and gravity",
+  "targetFamilies": [
+   {
+    "id": "PHY11-C13-M16-N01",
+    "prompt": "Find period.",
+    "expression": "2*pi*sqrt(a/10/(b+3))",
+    "availableDistinctValues": 48,
+    "count": 8
+   },
+   {
+    "id": "PHY11-C13-M16-N02",
+    "prompt": "Find angular frequency.",
+    "expression": "sqrt((b+3)/(a/10))",
+    "availableDistinctValues": 48,
+    "count": 8
+   },
+   {
+    "id": "PHY11-C13-M16-N03",
+    "prompt": "Find period if length is quadrupled.",
+    "expression": "4*pi*sqrt(a/10/(b+3))",
+    "availableDistinctValues": 48,
+    "count": 8
+   }
+  ],
+  "conceptualCount": 1,
+  "difficultyCounts": {
+   "Medium": 24,
+   "Easy": 1
+  },
+  "scopeStatus": "Core"
+ },
+ {
+  "microtopicId": "PHY11-C13-M17",
+  "micro": "Pendulum on another planet",
+  "targetFamilies": [
+   {
+    "id": "PHY11-C13-M17-N01",
+    "prompt": "Find its new period.",
+    "expression": "a/2*sqrt(b)",
+    "availableDistinctValues": 58,
+    "count": 8
+   },
+   {
+    "id": "PHY11-C13-M17-N02",
+    "prompt": "Find new-to-old frequency ratio.",
+    "expression": "1/sqrt(b)",
+    "availableDistinctValues": 8,
+    "count": 8
+   },
+   {
+    "id": "PHY11-C13-M17-N03",
+    "prompt": "Find length ratio needed to restore its Earth period at the new location.",
+    "expression": "1/b",
+    "availableDistinctValues": 8,
+    "count": 8
+   }
+  ],
+  "conceptualCount": 1,
+  "difficultyCounts": {
+   "Hard": 8,
+   "Medium": 16,
+   "Easy": 1
+  },
+  "scopeStatus": "Core"
+ },
+ {
+  "microtopicId": "PHY11-C13-M18",
+  "micro": "Pendulum in accelerating lift",
+  "targetFamilies": [
+   {
+    "id": "PHY11-C13-M18-N01",
+    "prompt": "Find period in lift.",
+    "expression": "2*pi*sqrt(a/10/(10+b))",
+    "availableDistinctValues": 38,
+    "count": 9
+   },
+   {
+    "id": "PHY11-C13-M18-N02",
+    "prompt": "Find period if lift accelerates downward by the same amount.",
+    "expression": "2*pi*sqrt(a/10/(10-b))",
+    "availableDistinctValues": 33,
+    "count": 9
+   },
+   {
+    "id": "PHY11-C13-M18-N03",
+    "prompt": "Find ratio of upward-lift to downward-lift periods.",
+    "expression": "sqrt((10-b)/(10+b))",
+    "availableDistinctValues": 6,
+    "count": 6
+   }
+  ],
+  "conceptualCount": 1,
+  "difficultyCounts": {
+   "Hard": 18,
+   "Rank Booster": 6,
+   "Easy": 1
+  },
+  "scopeStatus": "Core"
+ },
+ {
+  "microtopicId": "PHY11-C13-M19",
+  "micro": "Pendulum timing and temperature",
+  "targetFamilies": [
+   {
+    "id": "PHY11-C13-M19-N01",
+    "prompt": "Find approximate fractional period increase to first order.",
+    "expression": "b*1e-4/2",
+    "availableDistinctValues": 8,
+    "count": 8
+   },
+   {
+    "id": "PHY11-C13-M19-N02",
+    "prompt": "Find exact new period for the stated length change.",
+    "expression": "a/2*sqrt(1+b*1e-4)",
+    "availableDistinctValues": 59,
+    "count": 8
+   },
+   {
+    "id": "PHY11-C13-M19-N03",
+    "prompt": "Find approximate increase in time for 1000 oscillations.",
+    "expression": "1000*a/2*b*1e-4/2",
+    "availableDistinctValues": 31,
+    "count": 8
+   }
+  ],
+  "conceptualCount": 1,
+  "difficultyCounts": {
+   "Medium": 8,
+   "Hard": 16,
+   "Easy": 1
+  },
+  "scopeStatus": "Application of NEET unit; extension review pending"
+ },
+ {
+  "microtopicId": "PHY11-C13-M20",
+  "micro": "Distance travelled in SHM",
+  "targetFamilies": [
+   {
+    "id": "PHY11-C13-M20-N01",
+    "prompt": "Find distance travelled in three full cycles.",
+    "expression": "12*a",
+    "availableDistinctValues": 8,
+    "count": 8
+   },
+   {
+    "id": "PHY11-C13-M20-N02",
+    "prompt": "Find average speed over one complete cycle.",
+    "expression": "4*a/b",
+    "availableDistinctValues": 45,
+    "count": 8
+   },
+   {
+    "id": "PHY11-C13-M20-N03",
+    "prompt": "Find average speed during first quarter-cycle.",
+    "expression": "4*a/b",
+    "availableDistinctValues": 45,
+    "count": 8
+   }
+  ],
+  "conceptualCount": 1,
+  "difficultyCounts": {
+   "Medium": 16,
+   "Easy": 9
+  },
+  "scopeStatus": "Core"
+ },
+ {
+  "microtopicId": "PHY11-C14-M01",
+  "micro": "Speed, wavelength and frequency",
+  "targetFamilies": [
+   {
+    "id": "PHY11-C14-M01-N01",
+    "prompt": "Find wave speed.",
+    "expression": "a*b",
+    "availableDistinctValues": 31,
+    "count": 8
+   },
+   {
+    "id": "PHY11-C14-M01-N02",
+    "prompt": "Find period.",
+    "expression": "1/(a*10)",
+    "availableDistinctValues": 8,
+    "count": 8
+   },
+   {
+    "id": "PHY11-C14-M01-N03",
+    "prompt": "Find time to travel 12 wavelengths.",
+    "expression": "12/(a*10)",
+    "availableDistinctValues": 8,
+    "count": 8
+   }
+  ],
+  "conceptualCount": 1,
+  "difficultyCounts": {
+   "Easy": 17,
+   "Medium": 8
+  },
+  "scopeStatus": "Core"
+ },
+ {
+  "microtopicId": "PHY11-C14-M02",
+  "micro": "Parameters from wave equation",
+  "targetFamilies": [
+   {
+    "id": "PHY11-C14-M02-N01",
+    "prompt": "Find wavelength.",
+    "expression": "2/a",
+    "availableDistinctValues": 8,
+    "count": 8
+   },
+   {
+    "id": "PHY11-C14-M02-N02",
+    "prompt": "Find frequency.",
+    "expression": "b",
+    "availableDistinctValues": 8,
+    "count": 8
+   },
+   {
+    "id": "PHY11-C14-M02-N03",
+    "prompt": "Find propagation speed.",
+    "expression": "2*b/a",
+    "availableDistinctValues": 45,
+    "count": 8
+   }
+  ],
+  "conceptualCount": 1,
+  "difficultyCounts": {
+   "Medium": 16,
+   "Easy": 9
+  },
+  "scopeStatus": "Core"
+ },
+ {
+  "microtopicId": "PHY11-C14-M03",
+  "micro": "Spatial phase differences",
+  "targetFamilies": [
+   {
+    "id": "PHY11-C14-M03-N01",
+    "prompt": "Find phase difference magnitude.",
+    "expression": "b*pi/4",
+    "availableDistinctValues": 7,
+    "count": 7
+   },
+   {
+    "id": "PHY11-C14-M03-N02",
+    "prompt": "Find separation as fraction of wavelength.",
+    "expression": "b/8",
+    "availableDistinctValues": 7,
+    "count": 7
+   },
+   {
+    "id": "PHY11-C14-M03-N03",
+    "prompt": "Find nearest positive separation for phase opposition.",
+    "expression": "a/4",
+    "availableDistinctValues": 10,
+    "count": 10
+   }
+  ],
+  "conceptualCount": 1,
+  "difficultyCounts": {
+   "Easy": 18,
+   "Medium": 7
+  },
+  "scopeStatus": "Core"
+ },
+ {
+  "microtopicId": "PHY11-C14-M04",
+  "micro": "Wavelength from spatial snapshot",
+  "targetFamilies": [
+   {
+    "id": "PHY11-C14-M04-N01",
+    "prompt": "Find wavelength.",
+    "expression": "b/2",
+    "availableDistinctValues": 8,
+    "count": 8
+   },
+   {
+    "id": "PHY11-C14-M04-N02",
+    "prompt": "Find amplitude.",
+    "expression": "a",
+    "availableDistinctValues": 8,
+    "count": 8
+   },
+   {
+    "id": "PHY11-C14-M04-N03",
+    "prompt": "Find propagation speed.",
+    "expression": "10*b",
+    "availableDistinctValues": 8,
+    "count": 8
+   }
+  ],
+  "conceptualCount": 1,
+  "difficultyCounts": {
+   "Easy": 17,
+   "Medium": 8
+  },
+  "scopeStatus": "Core"
+ },
+ {
+  "microtopicId": "PHY11-C14-M05",
+  "micro": "Tension and linear mass density",
+  "targetFamilies": [
+   {
+    "id": "PHY11-C14-M05-N01",
+    "prompt": "Find transverse wave speed.",
+    "expression": "sqrt(a*2000/b)",
+    "availableDistinctValues": 45,
+    "count": 8
+   },
+   {
+    "id": "PHY11-C14-M05-N02",
+    "prompt": "Find speed if tension quadruples.",
+    "expression": "2*sqrt(a*2000/b)",
+    "availableDistinctValues": 45,
+    "count": 8
+   },
+   {
+    "id": "PHY11-C14-M05-N03",
+    "prompt": "Find speed if mass density is doubled at original tension.",
+    "expression": "sqrt(a*1000/b)",
+    "availableDistinctValues": 45,
+    "count": 8
+   }
+  ],
+  "conceptualCount": 1,
+  "difficultyCounts": {
+   "Medium": 24,
+   "Easy": 1
+  },
+  "scopeStatus": "Core"
+ },
+ {
+  "microtopicId": "PHY11-C14-M06",
+  "micro": "Speed from bulk modulus and density",
+  "targetFamilies": [
+   {
+    "id": "PHY11-C14-M06-N01",
+    "prompt": "Find longitudinal sound speed.",
+    "expression": "sqrt(a*2e5/b)",
+    "availableDistinctValues": 45,
+    "count": 8
+   },
+   {
+    "id": "PHY11-C14-M06-N02",
+    "prompt": "Find wavelength of a 500 Hz sound in this medium.",
+    "expression": "sqrt(a*2e5/b)/500",
+    "availableDistinctValues": 45,
+    "count": 8
+   },
+   {
+    "id": "PHY11-C14-M06-N03",
+    "prompt": "Find sound speed if modulus quadruples at fixed density.",
+    "expression": "2*sqrt(a*2e5/b)",
+    "availableDistinctValues": 45,
+    "count": 8
+   }
+  ],
+  "conceptualCount": 1,
+  "difficultyCounts": {
+   "Medium": 24,
+   "Easy": 1
+  },
+  "scopeStatus": "Core"
+ },
+ {
+  "microtopicId": "PHY11-C14-M07",
+  "micro": "Temperature dependence of ideal-gas sound speed",
+  "targetFamilies": [
+   {
+    "id": "PHY11-C14-M07-N01",
+    "prompt": "Find speed at {b*50+300} K.",
+    "expression": "(a*20+250)*sqrt((b*50+300)/300)",
+    "availableDistinctValues": 56,
+    "count": 9
+   },
+   {
+    "id": "PHY11-C14-M07-N02",
+    "prompt": "Find speed at 1200 K.",
+    "expression": "2*(a*20+250)",
+    "availableDistinctValues": 8,
+    "count": 8
+   },
+   {
+    "id": "PHY11-C14-M07-N03",
+    "prompt": "Find ratio of speeds at 300 K and {b*50+300} K.",
+    "expression": "sqrt(300/(b*50+300))",
+    "availableDistinctValues": 7,
+    "count": 7
+   }
+  ],
+  "conceptualCount": 1,
+  "difficultyCounts": {
+   "Easy": 9,
+   "Medium": 16
+  },
+  "scopeStatus": "Core"
+ },
+ {
+  "microtopicId": "PHY11-C14-M08",
+  "micro": "In-phase and opposite-phase waves",
+  "targetFamilies": [
+   {
+    "id": "PHY11-C14-M08-N01",
+    "prompt": "Find resultant amplitude at zero phase difference.",
+    "expression": "a+b+10",
+    "availableDistinctValues": 15,
+    "count": 8
+   },
+   {
+    "id": "PHY11-C14-M08-N02",
+    "prompt": "Find resultant amplitude at phase difference π.",
+    "expression": "b+10-a",
+    "availableDistinctValues": 15,
+    "count": 8
+   },
+   {
+    "id": "PHY11-C14-M08-N03",
+    "prompt": "Find resultant amplitude at phase difference π/2.",
+    "expression": "sqrt(a*a+(b+10)**2)",
+    "availableDistinctValues": 59,
+    "count": 8
+   }
+  ],
+  "conceptualCount": 1,
+  "difficultyCounts": {
+   "Medium": 8,
+   "Easy": 17
+  },
+  "scopeStatus": "Core"
+ },
+ {
+  "microtopicId": "PHY11-C14-M09",
+  "micro": "Fundamental and harmonics on a string",
+  "targetFamilies": [
+   {
+    "id": "PHY11-C14-M09-N01",
+    "prompt": "Find fundamental frequency.",
+    "expression": "b*20/a",
+    "availableDistinctValues": 45,
+    "count": 8
+   },
+   {
+    "id": "PHY11-C14-M09-N02",
+    "prompt": "Find third harmonic frequency.",
+    "expression": "b*60/a",
+    "availableDistinctValues": 45,
+    "count": 8
+   },
+   {
+    "id": "PHY11-C14-M09-N03",
+    "prompt": "Find wavelength of third harmonic.",
+    "expression": "a/3",
+    "availableDistinctValues": 8,
+    "count": 8
+   }
+  ],
+  "conceptualCount": 1,
+  "difficultyCounts": {
+   "Medium": 16,
+   "Easy": 9
+  },
+  "scopeStatus": "Core"
+ },
+ {
+  "microtopicId": "PHY11-C14-M10",
+  "micro": "Nodes and antinodes from mode graph",
+  "targetFamilies": [
+   {
+    "id": "PHY11-C14-M10-N01",
+    "prompt": "Find wavelength.",
+    "expression": "a/b",
+    "availableDistinctValues": 35,
+    "count": 9
+   },
+   {
+    "id": "PHY11-C14-M10-N02",
+    "prompt": "Find mode frequency.",
+    "expression": "120*b/a",
+    "availableDistinctValues": 35,
+    "count": 9
+   },
+   {
+    "id": "PHY11-C14-M10-N03",
+    "prompt": "Find number of displacement nodes including both ends.",
+    "expression": "b+1",
+    "availableDistinctValues": 6,
+    "count": 6
+   }
+  ],
+  "conceptualCount": 1,
+  "difficultyCounts": {
+   "Medium": 24,
+   "Easy": 1
+  },
+  "scopeStatus": "Core"
+ },
+ {
+  "microtopicId": "PHY11-C14-M11",
+  "micro": "Open-open air column",
+  "targetFamilies": [
+   {
+    "id": "PHY11-C14-M11-N01",
+    "prompt": "Find fundamental frequency.",
+    "expression": "(b*20+200)/a",
+    "availableDistinctValues": 57,
+    "count": 8
+   },
+   {
+    "id": "PHY11-C14-M11-N02",
+    "prompt": "Find first overtone frequency.",
+    "expression": "2*(b*20+200)/a",
+    "availableDistinctValues": 57,
+    "count": 8
+   },
+   {
+    "id": "PHY11-C14-M11-N03",
+    "prompt": "Find third harmonic wavelength.",
+    "expression": "a/3",
+    "availableDistinctValues": 8,
+    "count": 8
+   }
+  ],
+  "conceptualCount": 1,
+  "difficultyCounts": {
+   "Easy": 9,
+   "Medium": 16
+  },
+  "scopeStatus": "Core"
+ },
+ {
+  "microtopicId": "PHY11-C14-M12",
+  "micro": "Closed-open air column",
+  "targetFamilies": [
+   {
+    "id": "PHY11-C14-M12-N01",
+    "prompt": "Find fundamental frequency.",
+    "expression": "(b*20+200)/a",
+    "availableDistinctValues": 57,
+    "count": 8
+   },
+   {
+    "id": "PHY11-C14-M12-N02",
+    "prompt": "Find first overtone frequency.",
+    "expression": "3*(b*20+200)/a",
+    "availableDistinctValues": 57,
+    "count": 8
+   },
+   {
+    "id": "PHY11-C14-M12-N03",
+    "prompt": "Find wavelength of first overtone.",
+    "expression": "a/3",
+    "availableDistinctValues": 8,
+    "count": 8
+   }
+  ],
+  "conceptualCount": 1,
+  "difficultyCounts": {
+   "Medium": 16,
+   "Easy": 9
+  },
+  "scopeStatus": "Core"
+ },
+ {
+  "microtopicId": "PHY11-C14-M13",
+  "micro": "Open and closed pipe resonance",
+  "targetFamilies": [
+   {
+    "id": "PHY11-C14-M13-N01",
+    "prompt": "Find open-pipe fundamental frequency.",
+    "expression": "(b*20+200)/a",
+    "availableDistinctValues": 57,
+    "count": 8
+   },
+   {
+    "id": "PHY11-C14-M13-N02",
+    "prompt": "Find closed-pipe fundamental frequency.",
+    "expression": "(b*20+200)/(2*a)",
+    "availableDistinctValues": 57,
+    "count": 8
+   },
+   {
+    "id": "PHY11-C14-M13-N03",
+    "prompt": "Find difference between open-pipe second harmonic and closed-pipe first overtone.",
+    "expression": "(b*20+200)/(2*a)",
+    "availableDistinctValues": 57,
+    "count": 8
+   }
+  ],
+  "conceptualCount": 1,
+  "difficultyCounts": {
+   "Hard": 8,
+   "Easy": 17
+  },
+  "scopeStatus": "Core"
+ },
+ {
+  "microtopicId": "PHY11-C14-M14",
+  "micro": "Travel and reflection time",
+  "targetFamilies": [
+   {
+    "id": "PHY11-C14-M14-N01",
+    "prompt": "Find travel time to the fixed end.",
+    "expression": "a/b",
+    "availableDistinctValues": 45,
+    "count": 8
+   },
+   {
+    "id": "PHY11-C14-M14-N02",
+    "prompt": "Find first return time to the starting end after reflection.",
+    "expression": "2*a/b",
+    "availableDistinctValues": 45,
+    "count": 8
+   },
+   {
+    "id": "PHY11-C14-M14-N03",
+    "prompt": "Find distance travelled by the pulse before this first return.",
+    "expression": "6*a",
+    "availableDistinctValues": 8,
+    "count": 8
+   }
+  ],
+  "conceptualCount": 1,
+  "difficultyCounts": {
+   "Medium": 8,
+   "Easy": 17
+  },
+  "scopeStatus": "Core"
+ },
+ {
+  "microtopicId": "PHY11-C14-M15",
+  "micro": "Frequency difference and beats",
+  "targetFamilies": [
+   {
+    "id": "PHY11-C14-M15-N01",
+    "prompt": "Find beat frequency.",
+    "expression": "b",
+    "availableDistinctValues": 8,
+    "count": 8
+   },
+   {
+    "id": "PHY11-C14-M15-N02",
+    "prompt": "Find interval between successive intensity maxima.",
+    "expression": "1/b",
+    "availableDistinctValues": 8,
+    "count": 8
+   },
+   {
+    "id": "PHY11-C14-M15-N03",
+    "prompt": "Find number of beats heard in 15 s.",
+    "expression": "15*b",
+    "availableDistinctValues": 8,
+    "count": 8
+   }
+  ],
+  "conceptualCount": 1,
+  "difficultyCounts": {
+   "Easy": 17,
+   "Medium": 8
+  },
+  "scopeStatus": "Core"
+ },
+ {
+  "microtopicId": "PHY11-C14-M16",
+  "micro": "Tuning by a reference fork",
+  "targetFamilies": [
+   {
+    "id": "PHY11-C14-M16-N01",
+    "prompt": "Find initial unknown frequency.",
+    "expression": "a*20+300+b",
+    "availableDistinctValues": 64,
+    "count": 8
+   },
+   {
+    "id": "PHY11-C14-M16-N02",
+    "prompt": "Find new unknown frequency.",
+    "expression": "a*20+299+b",
+    "availableDistinctValues": 64,
+    "count": 8
+   },
+   {
+    "id": "PHY11-C14-M16-N03",
+    "prompt": "Find new beat frequency.",
+    "expression": "b-1",
+    "availableDistinctValues": 8,
+    "count": 8
+   }
+  ],
+  "conceptualCount": 1,
+  "difficultyCounts": {
+   "Easy": 17,
+   "Medium": 8
+  },
+  "scopeStatus": "Core"
+ }
+]

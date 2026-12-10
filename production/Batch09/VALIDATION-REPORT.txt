@@ -1,0 +1,78 @@
+{
+  "count": 3125,
+  "microtopicGroups": 125,
+  "chapterCounts": {
+    "Gravitation": 425,
+    "Mechanical Properties of Solids": 250,
+    "Mechanical Properties of Fluids": 450,
+    "Thermal Properties of Matter": 350,
+    "Thermodynamics": 450,
+    "Kinetic Theory": 300,
+    "Oscillations": 500,
+    "Waves": 400
+  },
+  "difficultyCounts": {
+    "Medium": 1720,
+    "Hard": 458,
+    "Easy": 891,
+    "Rank Booster": 56
+  },
+  "questionTypeCounts": {
+    "Numerical": 2712,
+    "Conceptual": 125,
+    "Visual numerical": 288
+  },
+  "generationMethodCounts": {
+    "parameterised_numerical": 3000,
+    "authored_conceptual": 125
+  },
+  "wrongOptionExplanations": 375,
+  "variantFamilies": 500,
+  "numericalRecalculationPass": 3000,
+  "originalVisuals": 288,
+  "uniqueGraphHashes": 223,
+  "fallbackDistractorCount": 130,
+  "exactQuestionAndGraphDuplicates": 0,
+  "repeatedTextStemOccurrencesForDifferentGraphData": 252,
+  "priorRecordsChecked": 19430,
+  "crossBankIdDuplicates": 0,
+  "crossBankExactStemCollisions": 0,
+  "groupsWithEasyMediumHard": 40,
+  "correctOptionDistribution": {
+    "B": 781,
+    "C": 781,
+    "D": 781,
+    "A": 782
+  },
+  "scopeCounts": {
+    "Core": 2900,
+    "Application of NEET unit; extension review pending": 150,
+    "Supplementary: quantitative entropy, second-law extension": 25,
+    "Supplementary: Carnot cycle not separately named in NEET 2026 Unit 8": 25,
+    "Supplementary: Carnot bound as second-law application": 25
+  },
+  "limitations": [
+    "3,000 numerical practice variants from authored formula/target families, plus 125 authored conceptual checks; not 3,125 independently authored distinct concepts.",
+    "252 repeated text-only stems correspond to different original graph data; exact question+graph keys unique. Variant families still repeat the same solving method, and require semantic review.",
+    "Only 40 of 125 micro-topics include Easy, Medium and Hard. Rank Booster labels are provisional and applied to multi-step scenarios, not quota-forced.",
+    "75 explicitly supplementary questions (Carnot and quantitative entropy); keep separate from core NEET practice until approved. Other marked extensions also need scope review.",
+    "Computational re-evaluation uses the same authored expressions and is not independent physical derivation. Conceptual distractors use the complete option text; most explanations share a core rationale rather than individually written distractor diagnostics.",
+    "All items are review drafts. No teacher approval, item-level textbook page check, or full semantic duplicate/copyright clearance. No website changes."
+  ],
+  "browserTests": [
+    "Direct file:// load unavailable: Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at file:///mnt/data/NEET_PHY11_Batch09_3125_DRAFT.html",
+    "HTTP unavailable: Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at http://127.0.0.1:46383/NEET_PHY11_Batch09_3125_DRAFT.html",
+    "Embedded browser load: PASS",
+    "Initial count 3125: PASS",
+    "All eight chapter counts: PASS",
+    "Micro-topic 25 items: PASS",
+    "Syllabus scope filters 2900/225: PASS",
+    "Visual filter and graph rendering: PASS",
+    "Conceptual distractors: PASS",
+    "Practice answer scoring +4: PASS",
+    "Review note export/import: PASS",
+    "Final ID jump: PASS",
+    "No page horizontal overflow at 320/390/834/1440 px: PASS",
+    "Uncaught JS errors: 0"
+  ]
+}

@@ -1,0 +1,52 @@
+[
+  {
+    "title": "NMC / NTA Official NEET UG 2026 syllabus (notice dated 8 January 2026)",
+    "url": "https://www.nta.ac.in/Download/Notice/Notice_20260108180635.pdf",
+    "note": "Official PDF and relevant syllabus pages inspected; chemistry units 6, 7, 10, 13, 14 and 15. 2027 not verified."
+  },
+  {
+    "title": "NCERT Class XI Chemistry Unit 6: Equilibrium (2025–26 mirror)",
+    "url": "https://files.supercop.in/ncert-books/2025/class11/kech106.pdf",
+    "note": "Text accessible in earlier reprint mirror; current official chapter PDF and mirror screenshot could not be opened. Chapter mapping, not page-level verification."
+  },
+  {
+    "title": "NCERT Class XI Chemistry Unit 7: Redox Reactions",
+    "url": "https://ncert.nic.in/textbook/pdf/kech201.pdf",
+    "note": "Official 2026–27 chapter PDF and opening page inspected."
+  },
+  {
+    "title": "NCERT Class XI Chemistry Unit 8: Organic Chemistry—Some Basic Principles and Techniques",
+    "url": "https://ncert.nic.in/textbook/pdf/kech202.pdf",
+    "note": "Official 2026–27 PDF; extracted text partly encoded, opening page and objectives checked visually."
+  },
+  {
+    "title": "NCERT Class XI Chemistry Unit 9: Hydrocarbons",
+    "url": "https://ncert.nic.in/textbook/pdf/kech203.pdf",
+    "note": "Official 2026–27 chapter PDF and opening page inspected."
+  },
+  {
+    "title": "NMC Unit 10: P-block trends",
+    "url": "https://www.nta.ac.in/Download/Notice/Notice_20260108180635.pdf#page=11",
+    "note": "Groups 13–14 allocated to Class XI as project decision; current rationalised NCERT has no standalone p-block chapter. General trends and illustrative examples only; groups 15–18 reserved for Class XII."
+  },
+  {
+    "title": "Physics Wallah: Chemical Equilibrium DPP 3",
+    "url": "https://static.pw.live/5eb393ee95fab7468a79d189/ADMIN/94c599a1-7957-4f53-9ec6-7714606e6b53.pdf",
+    "note": "Public indexed examples inspected for equilibrium perturbation question types, not question wording."
+  },
+  {
+    "title": "Physics Wallah: Organic Chemistry IUPAC naming DPP 2",
+    "url": "https://static.pw.live/5eb393ee95fab7468a79d189/ADMIN/a39f9968-9f9a-4f66-baa8-fa8834fd1703.pdf",
+    "note": "Public indexed examples of structural and carbon-count question types; no question or diagram copied."
+  },
+  {
+    "title": "Vedantu: Purification and Characterisation practice listing",
+    "url": "https://www.vedantu.com/neet/neet-purification-and-characterisation-of-organic-compounds-important-questions",
+    "note": "Public unit listing and pattern reference; not a complete question bank or authoritative syllabus source."
+  },
+  {
+    "title": "RDKit open-source cheminformatics",
+    "url": "https://www.rdkit.org/",
+    "note": "Molecular graph validation and original SVG drawing; no source textbook image reproduced."
+  }
+]

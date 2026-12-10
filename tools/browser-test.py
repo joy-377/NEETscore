@@ -1,7 +1,7 @@
 from pathlib import Path
 from playwright.sync_api import sync_playwright
 import json, time, sys
-site=Path('/mnt/data/NEETScore_Integrated_v0.5/NEETScore'); out=site/'qa-screenshots';out.mkdir(exist_ok=True)
+site=Path(__file__).resolve().parents[1]; out=site/'qa-screenshots';out.mkdir(exist_ok=True)
 logs=[]
 def log(s): print(s,flush=True);logs.append(s)
 with sync_playwright() as p:
@@ -29,7 +29,7 @@ with sync_playwright() as p:
   h=re.sub(r'<script src="([^"]+)"></script>','',h)
   pg.set_content(h,wait_until='load')
   pg.evaluate("""()=>{let store={};Object.defineProperty(window,'localStorage',{value:{getItem:k=>store[k]??null,setItem:(k,v)=>store[k]=String(v),removeItem:k=>delete store[k]}});window.__testStore=store;}""")
-  for name in ['medspore-icons.js','questions.js','app.js']:
+  for name in ['medspore-icons.js','questions.js']+[str(f.relative_to(site)) for f in sorted((site/'data/runtime').glob('bank-*.js'))]+['app.js']:
    txt=(site/name).read_text()
    if name=='app.js':
     # substitute only image sources to use exactly the bundled bytes in the render harness
@@ -53,8 +53,8 @@ with sync_playwright() as p:
  def fit():return pg.evaluate('document.documentElement.scrollWidth<=innerWidth+1')
  def find(id):
   nav('Search');pg.locator('#search').fill(id);pg.wait_for_timeout(200);act('single',id)
- check(pg.evaluate('NEET_QUESTIONS.length')==13430,'13,430 runtime questions')
- check(pg.evaluate('new Set(NEET_QUESTIONS.map(q=>q.id)).size')==13430,'runtime unique IDs')
+ check(pg.evaluate('NEET_QUESTIONS.length')==22555,'22,555 runtime questions')
+ check(pg.evaluate('new Set(NEET_QUESTIONS.map(q=>q.id)).size')==22555,'runtime unique IDs')
  for w in [320,390,834,1440]:
   pg.set_viewport_size({'width':w,'height':950});check(fit(),f'Home fits {w}px');
   if w in [390,834,1440]:screenshot('home'+str(w))
@@ -63,6 +63,17 @@ with sync_playwright() as p:
  find('NEET-BIO11-000006');a=pg.evaluate('NEET_QUESTIONS.find(q=>q.id==="NEET-BIO11-000006").answer');act('answer',str(a));act('check');check(pg.locator('.wrong-detail').count()==3,'Biology full distractor explanations');check('Short take' in body(),'Biology short take');screenshot('biology-explanation');act('finish');check('4 / 4 marks' in body(),'Biology +4 scoring')
  find('NEET-PHY11-000006');a=pg.evaluate('NEET_QUESTIONS.find(q=>q.id==="NEET-PHY11-000006").answer');act('answer',str(a));act('check');check('Formula used' in body() and 'Worked solution' in body(),'Physics formula and solution');check(pg.locator('.wrong-detail').count()==0,'Numerical omits distractor explanations');act('bookmark','NEET-PHY11-000006');act('finish');check('4 / 4 marks' in body(),'Physics +4 scoring')
  vid=pg.evaluate('NEET_QUESTIONS.find(q=>q.visual?.startsWith("asset:")).id');find(vid);check(pg.locator('img.academic-visual').count()==1,'SVG question image element');pg.wait_for_timeout(400);check(pg.locator('img.academic-visual').evaluate('(e)=>e.complete&&e.naturalWidth>0'),'SVG loads from bundled local asset');screenshot('physics-visual');act('exit');
+ for sid,expected in [('BIO11',10280),('PHY11',6255),('CHM11',6005),('BIO12',5),('PHY12',5),('CHM12',5)]:
+  check(pg.evaluate('(sid)=>NEET_QUESTIONS.filter(q=>q.subject===sid).length',sid)==expected,f'{sid} has {expected} loaded records')
+ for qid in ['NEET-PHY11-006255','NEET-CHM11-000006','NEET-CHM11-003006','NEET-CHM11-006005']:
+  find(qid);check(qid in body(),f'New ID {qid} accessible by search');act('exit')
+ for qid in ['NEET-PHY11-003681','NEET-CHM11-000882','NEET-CHM11-004856']:
+  find(qid);check(pg.locator('img.academic-visual').count()==1,f'{qid} academic image element');pg.locator('img.academic-visual').evaluate('(e)=>e.decode()');check(pg.locator('img.academic-visual').evaluate('(e)=>e.naturalWidth>0'),f'{qid} new bundled SVG decodes');answer=pg.evaluate('(id)=>NEET_QUESTIONS.find(q=>q.id===id).answer',qid);act('answer',str(answer));act('check');check('Short take' in body(),f'{qid} explanation and takeaway');
+  if qid.startswith('NEET-PHY'):check('Formula used' in body() and 'Worked solution' in body(),'New Physics numerical solution');screenshot('physics-visual')
+  if qid=='NEET-CHM11-004856':check(pg.locator('.wrong-detail').count()==3,'Chemistry structure full wrong-option text');screenshot('chemistry-visual')
+  act('finish');check('4 / 4 marks' in body(),f'{qid} correct scoring')
+ nav('Home');act('subject','CHM11');check('Equilibrium' in body() and 'Hydrocarbons' in body(),'Chemistry populated chapter navigation');
+ nav('Home');act('subject','PHY11');check('Waves' in body() and 'Gravitation' in body(),'Physics expanded chapter navigation');
  nav('Custom');act('treeclear');pg.locator('input[data-tree]').nth(1).check();pg.locator('select[data-config=format]').select_option(label='Visual');check('Generate' in body(),'Custom visual selection');
  for w in [390,834,1440]:
   pg.set_viewport_size({'width':w,'height':950});check(fit(),f'Custom fits {w}px');

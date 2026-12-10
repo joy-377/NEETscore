@@ -1,0 +1,60 @@
+{
+  "count": 3000,
+  "microtopicGroups": 120,
+  "chapterCounts": {
+    "Some Basic Concepts of Chemistry": 650,
+    "Structure of Atom": 450,
+    "Classification of Elements and Periodicity in Properties": 500,
+    "Chemical Bonding and Molecular Structure": 850,
+    "Thermodynamics": 550
+  },
+  "difficultyCounts": {
+    "Easy": 278,
+    "Medium": 1732,
+    "Hard": 990,
+    "Rank Booster": 0
+  },
+  "questionTypeCounts": {
+    "Direct": 66,
+    "Correct match": 132,
+    "Incorrect statement": 132,
+    "Statement combination": 1287,
+    "Numerical": 1345,
+    "Concept application": 23,
+    "Visual numerical": 7,
+    "Visual conceptual": 8
+  },
+  "methods": {
+    "structured_conceptual": 1617,
+    "parameterised_numerical": 1352,
+    "authored_conceptual": 23,
+    "authored_visual": 8
+  },
+  "conceptAssociations": 432,
+  "variantFamilies": 723,
+  "numericalCount": 1352,
+  "conceptualCount": 1648,
+  "wrongOptionExplanations": 4944,
+  "visualCount": 15,
+  "exactStemDuplicates": 0,
+  "idDuplicates": 0,
+  "priorRecordsChecked": 13430,
+  "crossBankIdDuplicates": 0,
+  "crossBankExactStemCollisions": 0,
+  "numericalExpressionRecalculationPass": 1352,
+  "highSimilarityPairs": 3941,
+  "scopeCounts": {
+    "NEET 2026 unit concept mapping": 2775,
+    "NCERT foundation/supplementary; not separately enumerated in relevant NEET 2026 unit": 100,
+    "NCERT XI foundation; concentration terms also NEET 2026 Unit 5 (Solutions)": 100,
+    "Hydrogen/one-electron model practice": 25
+  },
+  "limitations": [
+    "1,617 structured conceptual variants and 1,352 numerical variants reuse curated facts/formula families; they are not independently authored distinct concepts.",
+    "3941 high text-similarity pairs among nearest neighbours (cosine ≥0.90); academic review queue, not a guarantee against semantic duplication. Cross-batch exact stem collisions: 0.",
+    "No individual claim/page or teacher validation. Numerical recalculation checks the authored formulas, not an independent derivation. Difficulty labels are provisional and not forced to the 50,000-bank target; Rank Booster count is zero in this batch because multi-statement recall and ordinary calculations are not automatically top difficulty.",
+    "Measurement basics, historic periodic models, particle discovery and diagonal relationships are tagged foundation/supplementary; concentration methods are also mapped to official Unit 5. NEET 2027 not independently verified.",
+    "Original SVGs only, embedded in HTML/JSON. The visual quota of 1,200 chemistry questions is not met by this batch; remaining visuals must be planned separately.",
+    "No live website integration and no production release approval."
+  ]
+}
