@@ -1,2 +1,1 @@
-/* Reserved update slot; replace only with an authorized NEETScore update pack. */
-window.NEETRegisterCatalog("slot-003",[]);
+window.NEETRegisterCatalog("slot-003",[{"id": "VIS-CHM11", "count": 261, "subject": "CHM11", "demo": false, "chunks": [{"path": "data/packs/VIS-CHM11/part-001.js", "key": "VIS-CHM11/part-001.js", "count": 250}, {"path": "data/packs/VIS-CHM11/part-002.js", "key": "VIS-CHM11/part-002.js", "count": 11}]}]);

@@ -45,3 +45,5 @@ All 50,000 production records remain review drafts. Academic factual review, dif
 Guest mode is functional. Google Sign-in is visibly disabled until a separate NEETScore auth project is configured. No MedSpore account database, Firebase identity configuration, site-verification token or private credentials were copied.
 The exact MedSpore publisher ID / ads.txt entry is retained as requested. No live ad script executes by default. Site approval and consent setup are required before enabling advertising. No final domain or publisher contact was supplied; configure them before public launch.
 The browser sandbox prevented direct file:// and localhost navigation. Actual bundled code and images passed embedded Chromium functional tests using simulated resource reads/storage. Native Windows local opening, browser restart persistence, real-device performance, hosting/PWA behavior and live Google services still require owner testing. Initial loading of the full bank can be slower on older/low-memory devices.
+
+Revision candidate: read REVIEW-START.md before using or deploying. Old documentation describes baseline.

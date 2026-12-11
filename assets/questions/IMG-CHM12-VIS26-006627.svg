@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 320" width="620" height="320" role="img"><title>Read the molecular structure</title><rect width="620" height="320" rx="10" fill="#ffffff"/><g font-family="Arial, sans-serif"><text x="310.00" y="27.00" text-anchor="middle" fill="#183247" font-size="17" font-weight="600">Read the molecular structure</text><g transform="translate(0 34)">
+<!-- END OF HEADER -->
+<rect style='opacity:1.0;fill:#FFFFFF;stroke:none' width='620.0' height='255.0' x='0.0' y='0.0'> </rect>
+<path class='bond-0 atom-0 atom-1' d='M 145.2,33.1 L 253.8,95.8' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-1 atom-1 atom-2' d='M 253.8,95.8 L 253.8,221.2' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-2 atom-1 atom-3' d='M 253.8,95.8 L 362.3,33.2' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-3 atom-3 atom-4' d='M 362.3,33.2 L 410.6,61.0' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-3 atom-3 atom-4' d='M 410.6,61.0 L 458.9,88.9' style='fill:none;fill-rule:evenodd;stroke:#FF0000;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-3 atom-3 atom-4' d='M 362.3,54.9 L 401.2,77.3' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-3 atom-3 atom-4' d='M 401.2,77.3 L 449.5,105.2' style='fill:none;fill-rule:evenodd;stroke:#FF0000;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path d='M 356.9,36.3 L 362.3,33.2 L 364.7,34.5' style='fill:none;stroke:#000000;stroke-width:2.4px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />
+<path class='atom-4' d='M 458.4 104.0
+Q 458.4 99.9, 460.4 97.6
+Q 462.4 95.4, 466.2 95.4
+Q 469.9 95.4, 471.9 97.6
+Q 474.0 99.9, 474.0 104.0
+Q 474.0 108.1, 471.9 110.5
+Q 469.9 112.8, 466.2 112.8
+Q 462.4 112.8, 460.4 110.5
+Q 458.4 108.2, 458.4 104.0
+M 466.2 110.9
+Q 468.8 110.9, 470.1 109.2
+Q 471.6 107.4, 471.6 104.0
+Q 471.6 100.7, 470.1 99.0
+Q 468.8 97.3, 466.2 97.3
+Q 463.6 97.3, 462.2 99.0
+Q 460.8 100.6, 460.8 104.0
+Q 460.8 107.4, 462.2 109.2
+Q 463.6 110.9, 466.2 110.9
+' fill='#FF0000'/>
+</g><text x="310.00" y="310.00" text-anchor="middle" fill="#52687a" font-size="12">Hydrogen atoms on carbon are implicit.</text></g></svg>

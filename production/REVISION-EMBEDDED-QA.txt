@@ -1,0 +1,14 @@
+PASS 4 Daily Learning tiles
+PASS 8 toolkit tiles
+PASS 6 subjects
+PASS Home shell without loaded questions
+PASS Home 390 px no overflow
+PASS Static single-question view
+PASS Static feedback
+PASS Shared storage schema attempt write
+PASS Shared storage schema bookmark write
+PASS Static theme toggle
+PASS Palette counts
+PASS Read all
+PASS Static 390 px no overflow
+PASS No script exceptions in embedded checks

@@ -1,0 +1,151 @@
+{
+  "version": "1.0-review",
+  "purpose": "Internal functional testing; academic review pending",
+  "target": 50000,
+  "loadedCount": 52439,
+  "productionDraftCount": 52409,
+  "demoCount": 30,
+  "visualProductionCount": 5212,
+  "approvedCount": 0,
+  "productionBatches": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+  ],
+  "packs": [
+    {
+      "id": "DEMO",
+      "subject": "DEMO",
+      "count": 30,
+      "demo": true
+    },
+    {
+      "id": "B01",
+      "subject": "BIO11",
+      "count": 3425,
+      "demo": false
+    },
+    {
+      "id": "B02",
+      "subject": "BIO11",
+      "count": 3425,
+      "demo": false
+    },
+    {
+      "id": "B03",
+      "subject": "BIO11",
+      "count": 3425,
+      "demo": false
+    },
+    {
+      "id": "B04",
+      "subject": "BIO11",
+      "count": 3425,
+      "demo": false
+    },
+    {
+      "id": "B05",
+      "subject": "BIO12",
+      "count": 3750,
+      "demo": false
+    },
+    {
+      "id": "B06",
+      "subject": "BIO12",
+      "count": 3750,
+      "demo": false
+    },
+    {
+      "id": "B07",
+      "subject": "BIO12",
+      "count": 3800,
+      "demo": false
+    },
+    {
+      "id": "B08",
+      "subject": "PHY11",
+      "count": 3125,
+      "demo": false
+    },
+    {
+      "id": "B09",
+      "subject": "PHY11",
+      "count": 3125,
+      "demo": false
+    },
+    {
+      "id": "B10",
+      "subject": "PHY12",
+      "count": 3125,
+      "demo": false
+    },
+    {
+      "id": "B11",
+      "subject": "PHY12",
+      "count": 3125,
+      "demo": false
+    },
+    {
+      "id": "B12",
+      "subject": "CHM11",
+      "count": 3000,
+      "demo": false
+    },
+    {
+      "id": "B13",
+      "subject": "CHM11",
+      "count": 3000,
+      "demo": false
+    },
+    {
+      "id": "B14",
+      "subject": "CHM12",
+      "count": 3250,
+      "demo": false
+    },
+    {
+      "id": "B15",
+      "subject": "CHM12",
+      "count": 3250,
+      "demo": false
+    },
+    {
+      "id": "VIS-BIO11",
+      "subject": "BIO11",
+      "count": 1086,
+      "demo": false
+    },
+    {
+      "id": "VIS-BIO12",
+      "subject": "BIO12",
+      "count": 914,
+      "demo": false
+    },
+    {
+      "id": "VIS-CHM11",
+      "subject": "CHM11",
+      "count": 261,
+      "demo": false
+    },
+    {
+      "id": "VIS-CHM12",
+      "subject": "CHM12",
+      "count": 148,
+      "demo": false
+    }
+  ],
+  "warnings": [],
+  "extensionSlots": 32
+}

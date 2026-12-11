@@ -1,2 +1,1 @@
-/* Reserved update slot; replace only with an authorized NEETScore update pack. */
-window.NEETRegisterCatalog("slot-002",[]);
+window.NEETRegisterCatalog("slot-002",[{"id": "VIS-BIO12", "count": 914, "subject": "BIO12", "demo": false, "chunks": [{"path": "data/packs/VIS-BIO12/part-001.js", "key": "VIS-BIO12/part-001.js", "count": 250}, {"path": "data/packs/VIS-BIO12/part-002.js", "key": "VIS-BIO12/part-002.js", "count": 250}, {"path": "data/packs/VIS-BIO12/part-003.js", "key": "VIS-BIO12/part-003.js", "count": 250}, {"path": "data/packs/VIS-BIO12/part-004.js", "key": "VIS-BIO12/part-004.js", "count": 164}]}]);

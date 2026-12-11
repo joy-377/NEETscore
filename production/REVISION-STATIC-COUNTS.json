@@ -1,0 +1,16 @@
+{
+  "questions": 52409,
+  "sets": 1985,
+  "hubs": 2209,
+  "minimum": 15,
+  "maximum": 44,
+  "visual": 5212,
+  "subjects": {
+    "BIO11": 14786,
+    "BIO12": 12214,
+    "PHY11": 6250,
+    "PHY12": 6250,
+    "CHM11": 6261,
+    "CHM12": 6648
+  }
+}
