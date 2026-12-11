@@ -1,0 +1,99 @@
+NEETScore Batch 14 | Chemistry XII | 3,250 draft records
+
+{
+  "count": 3250,
+  "microtopicGroups": 130,
+  "chapterCounts": {
+    "Solutions": 500,
+    "Electrochemistry": 550,
+    "Chemical Kinetics": 450,
+    "P-Block Elements (Groups 15–18)": 300,
+    "The d- and f-Block Elements": 700,
+    "Coordination Compounds": 750
+  },
+  "difficultyCounts": {
+    "Easy": 774,
+    "Medium": 2248,
+    "Hard": 228,
+    "Rank Booster": 0
+  },
+  "questionTypeCounts": {
+    "Single correct statement": 614,
+    "Incorrect statement": 395,
+    "2-statement reasoning": 1010,
+    "3-statement reasoning": 360,
+    "Numerical": 640,
+    "Concept application": 96,
+    "Graph-based numerical": 50,
+    "Electronic configuration": 15,
+    "Nomenclature": 10,
+    "Diagram interpretation": 60
+  },
+  "generationMethodCounts": {
+    "structured_conceptual": 2379,
+    "parameterised_numerical": 690,
+    "authored_conceptual": 46,
+    "data_driven_application": 75,
+    "generated_structure_reasoning": 60
+  },
+  "conceptPairs": 650,
+  "numericCount": 690,
+  "explicitExpressionRecalculationPass": 630,
+  "wrongOptionExplanations": 7680,
+  "visualCount": 110,
+  "distinctVisualContents": 100,
+  "correctOptionDistribution": {
+    "D": 812,
+    "A": 813,
+    "C": 812,
+    "B": 813
+  },
+  "variantFamilies": 2573,
+  "priorProductionRecordsChecked": 32825,
+  "priorDemoRecordsChecked": 30,
+  "exactStemDuplicates": 0,
+  "idDuplicates": 0,
+  "crossBankIdDuplicates": 0,
+  "crossBankExactStemCollisions": 0,
+  "crossBankCollisionRecords": [],
+  "highSimilarityNearestNeighbourPairs": 439,
+  "highSimilarityPairsBothVisual": 165,
+  "groupsWithEasyMediumHard": 45,
+  "scopeCounts": {
+    "NEET 2026 unit concept mapping": 2950,
+    "NCERT solubility; Henry law also NEET Unit 6": 25,
+    "Nernst application: concentration cell, depth review": 25,
+    "NCERT electrolysis application; detailed products depth review": 25,
+    "NCERT Faraday calculations; not explicitly enumerated in 2026 Unit 7": 50,
+    "Fuel cells core; corrosion NCERT extension": 25,
+    "Unit 10 trends; first-element anomaly and illustrative hydrides": 75,
+    "Unit 10 trends; illustrative xenon compounds": 25,
+    "NEET 2026 Unit 11; examples and depth review": 25,
+    "NEET Unit 11 permanganate properties; medium-dependent example depth review": 25
+  }
+}
+
+LIMITATIONS / REVIEW QUEUE
+- 2,379 structured statement-based candidates reuse 650 curated true/misconception pairs. 690 numerical candidates include 630 generated expression-based cases plus other electron-balance/spin cases. 36 separately authored application questions are included; other data-driven and visual cases also reuse scenario families. The 3,250 records are not 3,250 independently authored distinct concepts.
+- 439 high-similarity within-chapter nearest-neighbour pairs (character TF-IDF, stem plus options, ≥0.90, up to 6 neighbours per record). 165 are both visual. Exact comparison with 32,825 prior production records found 0 stem collisions including any demo matches; no complete cross-bank semantic audit. Figure numbers distinguish visual records and are not proof of unique educational tasks.
+- Only 45 of 130 groups currently have all Easy/Medium/Hard labels. No Rank Booster label forced on standard calculations or multi-statement recall; difficulty calibration and quota correction pending.
+- Expression recalculation verifies the encoded relationships, not independent chemical derivation or independent teacher review. Source mapping is chapter-level, not printed-page or individual claim validation. Solutions accessible NCERT copy 2025–26; Electrochemistry, Kinetics, d/f and Coordination 2026–27. P-block groups 15–18 is a project-specific supplementary chapter mapped to official Unit 10 trends. Some textbook applications need depth/scope review; 2027 syllabus not verified.
+- 110 original diagram-bearing candidates; 100 distinct SVG contents. No external image reproduced. Not yet enough to fulfill the 1,200 Chemistry visual target.
+- Draft for academic review, not approved for publication. No website integration.
+
+Browser QA is recorded separately when executed.
+
+BROWSER QA
+LIMIT: file:// and intercepted HTTPS navigation blocked by administrator; using set_content for UI tests. Storage persistence not verified.
+PASS: Standalone HTML loaded via set_content in Linux Chromium, 3250 questions
+PASS: All six chapter counts match
+PASS: Micro-topic filter
+PASS: Last permanent ID jump
+PASS: Graph SVG decodes and renders
+PASS: Geometry SVG renders
+PASS: Practice answer, score +4, full wrong-option explanations
+PASS: Review note save and export
+PASS: Review note import
+PASS: No horizontal page overflow at 320, 390, 834, 1440 px
+PASS: No captured browser JavaScript errors
+Actual file://, Windows/Edge, and local-file storage persistence not tested.

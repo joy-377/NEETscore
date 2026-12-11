@@ -1,2 +1,2 @@
-// Local file mode intentionally makes no network requests. Hosted PWA mode is optional.
-if('serviceWorker' in navigator && /^https?:$/.test(location.protocol)) navigator.serviceWorker.register('./sw.js').catch(console.warn);
+/* Hosted-only PWA; do not rely on Service Workers for file://. */
+(()=>{if(!('serviceWorker' in navigator)||!/^https?:$/.test(location.protocol))return;let initial=!!navigator.serviceWorker.controller,reloading=false;navigator.serviceWorker.addEventListener('controllerchange',()=>{if(initial&&!reloading){reloading=true;location.reload()}});navigator.serviceWorker.register('./sw.js',{updateViaCache:'none'}).then(r=>r.update()).catch(e=>console.warn('PWA registration unavailable:',e.message));})();

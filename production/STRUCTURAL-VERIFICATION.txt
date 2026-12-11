@@ -1,0 +1,135 @@
+PASS: original base records unchanged; all installed question IDs are unique.
+Total: 50030 Production: 50000 Demo: 30
+By subject: {'BIO11': 13705, 'PHY11': 6255, 'CHM11': 6005, 'BIO12': 11305, 'PHY12': 6255, 'CHM12': 6505}
+All referenced image files validated: 2618
+Used extension slots: []
+Installed packs: [{'pack': 'DEMO', 'count': 30, 'subject': 'DEMO'}, {'pack': 'B01', 'count': 3425, 'subject': 'BIO11'}, {'pack': 'B02', 'count': 3425, 'subject': 'BIO11'}, {'pack': 'B03', 'count': 3425, 'subject': 'BIO11'}, {'pack': 'B04', 'count': 3425, 'subject': 'BIO11'}, {'pack': 'B05', 'count': 3750, 'subject': 'BIO12'}, {'pack': 'B06', 'count': 3750, 'subject': 'BIO12'}, {'pack': 'B07', 'count': 3800, 'subject': 'BIO12'}, {'pack': 'B12', 'count': 3000, 'subject': 'CHM11'}, {'pack': 'B13', 'count': 3000, 'subject': 'CHM11'}, {'pack': 'B14', 'count': 3250, 'subject': 'CHM12'}, {'pack': 'B15', 'count': 3250, 'subject': 'CHM12'}, {'pack': 'B08', 'count': 3125, 'subject': 'PHY11'}, {'pack': 'B09', 'count': 3125, 'subject': 'PHY11'}, {'pack': 'B10', 'count': 3125, 'subject': 'PHY12'}, {'pack': 'B11', 'count': 3125, 'subject': 'PHY12'}]
+Structural check only. This does not constitute academic or copyright approval.
+
+{
+  "version": "1.0-review",
+  "purpose": "Internal functional testing; academic review pending",
+  "target": 50000,
+  "loadedCount": 50030,
+  "productionDraftCount": 50000,
+  "demoCount": 30,
+  "visualProductionCount": 2803,
+  "approvedCount": 0,
+  "productionBatches": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+  ],
+  "packs": [
+    {
+      "id": "DEMO",
+      "subject": "DEMO",
+      "count": 30,
+      "demo": true
+    },
+    {
+      "id": "B01",
+      "subject": "BIO11",
+      "count": 3425,
+      "demo": false
+    },
+    {
+      "id": "B02",
+      "subject": "BIO11",
+      "count": 3425,
+      "demo": false
+    },
+    {
+      "id": "B03",
+      "subject": "BIO11",
+      "count": 3425,
+      "demo": false
+    },
+    {
+      "id": "B04",
+      "subject": "BIO11",
+      "count": 3425,
+      "demo": false
+    },
+    {
+      "id": "B05",
+      "subject": "BIO12",
+      "count": 3750,
+      "demo": false
+    },
+    {
+      "id": "B06",
+      "subject": "BIO12",
+      "count": 3750,
+      "demo": false
+    },
+    {
+      "id": "B07",
+      "subject": "BIO12",
+      "count": 3800,
+      "demo": false
+    },
+    {
+      "id": "B08",
+      "subject": "PHY11",
+      "count": 3125,
+      "demo": false
+    },
+    {
+      "id": "B09",
+      "subject": "PHY11",
+      "count": 3125,
+      "demo": false
+    },
+    {
+      "id": "B10",
+      "subject": "PHY12",
+      "count": 3125,
+      "demo": false
+    },
+    {
+      "id": "B11",
+      "subject": "PHY12",
+      "count": 3125,
+      "demo": false
+    },
+    {
+      "id": "B12",
+      "subject": "CHM11",
+      "count": 3000,
+      "demo": false
+    },
+    {
+      "id": "B13",
+      "subject": "CHM11",
+      "count": 3000,
+      "demo": false
+    },
+    {
+      "id": "B14",
+      "subject": "CHM12",
+      "count": 3250,
+      "demo": false
+    },
+    {
+      "id": "B15",
+      "subject": "CHM12",
+      "count": 3250,
+      "demo": false
+    }
+  ],
+  "warnings": [],
+  "extensionSlots": 32
+}

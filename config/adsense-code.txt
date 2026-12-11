@@ -1,0 +1,10 @@
+MedSpore reference: exact publisher meta tag and ads.txt line recovered from the owner-supplied archive.
+<meta name="google-adsense-account" content="ca-pub-5839775677116272">
+google.com, pub-5839775677116272, DIRECT, f08c47fec0942fa0
+
+Standard Google AdSense script (not executed in this review build):
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5839775677116272" crossorigin="anonymous"></script>
+
+Only add/enable this on approved public educational pages after verifying site ownership,
+AdSense Ready status, applicable consent/privacy requirements, and editorial approval.
+Do not insert it into active quizzes, timed exams, internal review pages, or local tests.

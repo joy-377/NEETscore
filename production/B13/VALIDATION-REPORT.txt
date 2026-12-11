@@ -1,0 +1,70 @@
+NEETSCORE CHM11 BATCH 13 – REVIEW DRAFT
+
+{
+  "count": 3000,
+  "microtopicGroups": 120,
+  "chapterCounts": {
+    "Equilibrium": 850,
+    "Redox Reactions": 300,
+    "Organic Chemistry: Some Basic Principles and Techniques": 900,
+    "Hydrocarbons": 600,
+    "P-Block Elements (Groups 13 and 14)": 350
+  },
+  "difficultyCounts": {
+    "Easy": 327,
+    "Medium": 2446,
+    "Hard": 227,
+    "Rank Booster": 0
+  },
+  "questionTypeCounts": {
+    "Single correct statement": 355,
+    "Incorrect statement": 355,
+    "Two-statement reasoning": 710,
+    "Three-statement reasoning": 284,
+    "Concept application": 71,
+    "Numerical": 925,
+    "Diagram interpretation": 125,
+    "Structure nomenclature": 100,
+    "Structural comparison": 25,
+    "Structural reasoning": 25,
+    "Reaction prediction": 25
+  },
+  "generationMethodCounts": {
+    "structured_conceptual": 1704,
+    "authored_conceptual": 71,
+    "parameterised_numerical": 925,
+    "generated_structure_reasoning": 300
+  },
+  "conceptPairs": 356,
+  "variantFamilies": 490,
+  "numericalCount": 925,
+  "conceptualCount": 2075,
+  "wrongOptionExplanations": 6225,
+  "visualCount": 300,
+  "exactQuestionStemDuplicates": 0,
+  "idDuplicates": 0,
+  "priorRecordsChecked": 16430,
+  "crossBankIdDuplicates": 0,
+  "crossBankExactStemCollisions": 0,
+  "crossBankCollisionIds": [],
+  "numericalExpressionRecalculationPass": 925,
+  "highSimilarityPairs": 3311,
+  "distinctStructurePromptPairs": 1380,
+  "otherHighSimilarityPairs": 1931,
+  "groupsWithEasyMediumHard": 45,
+  "correctOptionDistribution": {
+    "C": 750,
+    "A": 750,
+    "B": 750,
+    "D": 750
+  }
+}
+
+LIMITATIONS
+- 1,704 statement-based practice variants built from 356 curated fact/misconception pairs; 925 parameterised numerical variants and 300 molecular-structure variants. In addition, 71 separately authored application scenarios. Full count is not 3,000 independently authored distinct concepts.
+- 1,931 high textual-similarity neighbour pairs need review; 1,380 additional identical common-prompt pairs involve different molecular structures. Screening is not a complete semantic-duplicate or copyright check.
+- Only 45 of 120 learning groups currently include Easy, Medium and Hard items. No Rank Booster label was forced onto routine practice. Difficulty quotas require later calibration.
+- Formula recalculation validates the encoded expressions, not an independent chemistry derivation; molecular graphs are RDKit-validated but systematic names and reasoning still need expert review.
+- Direct 2026–27 NCERT Equilibrium PDF was inaccessible; 2025–26 mirror text and official NEET 2026 syllabus were used. P-block is a supplementary group 13–14 module under the official syllabus; individual page, claim, distractor, and scope/depth verification remain pending.
+- This batch has 300 original structural visuals; no NCERT/coaching images copied. Chemistry visual quota remains incomplete.
+- Cross-batch exact normalized stem collisions: 0. No website integration; no publication approval.

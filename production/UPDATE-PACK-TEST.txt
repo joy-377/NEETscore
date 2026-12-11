@@ -1,0 +1,6 @@
+Created /mnt/data/final_neet_work/qa-extension/update.zip pack XBIO11-C4D31E5AFECC slot slot-001 questions 1 new assets 0
+PASS additive ZIP generated; pasted into test copy; original 50,030 unchanged; 1 fixture accepted; total 50,031. No core files overwritten.
+PASS pack builder rejected existing question ID.
+PASS missing extension data: entire extension rejected with warning; base 50,030 still available.
+PASS duplicate extension ID: base unaffected; extension rejected with diagnostic.
+PASS synthetic QA fixtures excluded from deliverable.

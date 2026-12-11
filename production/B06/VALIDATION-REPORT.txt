@@ -1,0 +1,74 @@
+NEETScore | BIO12 Batch 06 | review draft
+
+{
+  "count": 3750,
+  "chapterCounts": {
+    "Molecular Basis of Inheritance": 1300,
+    "Evolution": 900,
+    "Human Health and Disease": 1000,
+    "Microbes in Human Welfare": 500,
+    "Biotechnology: Principles and Processes": 50
+  },
+  "microtopics": 150,
+  "methods": {
+    "structured_concept_practice": 3599,
+    "authored_application": 61,
+    "parameterised_numerical": 90
+  },
+  "conceptAssociations": 750,
+  "difficultyCounts": {
+    "Easy": 1439,
+    "Medium": 1531,
+    "Hard": 780,
+    "Rank Booster": 0
+  },
+  "groupsWithAllThreeDifficulties": 150,
+  "optionPositions": {
+    "A": 938,
+    "C": 937,
+    "B": 938,
+    "D": 937
+  },
+  "typeCounts": {
+    "Direct": 750,
+    "Concept Application": 61,
+    "Conceptual": 689,
+    "Incorrect Match": 705,
+    "Paired Identification": 705,
+    "Statement": 750,
+    "Numerical": 90
+  },
+  "scopeCounts": {
+    "CORE MAPPED; DETAIL REVIEW": 3250,
+    "SUPPLEMENTARY REVIEW": 500
+  },
+  "wrongOptionExplanations": 10980,
+  "priorRecordsChecked": 36105,
+  "crossBankIdCollisionCount": 0,
+  "crossBankExactStemCollisionCount": 0,
+  "withinBankExactStemCollisionCount": 0,
+  "numericExpressionChecks": 90,
+  "similarityFlagCount": 46,
+  "similarityThreshold": 0.85,
+  "visualCount": 0,
+  "limitations": [
+    "3599 structured variants based on 750 authored concept associations; repeated recognition, reverse, paired, error and statement practice is intentional and is not 3,750 independently authored or semantically unique questions.",
+    "90 numerical variants from a limited number of formula families; expression cross-check is not independent expert derivation.",
+    "46 within-batch lexical nearest-neighbour pairs at cosine ≥ 0.85 (top four neighbours per item); not exhaustive and no cross-bank semantic audit. Exact checks only across 36,105 prior records.",
+    "150/150 groups contain Easy, Medium and Hard; difficulty labels provisional. Rank Booster quota unfilled. No difficulty label inflated to satisfy a target.",
+    "Official NCERT chapters 5, 7 and 9 opened; full chapter 6 and 8 PDFs unavailable. Topic-level references only, no individual claim or printed-page verification. Some supplementary detail requires NEET scope review. NEET 2027 not confirmed.",
+    "No licensed NCERT images; no visual questions credited. No independent teacher review or publication approval. No website changes."
+  ]
+}
+
+Browser QA: see browser-test-log.txt if available.
+
+HTML / JSON embedded data identical, contiguous ID check passed.
+file:// and synthetic HTTP navigation blocked by administrator; actual standalone HTML inserted with page.set_content: 3750 questions.
+Five chapter filters and representative 25-question micro-topic filters passed.
+Last ID jump, ID search, correct scoring +4, full option explanations passed.
+Reload and localStorage persistence not tested (opaque origin).
+Review note save, export, re-import passed.
+Numerical formula and worked solution appear, wrong-option boxes omitted.
+320, 390, 834, 1440 px viewports: no document horizontal overflow.
+No page JavaScript errors during tested flows. Windows/Edge, browser restart, real mobile device not tested.

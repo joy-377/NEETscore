@@ -1,0 +1,99 @@
+NEETScore | PHY12-B11 | 3,125 record review draft
+
+{
+  "count": 3125,
+  "chapterCounts": {
+    "Electromagnetic Induction": 75,
+    "Alternating Current": 450,
+    "Electromagnetic Waves": 250,
+    "Ray Optics and Optical Instruments": 650,
+    "Wave Optics": 350,
+    "Dual Nature of Radiation and Matter": 350,
+    "Atoms": 300,
+    "Nuclei": 250,
+    "Semiconductor Electronics": 450
+  },
+  "microtopicGroups": 125,
+  "difficultyCounts": {
+    "Easy": 759,
+    "Medium": 1337,
+    "Hard": 1029,
+    "Rank Booster": 0
+  },
+  "methods": {
+    "parameterised_numerical": 2325,
+    "structured_conceptual": 145,
+    "structured_statement_practice": 580,
+    "parameterised_logic": 75
+  },
+  "questionTypeCounts": {
+    "Numerical": 1600,
+    "Visual numerical": 725,
+    "Conceptual": 145,
+    "Statement": 580,
+    "Visual conceptual": 75
+  },
+  "correctOptionDistribution": {
+    "C": 781,
+    "A": 782,
+    "B": 781,
+    "D": 781
+  },
+  "numericalCount": 2325,
+  "wrongOptionExplanations": 2400,
+  "visualCount": 800,
+  "distinctVisualCount": 709,
+  "scopeCounts": {
+    "Core": 2975,
+    "Application / waveform mean and RMS calculations": 75,
+    "Application / optical-fibre quantitative extension": 25,
+    "Application / interference visibility extension": 25,
+    "Application / photodiode responsivity extension": 25
+  },
+  "groupsWithAllThreeDifficulties": 66,
+  "variantFamilies": 786,
+  "repeatFamilyCount": 467,
+  "genericFallbackDistractorSlots": 8,
+  "priorRecordsChecked": 43655,
+  "crossBankIdCollisionCount": 0,
+  "crossBankQuestionDataCollisionCount": 0,
+  "withinBankQuestionDataCollisionCount": 0,
+  "repeatedPlainStemExtraCount": 712,
+  "arithmeticRecalculationCount": 2325,
+  "limitations": [
+    "2,325 numerical items reuse 279 authored calculation/target families; they are parameterised practice variants, not independently authored problems.",
+    "725 conceptual items reuse 145 curated fact/misconception pairs; statement combinations require academic review.",
+    "75 logic-circuit items are generated from gate combinations and evaluated truth values.",
+    "467 repeated variant families are listed in the review queue; full semantic duplicate detection is pending. 712 extra repeated plain stems are intended diagram-data variants, checked as question+visual data combinations.",
+    "8 generic numeric distractor slots were needed after rounding or collision screening; distractor quality remains pending.",
+    "Only 66/125 micro-topics include Easy, Medium and Hard labels; no Rank Booster label was forced. Difficulty tags are provisional.",
+    "2026 syllabus baseline; 2027 syllabus not verified. Some application extensions are separately tagged. Experimental skills need a dedicated cross-batch coverage review.",
+    "NCERT chapter-level references and original practice; Nuclei and Semiconductor chapter copies available as 2025–26 reprints. Special diodes, logic gates, polarisation mapped to NTA scope. No claim of exact page mapping or independent teacher approval.",
+    "Visual schematics are original, not textbook figures; individual diagram/solution quality and accessibility need review."
+  ],
+  "status": "Count-complete review draft; independent academic approval pending"
+}
+
+HTML and JSON payload parity: PASS.
+
+BROWSER QA
+Direct file:// blocked or failed: Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at file:///mnt/data/NEET_PHY12_Batch11_3125_DRAFT.html
+Call log:
+  - navigating to "file:///mnt/data/NEET_PHY12_Batch11_3125_DRAFT.html", waiting until "load"
+
+Loopback navigation unavailable: Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at http://127.0.0.1:38841/NEET_PHY12_Batch11_3125_DRAFT.html
+Call log:
+  - navigating to "http://127.0.0.1:38841/NEET_PHY12_Batch11_3125_DRAFT.html", waiting until "load"
+
+Embedded HTML browser: PASS.
+Complete count and ID range: PASS.
+All nine chapter counts and 25-question micro-topic filter: PASS.
+Final ID jump: PASS.
+Practice submission and +4 scoring: PASS.
+Embedded SVG rendering and worked solution: PASS.
+Logic circuit and full wrong-option explanations: PASS.
+Review notes export/import: PASS.
+Portable JSON export including diagrams: PASS.
+No horizontal overflow at 320, 390, 834 and 1440 px: PASS.
+No uncaught JavaScript errors during tested flows: PASS.
+Real Windows and cross-browser testing / browser restart not performed.

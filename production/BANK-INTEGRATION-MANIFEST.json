@@ -1,0 +1,193 @@
+{
+  "version": "1.0-review",
+  "productionDraftCount": 50000,
+  "demoCount": 30,
+  "loadedCount": 50030,
+  "visualProductionCount": 2803,
+  "approvedCount": 0,
+  "target": 50000,
+  "productionBatches": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+  ],
+  "chapterCount": 82,
+  "microtopicCount": 1985,
+  "distinctSVGFiles": 2618,
+  "dataChunkCount": 205,
+  "extensionSlots": 32,
+  "questionRecordDigest": "e7677c9b0ebe6899a06429507f31c98fd3575294c17376a4c3b8a433453ce4c9",
+  "subjectCounts": {
+    "BIO11": 13700,
+    "BIO12": 11300,
+    "PHY11": 6250,
+    "PHY12": 6250,
+    "CHM11": 6000,
+    "CHM12": 6500
+  },
+  "difficultyCounts": {
+    "Easy": 13935,
+    "Medium": 25834,
+    "Hard": 9189,
+    "Rank Booster": 1042
+  },
+  "packs": [
+    {
+      "pack": "DEMO",
+      "subject": "DEMO",
+      "count": 30,
+      "visualCount": 3,
+      "chunks": 1,
+      "idFirst": "NEET-BIO11-000001",
+      "idLast": "NEET-CHM12-000005"
+    },
+    {
+      "pack": "B01",
+      "subject": "BIO11",
+      "count": 3425,
+      "visualCount": 0,
+      "chunks": 14,
+      "idFirst": "NEET-BIO11-000006",
+      "idLast": "NEET-BIO11-003430"
+    },
+    {
+      "pack": "B02",
+      "subject": "BIO11",
+      "count": 3425,
+      "visualCount": 0,
+      "chunks": 14,
+      "idFirst": "NEET-BIO11-003431",
+      "idLast": "NEET-BIO11-006855"
+    },
+    {
+      "pack": "B03",
+      "subject": "BIO11",
+      "count": 3425,
+      "visualCount": 0,
+      "chunks": 14,
+      "idFirst": "NEET-BIO11-006856",
+      "idLast": "NEET-BIO11-010280"
+    },
+    {
+      "pack": "B04",
+      "subject": "BIO11",
+      "count": 3425,
+      "visualCount": 0,
+      "chunks": 14,
+      "idFirst": "NEET-BIO11-010281",
+      "idLast": "NEET-BIO11-013705"
+    },
+    {
+      "pack": "B05",
+      "subject": "BIO12",
+      "count": 3750,
+      "visualCount": 0,
+      "chunks": 15,
+      "idFirst": "NEET-BIO12-000006",
+      "idLast": "NEET-BIO12-003755"
+    },
+    {
+      "pack": "B06",
+      "subject": "BIO12",
+      "count": 3750,
+      "visualCount": 0,
+      "chunks": 15,
+      "idFirst": "NEET-BIO12-003756",
+      "idLast": "NEET-BIO12-007505"
+    },
+    {
+      "pack": "B07",
+      "subject": "BIO12",
+      "count": 3800,
+      "visualCount": 0,
+      "chunks": 16,
+      "idFirst": "NEET-BIO12-007506",
+      "idLast": "NEET-BIO12-011305"
+    },
+    {
+      "pack": "B08",
+      "subject": "PHY11",
+      "count": 3125,
+      "visualCount": 349,
+      "chunks": 13,
+      "idFirst": "NEET-PHY11-000006",
+      "idLast": "NEET-PHY11-003130"
+    },
+    {
+      "pack": "B09",
+      "subject": "PHY11",
+      "count": 3125,
+      "visualCount": 288,
+      "chunks": 13,
+      "idFirst": "NEET-PHY11-003131",
+      "idLast": "NEET-PHY11-006255"
+    },
+    {
+      "pack": "B10",
+      "subject": "PHY12",
+      "count": 3125,
+      "visualCount": 575,
+      "chunks": 13,
+      "idFirst": "NEET-PHY12-000006",
+      "idLast": "NEET-PHY12-003130"
+    },
+    {
+      "pack": "B11",
+      "subject": "PHY12",
+      "count": 3125,
+      "visualCount": 800,
+      "chunks": 13,
+      "idFirst": "NEET-PHY12-003131",
+      "idLast": "NEET-PHY12-006255"
+    },
+    {
+      "pack": "B12",
+      "subject": "CHM11",
+      "count": 3000,
+      "visualCount": 15,
+      "chunks": 12,
+      "idFirst": "NEET-CHM11-000006",
+      "idLast": "NEET-CHM11-003005"
+    },
+    {
+      "pack": "B13",
+      "subject": "CHM11",
+      "count": 3000,
+      "visualCount": 300,
+      "chunks": 12,
+      "idFirst": "NEET-CHM11-003006",
+      "idLast": "NEET-CHM11-006005"
+    },
+    {
+      "pack": "B14",
+      "subject": "CHM12",
+      "count": 3250,
+      "visualCount": 110,
+      "chunks": 13,
+      "idFirst": "NEET-CHM12-000006",
+      "idLast": "NEET-CHM12-003255"
+    },
+    {
+      "pack": "B15",
+      "subject": "CHM12",
+      "count": 3250,
+      "visualCount": 366,
+      "chunks": 13,
+      "idFirst": "NEET-CHM12-003256",
+      "idLast": "NEET-CHM12-006505"
+    }
+  ],
+  "maxChunkBytes": 948727
+}

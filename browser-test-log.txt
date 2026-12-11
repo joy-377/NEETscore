@@ -1,62 +1,94 @@
-Direct file navigation unavailable: Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at file:///mnt/data/neet_replace_work/NEETScore/index.html
-Browser method: inlined HTML + actual scripts/styles (simulated storage)
-PASS 22,555 runtime questions
-PASS runtime unique IDs
+Embedded Chromium boot in 6.8 s (test harness, not normal load time)
+PASS 50,030 runtime records
+PASS 50,000 production records
+PASS No loader warnings
+PASS Unique IDs
+PASS 2,803 visual production records
+PASS BIO11 count
+PASS BIO12 count
+PASS PHY11 count
+PASS PHY12 count
+PASS CHM11 count
+PASS CHM12 count
 PASS Home fits 320px
 PASS Home fits 390px
 PASS Home fits 834px
 PASS Home fits 1440px
-PASS BIO11 chapter list
-PASS topic drilldown
-PASS subtopic to micro-topic drilldown
-PASS micro-topic practice available
-PASS Biology full distractor explanations
-PASS Biology short take
-PASS Biology +4 scoring
-PASS Physics formula and solution
-PASS Numerical omits distractor explanations
-PASS Physics +4 scoring
-PASS SVG question image element
-PASS SVG loads from bundled local asset
-PASS BIO11 has 10280 loaded records
-PASS PHY11 has 6255 loaded records
-PASS CHM11 has 6005 loaded records
-PASS BIO12 has 5 loaded records
-PASS PHY12 has 5 loaded records
-PASS CHM12 has 5 loaded records
-PASS New ID NEET-PHY11-006255 accessible by search
-PASS New ID NEET-CHM11-000006 accessible by search
-PASS New ID NEET-CHM11-003006 accessible by search
-PASS New ID NEET-CHM11-006005 accessible by search
-PASS NEET-PHY11-003681 academic image element
-PASS NEET-PHY11-003681 new bundled SVG decodes
-PASS NEET-PHY11-003681 explanation and takeaway
-PASS New Physics numerical solution
-PASS NEET-PHY11-003681 correct scoring
-PASS NEET-CHM11-000882 academic image element
-PASS NEET-CHM11-000882 new bundled SVG decodes
-PASS NEET-CHM11-000882 explanation and takeaway
-PASS NEET-CHM11-000882 correct scoring
-PASS NEET-CHM11-004856 academic image element
-PASS NEET-CHM11-004856 new bundled SVG decodes
-PASS NEET-CHM11-004856 explanation and takeaway
-PASS Chemistry structure full wrong-option text
-PASS NEET-CHM11-004856 correct scoring
-PASS Chemistry populated chapter navigation
-PASS Physics expanded chapter navigation
-PASS Custom visual selection
+PASS Six compact subject cards
+PASS Biology 12 chapters
+PASS Chapter to micro-topic navigation
+PASS Micro-topic practice
+PASS Question reachable NEET-BIO11-003430
+PASS Four options NEET-BIO11-003430
+PASS Question reachable NEET-BIO11-006855
+PASS Four options NEET-BIO11-006855
+PASS Question reachable NEET-BIO11-010280
+PASS Four options NEET-BIO11-010280
+PASS Question reachable NEET-BIO11-013705
+PASS Four options NEET-BIO11-013705
+PASS Question reachable NEET-BIO12-003755
+PASS Four options NEET-BIO12-003755
+PASS Question reachable NEET-BIO12-007505
+PASS Four options NEET-BIO12-007505
+PASS Question reachable NEET-BIO12-011305
+PASS Four options NEET-BIO12-011305
+PASS Question reachable NEET-PHY11-003130
+PASS Four options NEET-PHY11-003130
+PASS Question reachable NEET-PHY11-006255
+PASS Four options NEET-PHY11-006255
+PASS Question reachable NEET-PHY12-003130
+PASS Four options NEET-PHY12-003130
+PASS Question reachable NEET-PHY12-006255
+PASS Four options NEET-PHY12-006255
+PASS Question reachable NEET-CHM11-003005
+PASS Four options NEET-CHM11-003005
+PASS Question reachable NEET-CHM11-006005
+PASS Four options NEET-CHM11-006005
+PASS Question reachable NEET-CHM12-003255
+PASS Four options NEET-CHM12-003255
+PASS Question reachable NEET-CHM12-006505
+PASS Four options NEET-CHM12-006505
+PASS Question reachable NEET-BIO11-000006
+PASS Biology full distractor text
+PASS Biology takeaway
+PASS Correct +4 scoring
+PASS Question reachable NEET-PHY11-000706
+PASS Actual diagram renders
+PASS PHY11 explanation
+PASS PHY11 scoring
+PASS Question reachable NEET-PHY12-000056
+PASS Actual diagram renders
+PASS PHY12 explanation
+PASS PHY12 scoring
+PASS Question reachable NEET-CHM11-000882
+PASS Actual diagram renders
+PASS CHM11 explanation
+PASS CHM11 scoring
+PASS Question reachable NEET-CHM12-000226
+PASS Actual diagram renders
+PASS CHM12 explanation
+PASS CHM12 scoring
+PASS Question reachable NEET-PHY12-003131
+PASS Numerical formula & solution
+PASS Incorrect -1 scoring
+PASS Expandable custom tree
+PASS Visual filter count
 PASS Custom fits 390px
 PASS Custom fits 834px
 PASS Custom fits 1440px
-PASS Custom filtered session begins with visual
-PASS Daily ten-question player
-PASS Previous date Daily available
-PASS Daily answer persists across date switch
-PASS Timed 30-question mixed Mini Mock
-PASS Timed result
-PASS Chapter Insight metrics
-PASS Paginated search <=60 records
-PASS Dark theme setting saved
-PASS Bookmark saved to storage interface
-Real file-origin persistence/reload not tested in inlined harness.
+PASS Daily 10 questions
+PASS Four date tabs
+PASS Daily response restored
+PASS Full mock configuration
+PASS Timed full mock
+PASS 90/45/45 blueprint
+PASS Session resume
+PASS Full mock result
+PASS Chapter-wise insight
+PASS Sign-in placeholder
+PASS Pack status
+PASS Search pagination
+PASS Dark theme
+PASS Flashcards
+PASS Progress backup exports
 PASS No uncaught JS errors: []

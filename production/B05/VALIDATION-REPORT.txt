@@ -1,0 +1,27 @@
+NEETSCORE BIO12 MASTER BATCH 05 — VALIDATION REPORT
+DRAFT FOR ACADEMIC REVIEW.
+
+COUNT AND STRUCTURE
+3,750 items across 150 groups × 25; 5 chapter groups. IDs NEET-BIO12-000006 through NEET-BIO12-003755.
+No new exact normalized stem or ID collision with 25,950 prior production records and 30 demo records.
+All answer options, answer index and full wrong-option label/text mapping validated. 10,758 mapped conceptual distractor explanations.
+Chapter counts: {'Sexual Reproduction in Flowering Plants': 1000, 'Human Reproduction': 950, 'Reproductive Health': 500, 'Principles of Inheritance and Variation': 1250, 'Molecular Basis of Inheritance': 50}
+Difficulty estimates: {'Easy': 1200, 'Medium': 1948, 'Hard': 602, 'Rank Booster': 0}
+Question types: {'Concept Application': 150, 'Direct': 1200, 'Statement': 833, 'Paired Identification': 555, 'Match': 564, 'Incorrect Match': 284, 'Numerical': 164}
+Methods: {'authored_application': 150, 'structured_concept_practice': 3436, 'parameterised_numerical': 164}
+Correct option positions: {'C': 937, 'B': 938, 'A': 938, 'D': 937}
+Scope: {'CORE': 1505, 'MIXED': 2195, 'SUPPLEMENTARY': 50}
+All 150 microtopics contain Easy, Medium and Hard tagged records. Rank Booster count below the provisional quota; no relabelling to meet target.
+TF-IDF stem similarity >= 0.80: 478 pairs (478 within batch; 0 with previous BIO11 batches). All flags preserved. This is a lexical screen, not a semantic uniqueness or factual validation guarantee.
+
+LIMITATIONS
+- 3,436 structured concept variants from 900 concept associations, 150 authored applications, 164 parameterised numerical items. Full count is not a count of independently authored exam questions.
+- Lexical TF-IDF threshold 0.80 flagged 478 pairs (478 within, 0 earlier Biology). Review queue preserved; paraphrase-level and semantic duplicates may remain.
+- Current official PDFs for chapters 1, 2 and 4 could not be opened; older/indexed text used for partial context. Printed page citations and item-level fact/distractor verification are pending.
+- Difficulty tags are provisional. Rank Booster target is not met; no arbitrary relabeling. Independent teacher/subject-expert review is pending.
+- Mixed and supplementary content is flagged, including detailed genetic variation or clinical context beyond expressly enumerated syllabus. Verify final exam-year scope before publishing.
+- No NCERT image reproduced or counted; visual rights still pending. Numeric exercises use standard idealised assumptions and exact fractions; independent academic checking remains open.
+- Original website and prior batches unchanged. This is an offline review draft, not release-approved.
+
+PROJECT
+Total 29,700/50,000 draft records excluding demos. Visual questions generated previously: 952/10,000. Website unchanged (22,525 production records in last website ZIP). Next uncovered subjects: Physics 12 and Chemistry 12.

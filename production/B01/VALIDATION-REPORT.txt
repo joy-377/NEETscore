@@ -1,0 +1,22 @@
+NEETScore Batch 01 - Validation
+
+STRUCTURAL PASS
+- 3425 unique IDs and exact normalized stems, contiguous 000006-003430
+- Existing 210 authored question stems/options/answers preserved
+- 122 micro-topic groups, 15-30 items each, each with Easy/Medium/Hard
+- 13700 option entries, 10275 mapped wrong-option explanations, 3425 short takes
+- Answer position counts A=857, B/C/D=856 each
+- Chapter and editorial difficulty quotas matched
+- 138 high-similarity pairs (TF-IDF cosine >=0.80) flagged, not cleared; semantic duplication and distractor ambiguity require review
+
+ACADEMIC STATUS: 0 expert-approved. 210 prior authored items and 3215 structured practice candidates. The 648 concept associations intentionally recur across practice types. Generated factual claims and exact edition/page mapping remain subject to independent verification. Some detailed examples may exceed the intended NCERT emphasis. No actual PYQ reproductions or licensed NCERT images.
+
+BROWSER QA
+Local navigation failed: Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at file:///mnt/data/NEET_BIO11_Batch01_3425_DRAFT.html
+Call log:
+  - navigating to "file:///mnt/data/NEET_BIO11_Batch01_3425_DRAFT.html", waiting until "lo
+Render mode: browser set_content exact HTML
+PASS: 3425 count, chapter and micro filters, scoring, notes import/export, last-ID jump, JSON export identical, theme, formulas, responsive widths 1440/834/390/320. JS errors: []
+Local persistence after browser restart: not tested.
+
+Website baseline remains untouched.

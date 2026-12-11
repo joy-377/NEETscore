@@ -1,0 +1,318 @@
+NEETScore / Batch 15 structural validation (not academic approval)
+{
+  "count": 3250,
+  "chapterCounts": {
+    "Coordination Compounds": 300,
+    "Haloalkanes and Haloarenes": 450,
+    "Alcohols, Phenols and Ethers": 450,
+    "Aldehydes, Ketones and Carboxylic Acids": 650,
+    "Amines": 450,
+    "Biomolecules": 350,
+    "Practical Chemistry": 600
+  },
+  "microtopicGroups": 130,
+  "difficultyCounts": {
+    "Easy": 1189,
+    "Medium": 1957,
+    "Hard": 104,
+    "Rank Booster": 0
+  },
+  "methods": {
+    "structured_conceptual": 2622,
+    "authored_conceptual": 115,
+    "parameterised_numerical": 147,
+    "generated_structure_reasoning": 366
+  },
+  "questionTypeCounts": {
+    "Two-statement assessment": 1011,
+    "Three-statement assessment": 511,
+    "Single correct statement": 560,
+    "Incorrect statement": 540,
+    "Concept application": 115,
+    "Numerical": 147,
+    "Structure-based reasoning": 366
+  },
+  "correctOptionDistribution": {
+    "C": 812,
+    "D": 812,
+    "A": 813,
+    "B": 813
+  },
+  "numericalCount": 147,
+  "wrongOptionExplanations": 9309,
+  "visualCount": 366,
+  "distinctVisualCount": 181,
+  "scopeCounts": {
+    "NEET 2026 unit mapping; individual depth review": 2850,
+    "CFT quantitative CFSE depth review": 25,
+    "Metal carbonyl bonding / NCERT extension": 25,
+    "Formation constants / depth review": 25,
+    "Organometallic coupling / scope depth review": 25,
+    "Mechanistic detail / depth review": 25,
+    "Sulphonation temperature effect / depth review": 25,
+    "Intermolecular dehydration / depth review": 25,
+    "Ether cleavage / NCERT reaction depth review": 25,
+    "Anisole reactions / NCERT reaction depth review": 25,
+    "Named preparation routes / depth review": 25,
+    "Bisulphite addition / NCERT depth review": 25,
+    "Acetal chemistry / NCERT extension": 25,
+    "Comparative inductive effects / depth review": 25,
+    "Anomer/mutarotation detail / depth review": 25,
+    "Reducing sugar mechanism / depth review": 25,
+    "General experimental error/safety / supplementary review": 25
+  },
+  "groupsWithAllThreeDifficulties": 57,
+  "variantFamilies": 2807,
+  "repeatFamilyCount": 70,
+  "priorRecordsChecked": 46780,
+  "crossBankIdCollisionCount": 0,
+  "crossBankQuestionDataCollisionCount": 0,
+  "withinBankQuestionDataCollisionCount": 0,
+  "crossBankExactPlainStemMatches": 0,
+  "repeatedPlainStemExtraCount": 0,
+  "similarityPairs": 675,
+  "similarityBothVisual": 535,
+  "arithmeticRecalculationCount": 147,
+  "status": "Full count review draft; independent academic approval pending",
+  "limitations": [
+    "2,622 structured practice variants generated from 650 curated fact/misconception pairs; 115 authored application cases; 147 encoded numerical practice cases; 366 original structure-reading and reaction prediction cases. Not 3,250 independently written unique concepts.",
+    "675 high-text-similarity pairs (within chapter, character TF-IDF >= 0.90, up to five non-self neighbours per item). 70 repeated variant families and 0 repeated exact plain stems. These are review flags, not proof of academic duplication or uniqueness. Complete cross-bank semantic review pending.",
+    "57/130 groups contain Easy, Medium and Hard labels. Difficulty is provisional; Rank Booster and target balance not forced.",
+    "147 encoded numeric items validated by a second expression. This tests arithmetic consistency, not independent chemical derivation or teacher review. Reaction products and classifications are author-specified; RDKit parses and draws input molecular graphs, it does not verify reaction yield or mechanism.",
+    "NEET 2026 baseline; six official NCERT 2026-27 chapter PDFs inspected at chapter/objective level. Practical chemistry mapped from NTA Unit 20 and NCERT lab manual directory, not claim-by-claim manual validation. Additional NCERT/application depth marked separately. 2027 syllabus not verified.",
+    "366 visual MCQs, 181 unique canonical structure drawings. No textbook/coaching images reproduced. Chemistry/overall visual targets remain short. Biology NCERT image rights unresolved.",
+    "All records are review drafts, not publication approved. No website integration in this batch."
+  ]
+}
+
+MASTER BANK AUDIT
+{
+  "recordCount": 50000,
+  "approvedCount": 0,
+  "demoExcluded": 30,
+  "subjectCounts": {
+    "BIO11": 13700,
+    "BIO12": 11300,
+    "CHM11": 6000,
+    "CHM12": 6500,
+    "PHY11": 6250,
+    "PHY12": 6250
+  },
+  "subjectTargets": {
+    "BIO11": 13700,
+    "BIO12": 11300,
+    "PHY11": 6250,
+    "PHY12": 6250,
+    "CHM11": 6000,
+    "CHM12": 6500
+  },
+  "subjectIdRanges": {
+    "BIO11": {
+      "first": "NEET-BIO11-000006",
+      "last": "NEET-BIO11-013705",
+      "contiguous": true
+    },
+    "BIO12": {
+      "first": "NEET-BIO12-000006",
+      "last": "NEET-BIO12-011305",
+      "contiguous": true
+    },
+    "PHY11": {
+      "first": "NEET-PHY11-000006",
+      "last": "NEET-PHY11-006255",
+      "contiguous": true
+    },
+    "PHY12": {
+      "first": "NEET-PHY12-000006",
+      "last": "NEET-PHY12-006255",
+      "contiguous": true
+    },
+    "CHM11": {
+      "first": "NEET-CHM11-000006",
+      "last": "NEET-CHM11-006005",
+      "contiguous": true
+    },
+    "CHM12": {
+      "first": "NEET-CHM12-000006",
+      "last": "NEET-CHM12-006505",
+      "contiguous": true
+    }
+  },
+  "visualBySubject": {
+    "CHM11": 315,
+    "CHM12": 476,
+    "PHY11": 637,
+    "PHY12": 1375
+  },
+  "totalVisualCount": 2803,
+  "visualTarget": 10000,
+  "visualShortfall": 7197,
+  "difficultyCounts": {
+    "Easy": 13935,
+    "Medium": 25834,
+    "Hard": 9189,
+    "Rank Booster": 1042
+  },
+  "difficultyTargets": {
+    "Easy": 12500,
+    "Medium": 20000,
+    "Hard": 12500,
+    "Rank Booster": 5000
+  },
+  "distinctMicrotopicKeysBySubject": {
+    "BIO11": 533,
+    "BIO12": 452,
+    "CHM11": 240,
+    "CHM12": 260,
+    "PHY11": 250,
+    "PHY12": 250
+  },
+  "microtopicsOutside15To50BySubject": {
+    "BIO11": 0,
+    "BIO12": 0,
+    "CHM11": 0,
+    "CHM12": 0,
+    "PHY11": 0,
+    "PHY12": 0
+  },
+  "chapterCounts": {
+    "BIO11": {
+      "The Living World": 300,
+      "Biological Classification": 650,
+      "Plant Kingdom": 800,
+      "Animal Kingdom": 1050,
+      "Morphology of Flowering Plants": 900,
+      "Anatomy of Flowering Plants": 600,
+      "Structural Organisation in Animals": 800,
+      "Cell: The Unit of Life": 1150,
+      "Biomolecules": 900,
+      "Cell Cycle and Cell Division": 800,
+      "Photosynthesis in Higher Plants": 850,
+      "Respiration in Plants": 600,
+      "Plant Growth and Development": 600,
+      "Breathing and Exchange of Gases": 500,
+      "Body Fluids and Circulation": 750,
+      "Excretory Products and their Elimination": 550,
+      "Locomotion and Movement": 500,
+      "Neural Control and Coordination": 600,
+      "Chemical Coordination and Integration": 800
+    },
+    "BIO12": {
+      "Sexual Reproduction in Flowering Plants": 1000,
+      "Human Reproduction": 950,
+      "Reproductive Health": 500,
+      "Principles of Inheritance and Variation": 1250,
+      "Molecular Basis of Inheritance": 1350,
+      "Evolution": 900,
+      "Human Health and Disease": 1000,
+      "Microbes in Human Welfare": 500,
+      "Biotechnology: Principles and Processes": 1100,
+      "Biotechnology and Its Applications": 700,
+      "Organisms and Populations": 800,
+      "Ecosystem": 650,
+      "Biodiversity and Conservation": 600
+    },
+    "CHM11": {
+      "Some Basic Concepts of Chemistry": 650,
+      "Structure of Atom": 450,
+      "Classification of Elements and Periodicity in Properties": 500,
+      "Chemical Bonding and Molecular Structure": 850,
+      "Thermodynamics": 550,
+      "Equilibrium": 850,
+      "Redox Reactions": 300,
+      "Organic Chemistry: Some Basic Principles and Techniques": 900,
+      "Hydrocarbons": 600,
+      "P-Block Elements (Groups 13 and 14)": 350
+    },
+    "CHM12": {
+      "Solutions": 500,
+      "Electrochemistry": 550,
+      "Chemical Kinetics": 450,
+      "P-Block Elements (Groups 15–18)": 300,
+      "The d- and f-Block Elements": 700,
+      "Coordination Compounds": 1050,
+      "Haloalkanes and Haloarenes": 450,
+      "Alcohols, Phenols and Ethers": 450,
+      "Aldehydes, Ketones and Carboxylic Acids": 650,
+      "Amines": 450,
+      "Biomolecules": 350,
+      "Practical Chemistry": 600
+    },
+    "PHY11": {
+      "Gravitation": 450,
+      "Mechanical Properties of Solids": 250,
+      "Mechanical Properties of Fluids": 450,
+      "Thermal Properties of Matter": 350,
+      "Thermodynamics": 450,
+      "Kinetic Theory": 300,
+      "Oscillations": 500,
+      "Waves": 400,
+      "Units and Measurements": 600,
+      "Motion in a Straight Line": 400,
+      "Motion in a Plane": 400,
+      "Laws of Motion": 550,
+      "Work, Energy and Power": 450,
+      "System of Particles and Rotational Motion": 700
+    },
+    "PHY12": {
+      "Electric Charges and Fields": 450,
+      "Electrostatic Potential and Capacitance": 650,
+      "Current Electricity": 750,
+      "Moving Charges and Magnetism": 600,
+      "Magnetism and Matter": 300,
+      "Electromagnetic Induction": 450,
+      "Alternating Current": 450,
+      "Electromagnetic Waves": 250,
+      "Ray Optics and Optical Instruments": 650,
+      "Wave Optics": 350,
+      "Dual Nature of Radiation and Matter": 350,
+      "Atoms": 300,
+      "Nuclei": 250,
+      "Semiconductor Electronics": 450
+    }
+  },
+  "priorFileCounts": {
+    "NEET_BIO11_Batch01_3425_DRAFT.json": 3425,
+    "NEET_BIO11_Batch02_3425_DRAFT.json": 3425,
+    "NEET_BIO11_Batch03_3425_DRAFT.json": 3425,
+    "NEET_BIO11_Batch04_3425_DRAFT.json": 3425,
+    "NEET_BIO12_Batch05_3750_DRAFT.json": 3750,
+    "NEET_BIO12_Batch06_3750_DRAFT.json": 3750,
+    "NEET_BIO12_Batch07_3800_DRAFT.json": 3800,
+    "NEET_CHM11_Batch12_3000_DRAFT.json": 3000,
+    "NEET_CHM11_Batch13_3000_DRAFT.json": 3000,
+    "NEET_CHM12_Batch14_3250_DRAFT.json": 3250,
+    "NEET_PHY11_Batch09_3125_DRAFT.json": 3125,
+    "NEET_PHY12_Batch10_3125_DRAFT.json": 3125,
+    "NEET_PHY12_Batch11_3125_DRAFT.json": 3125,
+    "NEET_PHY11_Batch08_3125/questions.json": 3125
+  },
+  "lastBatchCount": 3250,
+  "exactQuestionDataKeyRepeatExtraCount": 0,
+  "semanticAudit": "Pending; normalized stem+sorted option text+visual identifier/SMILES is a structural screen, not independent semantic or visual validation.",
+  "academicApproval": "Pending for all 15 batches; structural count is not publication readiness.",
+  "websiteStatus": "Unchanged from previously delivered V0.5.1; this batch is standalone."
+}
+
+
+BROWSER FUNCTIONAL CHECK
+Direct file:// blocked or failed: Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at file:///mnt/data/NEET_CHM12_Batch15_3250_DRAFT.html
+Call log:
+  - navigating to "file:///mnt/data/NEET_CHM12_Batch15_3250_DRAFT.html", waiting until "load"
+
+Loopback navigation unavailable: Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at http://127.0.0.1:35223/NEET_CHM12_Batch15_3250_DRAFT.html
+Call log:
+  - navigating to "http://127.0.0.1:35223/NEET_CHM12_Batch15_3250_DRAFT.html", waiting until "load"
+
+Embedded HTML browser: PASS.
+Complete count and ID range: PASS.
+All seven chapter counts and 25-question micro-topic filter: PASS.
+Final ID jump: PASS.
+Practice submission and +4 scoring: PASS.
+Embedded molecular SVG rendering and distractor explanations: PASS.
+Numerical formula and worked solution: PASS.
+Review notes export/import: PASS.
+Portable JSON export including diagrams: PASS.
+No horizontal overflow at 320, 390, 834 and 1440 px: PASS.
+No uncaught JavaScript errors during tested flows: PASS.
+Real Windows and cross-browser testing / browser restart not performed.

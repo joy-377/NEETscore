@@ -1,0 +1,20 @@
+{
+  "pack": "DEMO",
+  "subject": "DEMO",
+  "count": 30,
+  "visualCount": 3,
+  "draft": false,
+  "chunks": [
+    {
+      "path": "data/packs/DEMO/part-001.js",
+      "key": "DEMO/part-001.js",
+      "count": 30,
+      "sha256": "e3695fd7566a9f7bf01473ed82b9bbc18fa15e0390df1812dfae67fade4dfbb9"
+    }
+  ],
+  "originalBankSHA256": null,
+  "metadata": {
+    "purpose": "Retained original 30 demo IDs"
+  },
+  "taxonomy": []
+}

@@ -1,0 +1,3927 @@
+[
+  {
+    "visualId": "IMG-CHM11-B13-0001",
+    "path": "assets/questions/IMG-CHM11-B13-0001.svg",
+    "description": "Original molecular skeletal structure for Carbon-degree counting from skeletal diagrams",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-004856",
+    "canonicalSmiles": [
+      "CC(C)C"
+    ],
+    "sha256": "d245c339a71d24a16739e80ed3ff8d547380f2b4a65f232903603ba2495c7d95"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0002",
+    "path": "assets/questions/IMG-CHM11-B13-0002.svg",
+    "description": "Original molecular skeletal structure for Carbon-degree counting from skeletal diagrams",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-004857",
+    "canonicalSmiles": [
+      "CC(C)(C)C"
+    ],
+    "sha256": "a36ce8a50afca0f3ad151181c66001159995578690864d90652ab76718480259"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0003",
+    "path": "assets/questions/IMG-CHM11-B13-0003.svg",
+    "description": "Original molecular skeletal structure for Carbon-degree counting from skeletal diagrams",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-004858",
+    "canonicalSmiles": [
+      "CCC(C)(C)C"
+    ],
+    "sha256": "8454b434f89c4f9e132974a220582413d7e1a8385b0713277c7a0da7c83c0f98"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0004",
+    "path": "assets/questions/IMG-CHM11-B13-0004.svg",
+    "description": "Original molecular skeletal structure for Carbon-degree counting from skeletal diagrams",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-004859",
+    "canonicalSmiles": [
+      "CCC(CC)CC"
+    ],
+    "sha256": "d36e101024a212e4bb7119354a7c29c09d97e7dd39303e3843148f9353799ebd"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0005",
+    "path": "assets/questions/IMG-CHM11-B13-0005.svg",
+    "description": "Original molecular skeletal structure for Carbon-degree counting from skeletal diagrams",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-004860",
+    "canonicalSmiles": [
+      "CCC(C)C(C)(C)C"
+    ],
+    "sha256": "5a6a9cddb02e38c4f40afb54b213b3e3efa4b3780b69174a5192207db99a1aba"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0006",
+    "path": "assets/questions/IMG-CHM11-B13-0006.svg",
+    "description": "Original molecular skeletal structure for Carbon-degree counting from skeletal diagrams",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-004861",
+    "canonicalSmiles": [
+      "CCCC(C)C(C)(C)C"
+    ],
+    "sha256": "cf55d8a513fcd4294453737310086019bd1aab20ece1aa7025c3e92190458b96"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0007",
+    "path": "assets/questions/IMG-CHM11-B13-0007.svg",
+    "description": "Original molecular skeletal structure for Carbon-degree counting from skeletal diagrams",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-004862",
+    "canonicalSmiles": [
+      "CCCC"
+    ],
+    "sha256": "57e5e242fb0fa984c12b9b090e7f78f50ce1947fbb8c69ca97ab5bcfebede84c"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0008",
+    "path": "assets/questions/IMG-CHM11-B13-0008.svg",
+    "description": "Original molecular skeletal structure for Carbon-degree counting from skeletal diagrams",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-004863",
+    "canonicalSmiles": [
+      "CCC(C)C"
+    ],
+    "sha256": "58d6b35b61e809d63aae2728f1a2856644cce0fc684caf9d0570e9f44d3daf7c"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0009",
+    "path": "assets/questions/IMG-CHM11-B13-0009.svg",
+    "description": "Original molecular skeletal structure for Carbon-degree counting from skeletal diagrams",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-004864",
+    "canonicalSmiles": [
+      "CCCCCC"
+    ],
+    "sha256": "2ad6ebdf11b1acc40bdccaf39d95903395e5c7262c411e128d4891843c5df3f3"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0010",
+    "path": "assets/questions/IMG-CHM11-B13-0010.svg",
+    "description": "Original molecular skeletal structure for Carbon-degree counting from skeletal diagrams",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-004865",
+    "canonicalSmiles": [
+      "CCCCCCC"
+    ],
+    "sha256": "6e4d8cd832b2fd1a4667c9fc0c92bf9915003b5cdc6b92fffa50432e831397d0"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0011",
+    "path": "assets/questions/IMG-CHM11-B13-0011.svg",
+    "description": "Original molecular skeletal structure for Carbon-degree counting from skeletal diagrams",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-004866",
+    "canonicalSmiles": [
+      "CCCC(C)CCC"
+    ],
+    "sha256": "e044aac6f8fa5a33af70d1c31ec90627d19fd09efe688b11d7e0431c654d74f6"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0012",
+    "path": "assets/questions/IMG-CHM11-B13-0012.svg",
+    "description": "Original molecular skeletal structure for Carbon-degree counting from skeletal diagrams",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-004867",
+    "canonicalSmiles": [
+      "CCC(C)C(C)(C)CC"
+    ],
+    "sha256": "ed7877dac7135a8561eec1f37d8ba3b2211c880e658fb138855e3c2cab2df5cb"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0013",
+    "path": "assets/questions/IMG-CHM11-B13-0013.svg",
+    "description": "Original molecular skeletal structure for Carbon-degree counting from skeletal diagrams",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-004868",
+    "canonicalSmiles": [
+      "CCCCC"
+    ],
+    "sha256": "f2b42477eccb56c0b6d36db01258451a7876cf20aba7652f53102487e1081ecd"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0014",
+    "path": "assets/questions/IMG-CHM11-B13-0014.svg",
+    "description": "Original molecular skeletal structure for Carbon-degree counting from skeletal diagrams",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-004869",
+    "canonicalSmiles": [
+      "CCCC(C)C"
+    ],
+    "sha256": "867dc334e63922d365900007b1bd92b0b5f7c587472f4efbc9f22d4c98914ddd"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0015",
+    "path": "assets/questions/IMG-CHM11-B13-0015.svg",
+    "description": "Original molecular skeletal structure for Carbon-degree counting from skeletal diagrams",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-004870",
+    "canonicalSmiles": [
+      "CCCCC(C)C"
+    ],
+    "sha256": "449c04434e68eb1374cdebfd513ecc0f240027f3ca3a18c17946f52b8767ce9e"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0016",
+    "path": "assets/questions/IMG-CHM11-B13-0016.svg",
+    "description": "Original molecular skeletal structure for Carbon-degree counting from skeletal diagrams",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-004871",
+    "canonicalSmiles": [
+      "CC(C)CC(C)(C)C"
+    ],
+    "sha256": "57fa5607d7218d762f54d8211d9bebdf9d4790a5e61efe10eccc691b8dec3c03"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0017",
+    "path": "assets/questions/IMG-CHM11-B13-0017.svg",
+    "description": "Original molecular skeletal structure for Carbon-degree counting from skeletal diagrams",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-004872",
+    "canonicalSmiles": [
+      "CCCCC(C)(C)CC"
+    ],
+    "sha256": "1a99b6bdb6f356227f239af5315ce59c7083679ba8bec91e49b7a094e6a871c9"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0018",
+    "path": "assets/questions/IMG-CHM11-B13-0018.svg",
+    "description": "Original molecular skeletal structure for Carbon-degree counting from skeletal diagrams",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-004873",
+    "canonicalSmiles": [
+      "CCC(C)CC"
+    ],
+    "sha256": "50ce49d2e5815016920c81ca967d2c0b19dd935175079e59109cd786084bacfa"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0019",
+    "path": "assets/questions/IMG-CHM11-B13-0019.svg",
+    "description": "Original molecular skeletal structure for Carbon-degree counting from skeletal diagrams",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-004874",
+    "canonicalSmiles": [
+      "CC(C)C(C)(C)C"
+    ],
+    "sha256": "d592dcb73575b15d4ac1068928e4917898d2bfd25baa42d0231901fea409e105"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0020",
+    "path": "assets/questions/IMG-CHM11-B13-0020.svg",
+    "description": "Original molecular skeletal structure for Carbon-degree counting from skeletal diagrams",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-004875",
+    "canonicalSmiles": [
+      "CCCC(C)(C)CC"
+    ],
+    "sha256": "1efb4a6a398a63730a12aee96131ad6160a0b33c046b22e9a46ad9930124dc27"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0021",
+    "path": "assets/questions/IMG-CHM11-B13-0021.svg",
+    "description": "Original molecular skeletal structure for Carbon-degree counting from skeletal diagrams",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-004876",
+    "canonicalSmiles": [
+      "CCCCC(C)CCC"
+    ],
+    "sha256": "7c42aab489ec7fba3e018bdd47d0be24d9fd127656f8e8e4380a64f257b49505"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0022",
+    "path": "assets/questions/IMG-CHM11-B13-0022.svg",
+    "description": "Original molecular skeletal structure for Carbon-degree counting from skeletal diagrams",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-004877",
+    "canonicalSmiles": [
+      "CC(C)C(C)C"
+    ],
+    "sha256": "55d90f0225565a06b4e471fb41e6fcf2ff0bbb61b20d17fa6aaa2f24dd5cfd17"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0023",
+    "path": "assets/questions/IMG-CHM11-B13-0023.svg",
+    "description": "Original molecular skeletal structure for Carbon-degree counting from skeletal diagrams",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-004878",
+    "canonicalSmiles": [
+      "CCC(C)C(C)C"
+    ],
+    "sha256": "c89c30d4616400df23019af7a94c6b32026606453e9b5b41d5c4a8c1b67c9c5d"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0024",
+    "path": "assets/questions/IMG-CHM11-B13-0024.svg",
+    "description": "Original molecular skeletal structure for Carbon-degree counting from skeletal diagrams",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-004879",
+    "canonicalSmiles": [
+      "CCCCCC(C)C"
+    ],
+    "sha256": "312e42be8c27075bbc9663103188cb73bb0cf0fd25e443434711c7baadf02954"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0025",
+    "path": "assets/questions/IMG-CHM11-B13-0025.svg",
+    "description": "Original molecular skeletal structure for Carbon-degree counting from skeletal diagrams",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-004880",
+    "canonicalSmiles": [
+      "CC(C)(C)CC(C)(C)C"
+    ],
+    "sha256": "7d091b04ff88092f781afd61f1d495cbc7382803f9785c55b533574f04e24c6c"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0026",
+    "path": "assets/questions/IMG-CHM11-B13-0026.svg",
+    "description": "Original molecular skeletal structure for Hydrogen-degree counting from skeletal diagrams",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-004881",
+    "canonicalSmiles": [
+      "CC(C)C"
+    ],
+    "sha256": "d245c339a71d24a16739e80ed3ff8d547380f2b4a65f232903603ba2495c7d95"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0027",
+    "path": "assets/questions/IMG-CHM11-B13-0027.svg",
+    "description": "Original molecular skeletal structure for Hydrogen-degree counting from skeletal diagrams",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-004882",
+    "canonicalSmiles": [
+      "CCC(C)C"
+    ],
+    "sha256": "58d6b35b61e809d63aae2728f1a2856644cce0fc684caf9d0570e9f44d3daf7c"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0028",
+    "path": "assets/questions/IMG-CHM11-B13-0028.svg",
+    "description": "Original molecular skeletal structure for Hydrogen-degree counting from skeletal diagrams",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-004883",
+    "canonicalSmiles": [
+      "CCCC(C)C"
+    ],
+    "sha256": "867dc334e63922d365900007b1bd92b0b5f7c587472f4efbc9f22d4c98914ddd"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0029",
+    "path": "assets/questions/IMG-CHM11-B13-0029.svg",
+    "description": "Original molecular skeletal structure for Hydrogen-degree counting from skeletal diagrams",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-004884",
+    "canonicalSmiles": [
+      "CCCCC(C)C"
+    ],
+    "sha256": "449c04434e68eb1374cdebfd513ecc0f240027f3ca3a18c17946f52b8767ce9e"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0030",
+    "path": "assets/questions/IMG-CHM11-B13-0030.svg",
+    "description": "Original molecular skeletal structure for Hydrogen-degree counting from skeletal diagrams",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-004885",
+    "canonicalSmiles": [
+      "CCCCCC(C)C"
+    ],
+    "sha256": "312e42be8c27075bbc9663103188cb73bb0cf0fd25e443434711c7baadf02954"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0031",
+    "path": "assets/questions/IMG-CHM11-B13-0031.svg",
+    "description": "Original molecular skeletal structure for Hydrogen-degree counting from skeletal diagrams",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-004886",
+    "canonicalSmiles": [
+      "CCCC(C)CC(C)C"
+    ],
+    "sha256": "3c32dcae530a382e2d1feb40d75c55794b30f9774808693463e347bd7a8ffd3f"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0032",
+    "path": "assets/questions/IMG-CHM11-B13-0032.svg",
+    "description": "Original molecular skeletal structure for Hydrogen-degree counting from skeletal diagrams",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-004887",
+    "canonicalSmiles": [
+      "CCCC"
+    ],
+    "sha256": "57e5e242fb0fa984c12b9b090e7f78f50ce1947fbb8c69ca97ab5bcfebede84c"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0033",
+    "path": "assets/questions/IMG-CHM11-B13-0033.svg",
+    "description": "Original molecular skeletal structure for Hydrogen-degree counting from skeletal diagrams",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-004888",
+    "canonicalSmiles": [
+      "CCCCC"
+    ],
+    "sha256": "f2b42477eccb56c0b6d36db01258451a7876cf20aba7652f53102487e1081ecd"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0034",
+    "path": "assets/questions/IMG-CHM11-B13-0034.svg",
+    "description": "Original molecular skeletal structure for Hydrogen-degree counting from skeletal diagrams",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-004889",
+    "canonicalSmiles": [
+      "CC(C)C(C)C"
+    ],
+    "sha256": "55d90f0225565a06b4e471fb41e6fcf2ff0bbb61b20d17fa6aaa2f24dd5cfd17"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0035",
+    "path": "assets/questions/IMG-CHM11-B13-0035.svg",
+    "description": "Original molecular skeletal structure for Hydrogen-degree counting from skeletal diagrams",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-004890",
+    "canonicalSmiles": [
+      "CCC(C)C(C)C"
+    ],
+    "sha256": "c89c30d4616400df23019af7a94c6b32026606453e9b5b41d5c4a8c1b67c9c5d"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0036",
+    "path": "assets/questions/IMG-CHM11-B13-0036.svg",
+    "description": "Original molecular skeletal structure for Hydrogen-degree counting from skeletal diagrams",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-004891",
+    "canonicalSmiles": [
+      "CCCCC(C)CC"
+    ],
+    "sha256": "59eb812900a07aab3ff405934d172b7035ad96a587d78b417a71bd6e3666acc4"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0037",
+    "path": "assets/questions/IMG-CHM11-B13-0037.svg",
+    "description": "Original molecular skeletal structure for Hydrogen-degree counting from skeletal diagrams",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-004892",
+    "canonicalSmiles": [
+      "CCCC(C)C(C)CC"
+    ],
+    "sha256": "f2d67a2ba757e42e533f1ed4e6bd8b3dc61a93e28e4880bdf1f0f651f15ecf0d"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0038",
+    "path": "assets/questions/IMG-CHM11-B13-0038.svg",
+    "description": "Original molecular skeletal structure for Hydrogen-degree counting from skeletal diagrams",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-004893",
+    "canonicalSmiles": [
+      "CCCCCC"
+    ],
+    "sha256": "2ad6ebdf11b1acc40bdccaf39d95903395e5c7262c411e128d4891843c5df3f3"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0039",
+    "path": "assets/questions/IMG-CHM11-B13-0039.svg",
+    "description": "Original molecular skeletal structure for Hydrogen-degree counting from skeletal diagrams",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-004894",
+    "canonicalSmiles": [
+      "CCC(CC)CC"
+    ],
+    "sha256": "d36e101024a212e4bb7119354a7c29c09d97e7dd39303e3843148f9353799ebd"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0040",
+    "path": "assets/questions/IMG-CHM11-B13-0040.svg",
+    "description": "Original molecular skeletal structure for Hydrogen-degree counting from skeletal diagrams",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-004895",
+    "canonicalSmiles": [
+      "CCC(C)C(C)(C)C"
+    ],
+    "sha256": "5a6a9cddb02e38c4f40afb54b213b3e3efa4b3780b69174a5192207db99a1aba"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0041",
+    "path": "assets/questions/IMG-CHM11-B13-0041.svg",
+    "description": "Original molecular skeletal structure for Hydrogen-degree counting from skeletal diagrams",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-004896",
+    "canonicalSmiles": [
+      "CC(C)CC(C)C(C)C"
+    ],
+    "sha256": "ccc050b1c17e29174632a356d4d80af829695129040cba2bd6d3642b18d49633"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0042",
+    "path": "assets/questions/IMG-CHM11-B13-0042.svg",
+    "description": "Original molecular skeletal structure for Hydrogen-degree counting from skeletal diagrams",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-004897",
+    "canonicalSmiles": [
+      "CCC(C)CC"
+    ],
+    "sha256": "50ce49d2e5815016920c81ca967d2c0b19dd935175079e59109cd786084bacfa"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0043",
+    "path": "assets/questions/IMG-CHM11-B13-0043.svg",
+    "description": "Original molecular skeletal structure for Hydrogen-degree counting from skeletal diagrams",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-004898",
+    "canonicalSmiles": [
+      "CCCC(C)(C)C"
+    ],
+    "sha256": "c78b2df87189a4ae4f640809b618729e6fa803d2c47e7a346588855d959be301"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0044",
+    "path": "assets/questions/IMG-CHM11-B13-0044.svg",
+    "description": "Original molecular skeletal structure for Hydrogen-degree counting from skeletal diagrams",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-004899",
+    "canonicalSmiles": [
+      "CC(C)CC(C)(C)C"
+    ],
+    "sha256": "57fa5607d7218d762f54d8211d9bebdf9d4790a5e61efe10eccc691b8dec3c03"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0045",
+    "path": "assets/questions/IMG-CHM11-B13-0045.svg",
+    "description": "Original molecular skeletal structure for Hydrogen-degree counting from skeletal diagrams",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-004900",
+    "canonicalSmiles": [
+      "CC(C)CCC(C)(C)C"
+    ],
+    "sha256": "77efa968b8c905ff25b5da7bba7085de56df20f5c8925dc5a6e2d1ca34355621"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0046",
+    "path": "assets/questions/IMG-CHM11-B13-0046.svg",
+    "description": "Original molecular skeletal structure for Hydrogen-degree counting from skeletal diagrams",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-004901",
+    "canonicalSmiles": [
+      "CC(C)C(C)(C)C"
+    ],
+    "sha256": "d592dcb73575b15d4ac1068928e4917898d2bfd25baa42d0231901fea409e105"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0047",
+    "path": "assets/questions/IMG-CHM11-B13-0047.svg",
+    "description": "Original molecular skeletal structure for Hydrogen-degree counting from skeletal diagrams",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-004902",
+    "canonicalSmiles": [
+      "CC(C)(C)C(C)(C)C"
+    ],
+    "sha256": "86f84b107cd81f7dd14583f815b5ca6c485fc74620be0f2e3b65ece4dd7dca5e"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0048",
+    "path": "assets/questions/IMG-CHM11-B13-0048.svg",
+    "description": "Original molecular skeletal structure for Hydrogen-degree counting from skeletal diagrams",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-004903",
+    "canonicalSmiles": [
+      "CCCC(C)C(C)(C)C"
+    ],
+    "sha256": "cf55d8a513fcd4294453737310086019bd1aab20ece1aa7025c3e92190458b96"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0049",
+    "path": "assets/questions/IMG-CHM11-B13-0049.svg",
+    "description": "Original molecular skeletal structure for Hydrogen-degree counting from skeletal diagrams",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-004904",
+    "canonicalSmiles": [
+      "CCCC(C)CC"
+    ],
+    "sha256": "a6001cd25feee9f7a7e2131851475618de9f57db8093e062b95e673cc9c46df7"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0050",
+    "path": "assets/questions/IMG-CHM11-B13-0050.svg",
+    "description": "Original molecular skeletal structure for Hydrogen-degree counting from skeletal diagrams",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-004905",
+    "canonicalSmiles": [
+      "CCC(C)(C)C(C)C"
+    ],
+    "sha256": "dfa8b819533ff7f3be2a3b8652496649836c3573816b72f5d0d0d19b28de873a"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0051",
+    "path": "assets/questions/IMG-CHM11-B13-0051.svg",
+    "description": "Original molecular skeletal structure for Hybridisation counts from molecular diagrams",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-004906",
+    "canonicalSmiles": [
+      "C=C(C)C"
+    ],
+    "sha256": "a46d012cfb545971d40cff650397c5a02a8c22e440c39f54c520e9cc668c6cd7"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0052",
+    "path": "assets/questions/IMG-CHM11-B13-0052.svg",
+    "description": "Original molecular skeletal structure for Hybridisation counts from molecular diagrams",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-004907",
+    "canonicalSmiles": [
+      "CC=CCC"
+    ],
+    "sha256": "1061a7816e89429d5d7f9b3fd20a2f81da3570247792b0d03b9d12d94c1cfbac"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0053",
+    "path": "assets/questions/IMG-CHM11-B13-0053.svg",
+    "description": "Original molecular skeletal structure for Hybridisation counts from molecular diagrams",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-004908",
+    "canonicalSmiles": [
+      "C#CC(C)CC"
+    ],
+    "sha256": "10f6db1cbb157cb2aa00d7c49cbcf1ffc937eedd6046a131d4dac77c3726ba58"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0054",
+    "path": "assets/questions/IMG-CHM11-B13-0054.svg",
+    "description": "Original molecular skeletal structure for Hybridisation counts from molecular diagrams",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-004909",
+    "canonicalSmiles": [
+      "C=CCC(C)(C)C"
+    ],
+    "sha256": "15901e25537498cef82b03c38d81c1971e7d86295c2f6a44097fcfe79df3c687"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0055",
+    "path": "assets/questions/IMG-CHM11-B13-0055.svg",
+    "description": "Original molecular skeletal structure for Hybridisation counts from molecular diagrams",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-004910",
+    "canonicalSmiles": [
+      "C=CCCCC(C)C"
+    ],
+    "sha256": "4e654bd826c56968c3fb3805a59815de18f95d5a5fce6d5683cea263e2f60980"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0056",
+    "path": "assets/questions/IMG-CHM11-B13-0056.svg",
+    "description": "Original molecular skeletal structure for Hybridisation counts from molecular diagrams",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-004911",
+    "canonicalSmiles": [
+      "CCCCC#CC(C)C"
+    ],
+    "sha256": "21dbc5ae33a1ef911ae1d167fb8945770563f34cd0971c9cdbf1ff145e39dc18"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0057",
+    "path": "assets/questions/IMG-CHM11-B13-0057.svg",
+    "description": "Original molecular skeletal structure for Hybridisation counts from molecular diagrams",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-004912",
+    "canonicalSmiles": [
+      "CC#CC"
+    ],
+    "sha256": "af3d6efe13f12d5b4540aa7d6241e9094f5c74298a27ef84255f8ec89b6b3e17"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0058",
+    "path": "assets/questions/IMG-CHM11-B13-0058.svg",
+    "description": "Original molecular skeletal structure for Hybridisation counts from molecular diagrams",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-004913",
+    "canonicalSmiles": [
+      "CC#CCC"
+    ],
+    "sha256": "444ffd41251b93bd69a4d7b61626e5b09dde7727dc6088f764e0b4bf9ea5418c"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0059",
+    "path": "assets/questions/IMG-CHM11-B13-0059.svg",
+    "description": "Original molecular skeletal structure for Hybridisation counts from molecular diagrams",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-004914",
+    "canonicalSmiles": [
+      "CC#CCCC"
+    ],
+    "sha256": "489cf0be4bafaa38f12d61a64b21134e9c9cab9d4d256b13b3cb42d763c60020"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0060",
+    "path": "assets/questions/IMG-CHM11-B13-0060.svg",
+    "description": "Original molecular skeletal structure for Hybridisation counts from molecular diagrams",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-004915",
+    "canonicalSmiles": [
+      "C=CCC(C)CC"
+    ],
+    "sha256": "d93ab75b5d358a09ff8b8bde39a3f440b3b77962f4364616584aa92f3f5c8a4d"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0061",
+    "path": "assets/questions/IMG-CHM11-B13-0061.svg",
+    "description": "Original molecular skeletal structure for Hybridisation counts from molecular diagrams",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-004916",
+    "canonicalSmiles": [
+      "CCC(C)=C(C)CC"
+    ],
+    "sha256": "4d372fbf73b636910bbc04087a1070ff9b7465e45d10831c86fb67c4cb800adc"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0062",
+    "path": "assets/questions/IMG-CHM11-B13-0062.svg",
+    "description": "Original molecular skeletal structure for Hybridisation counts from molecular diagrams",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-004917",
+    "canonicalSmiles": [
+      "C=C(C(C)C)C(C)CC"
+    ],
+    "sha256": "d616fa33e6d037e68ec7ef8c9782f46944244ebfcfa669070032ae966fc892ba"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0063",
+    "path": "assets/questions/IMG-CHM11-B13-0063.svg",
+    "description": "Original molecular skeletal structure for Hybridisation counts from molecular diagrams",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-004918",
+    "canonicalSmiles": [
+      "C#CCC"
+    ],
+    "sha256": "d5a2176c16ad0b0ff92e33cd06b4b72e2a589199832e6c79cda7b997e573ac3e"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0064",
+    "path": "assets/questions/IMG-CHM11-B13-0064.svg",
+    "description": "Original molecular skeletal structure for Hybridisation counts from molecular diagrams",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-004919",
+    "canonicalSmiles": [
+      "CC=C(C)C"
+    ],
+    "sha256": "4d4e7daf4a5f39c3c2d42db30aad5890da55a995b949642178492209171d6b49"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0065",
+    "path": "assets/questions/IMG-CHM11-B13-0065.svg",
+    "description": "Original molecular skeletal structure for Hybridisation counts from molecular diagrams",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-004920",
+    "canonicalSmiles": [
+      "C#CCCCC"
+    ],
+    "sha256": "5f346867eae841b29fe2e2dccff7a49399b75818ad8224f06da974c50a30474b"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0066",
+    "path": "assets/questions/IMG-CHM11-B13-0066.svg",
+    "description": "Original molecular skeletal structure for Hybridisation counts from molecular diagrams",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-004921",
+    "canonicalSmiles": [
+      "C#CCC(C)(C)C"
+    ],
+    "sha256": "1b2abb5ea6f01c2baf37c15be2ea21c192aa883adbae95e1006c151dcc58f3be"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0067",
+    "path": "assets/questions/IMG-CHM11-B13-0067.svg",
+    "description": "Original molecular skeletal structure for Hybridisation counts from molecular diagrams",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-004922",
+    "canonicalSmiles": [
+      "CC=CC(C)C(C)C"
+    ],
+    "sha256": "9330ec73d7c09679403af4709fc5c9f31a06282d44812a8db3bf017e33c8a53c"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0068",
+    "path": "assets/questions/IMG-CHM11-B13-0068.svg",
+    "description": "Original molecular skeletal structure for Hybridisation counts from molecular diagrams",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-004923",
+    "canonicalSmiles": [
+      "CC=CCC(CC)CC"
+    ],
+    "sha256": "ff414496d3937e5f17f53dfea96d057702592de9e3788164f3def95c35dfb452"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0069",
+    "path": "assets/questions/IMG-CHM11-B13-0069.svg",
+    "description": "Original molecular skeletal structure for Hybridisation counts from molecular diagrams",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-004924",
+    "canonicalSmiles": [
+      "CC=CC"
+    ],
+    "sha256": "7c11bf7dd588373594901bb51e673e29fad20189b1586cb549cad52b22fd7802"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0070",
+    "path": "assets/questions/IMG-CHM11-B13-0070.svg",
+    "description": "Original molecular skeletal structure for Hybridisation counts from molecular diagrams",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-004925",
+    "canonicalSmiles": [
+      "C=C(C)CC"
+    ],
+    "sha256": "c098a6fddb6cd894266ad22e8ec1df8ba0b34cf01b6a4017dd40cec01d076d58"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0071",
+    "path": "assets/questions/IMG-CHM11-B13-0071.svg",
+    "description": "Original molecular skeletal structure for Hybridisation counts from molecular diagrams",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-004926",
+    "canonicalSmiles": [
+      "C=CCC(C)C"
+    ],
+    "sha256": "91362119f83a4c7948b75679a5719e53f8ec13b74c3d5cce85df9c152bda017e"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0072",
+    "path": "assets/questions/IMG-CHM11-B13-0072.svg",
+    "description": "Original molecular skeletal structure for Hybridisation counts from molecular diagrams",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-004927",
+    "canonicalSmiles": [
+      "CCC#CCCC"
+    ],
+    "sha256": "ca047d530ba8b862e4e35ebefdf7bc8ea9ba8382c0a400896bfc5d4c9b5a219d"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0073",
+    "path": "assets/questions/IMG-CHM11-B13-0073.svg",
+    "description": "Original molecular skeletal structure for Hybridisation counts from molecular diagrams",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-004928",
+    "canonicalSmiles": [
+      "C#CC(CC)C(C)C"
+    ],
+    "sha256": "d864a3a8d4e9db1ceb328ea1669e6b8c40680295a0e6239188ebada160a25765"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0074",
+    "path": "assets/questions/IMG-CHM11-B13-0074.svg",
+    "description": "Original molecular skeletal structure for Hybridisation counts from molecular diagrams",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-004929",
+    "canonicalSmiles": [
+      "CC(C)C=CCC(C)C"
+    ],
+    "sha256": "1fc0e29a34a61be8d53ade5b22cf6b585e65ca49a0080c52c5ad60ba79466e26"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0075",
+    "path": "assets/questions/IMG-CHM11-B13-0075.svg",
+    "description": "Original molecular skeletal structure for Hybridisation counts from molecular diagrams",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-004930",
+    "canonicalSmiles": [
+      "C=CCC"
+    ],
+    "sha256": "f436a8fd619368762096025f71df36627e75bf42e54fa50df092e292533310db"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0076",
+    "path": "assets/questions/IMG-CHM11-B13-0076.svg",
+    "description": "Original molecular skeletal structure for Sigma and pi bond counts",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-004931",
+    "canonicalSmiles": [
+      "C1CC1"
+    ],
+    "sha256": "1cf626c0c63c985c31b5c24b9e936a0e26b84a5979f5a86cd2f704386786b6e1"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0077",
+    "path": "assets/questions/IMG-CHM11-B13-0077.svg",
+    "description": "Original molecular skeletal structure for Sigma and pi bond counts",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-004932",
+    "canonicalSmiles": [
+      "CC(C)C"
+    ],
+    "sha256": "d245c339a71d24a16739e80ed3ff8d547380f2b4a65f232903603ba2495c7d95"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0078",
+    "path": "assets/questions/IMG-CHM11-B13-0078.svg",
+    "description": "Original molecular skeletal structure for Sigma and pi bond counts",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-004933",
+    "canonicalSmiles": [
+      "CC#CCC"
+    ],
+    "sha256": "444ffd41251b93bd69a4d7b61626e5b09dde7727dc6088f764e0b4bf9ea5418c"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0079",
+    "path": "assets/questions/IMG-CHM11-B13-0079.svg",
+    "description": "Original molecular skeletal structure for Sigma and pi bond counts",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-004934",
+    "canonicalSmiles": [
+      "CC=CC(C)C"
+    ],
+    "sha256": "4c55631e781fce79bd7faa9a75da7bbbb593d7855719bf1ef1d29191e9e1f1ab"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0080",
+    "path": "assets/questions/IMG-CHM11-B13-0080.svg",
+    "description": "Original molecular skeletal structure for Sigma and pi bond counts",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-004935",
+    "canonicalSmiles": [
+      "C=CCC(C)(C)C"
+    ],
+    "sha256": "15901e25537498cef82b03c38d81c1971e7d86295c2f6a44097fcfe79df3c687"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0081",
+    "path": "assets/questions/IMG-CHM11-B13-0081.svg",
+    "description": "Original molecular skeletal structure for Sigma and pi bond counts",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-004936",
+    "canonicalSmiles": [
+      "CC#CC(CC)CC"
+    ],
+    "sha256": "51fe087fd3fa63f8615e83a42a3d80942778588858796f74d0c29a362d6582f9"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0082",
+    "path": "assets/questions/IMG-CHM11-B13-0082.svg",
+    "description": "Original molecular skeletal structure for Sigma and pi bond counts",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-004937",
+    "canonicalSmiles": [
+      "C#CC(C)C(C)CCC"
+    ],
+    "sha256": "064f449f776fc2b5c84d17da1554905196b53fda3fc2f2c91c0f2139d66165b5"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0083",
+    "path": "assets/questions/IMG-CHM11-B13-0083.svg",
+    "description": "Original molecular skeletal structure for Sigma and pi bond counts",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-004938",
+    "canonicalSmiles": [
+      "C=C(C)C"
+    ],
+    "sha256": "a46d012cfb545971d40cff650397c5a02a8c22e440c39f54c520e9cc668c6cd7"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0084",
+    "path": "assets/questions/IMG-CHM11-B13-0084.svg",
+    "description": "Original molecular skeletal structure for Sigma and pi bond counts",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-004939",
+    "canonicalSmiles": [
+      "C=C(C)CC"
+    ],
+    "sha256": "c098a6fddb6cd894266ad22e8ec1df8ba0b34cf01b6a4017dd40cec01d076d58"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0085",
+    "path": "assets/questions/IMG-CHM11-B13-0085.svg",
+    "description": "Original molecular skeletal structure for Sigma and pi bond counts",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-004940",
+    "canonicalSmiles": [
+      "CCC#CCC"
+    ],
+    "sha256": "237267f47cf45a67e76f97065669bba914b67be56eee6d968d430e7fd7c68f37"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0086",
+    "path": "assets/questions/IMG-CHM11-B13-0086.svg",
+    "description": "Original molecular skeletal structure for Sigma and pi bond counts",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-004941",
+    "canonicalSmiles": [
+      "CC(C)C(C)(C)C"
+    ],
+    "sha256": "d592dcb73575b15d4ac1068928e4917898d2bfd25baa42d0231901fea409e105"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0087",
+    "path": "assets/questions/IMG-CHM11-B13-0087.svg",
+    "description": "Original molecular skeletal structure for Sigma and pi bond counts",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-004942",
+    "canonicalSmiles": [
+      "CCC(C)C(C)CC"
+    ],
+    "sha256": "de2c889845d77b908674745c1896f3fefb39618fa9a543591872cbc4c546f77f"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0088",
+    "path": "assets/questions/IMG-CHM11-B13-0088.svg",
+    "description": "Original molecular skeletal structure for Sigma and pi bond counts",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-004943",
+    "canonicalSmiles": [
+      "CC(C)=C(C)C(C)(C)C"
+    ],
+    "sha256": "55843ba788d18947c2f8ef183773ee2e97cef939c9d54d8a36555cd5be8937b0"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0089",
+    "path": "assets/questions/IMG-CHM11-B13-0089.svg",
+    "description": "Original molecular skeletal structure for Sigma and pi bond counts",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-004944",
+    "canonicalSmiles": [
+      "C1=CCC1"
+    ],
+    "sha256": "81c6fe1709b675b9040599d57d9bc3bbf06e3465cfdffd5d8fb07e5f6fffcc62"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0090",
+    "path": "assets/questions/IMG-CHM11-B13-0090.svg",
+    "description": "Original molecular skeletal structure for Sigma and pi bond counts",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-004945",
+    "canonicalSmiles": [
+      "CC=CCC"
+    ],
+    "sha256": "1061a7816e89429d5d7f9b3fd20a2f81da3570247792b0d03b9d12d94c1cfbac"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0091",
+    "path": "assets/questions/IMG-CHM11-B13-0091.svg",
+    "description": "Original molecular skeletal structure for Sigma and pi bond counts",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-004946",
+    "canonicalSmiles": [
+      "CCC(C)CC"
+    ],
+    "sha256": "50ce49d2e5815016920c81ca967d2c0b19dd935175079e59109cd786084bacfa"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0092",
+    "path": "assets/questions/IMG-CHM11-B13-0092.svg",
+    "description": "Original molecular skeletal structure for Sigma and pi bond counts",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-004947",
+    "canonicalSmiles": [
+      "CCCCC(C)C"
+    ],
+    "sha256": "449c04434e68eb1374cdebfd513ecc0f240027f3ca3a18c17946f52b8767ce9e"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0093",
+    "path": "assets/questions/IMG-CHM11-B13-0093.svg",
+    "description": "Original molecular skeletal structure for Sigma and pi bond counts",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-004948",
+    "canonicalSmiles": [
+      "CC(C)CCC(C)C"
+    ],
+    "sha256": "fe4e6273fcdb0e78a1a400fc4992e260a6857799e6ac2f3934b83ce279f780bc"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0094",
+    "path": "assets/questions/IMG-CHM11-B13-0094.svg",
+    "description": "Original molecular skeletal structure for Sigma and pi bond counts",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-004949",
+    "canonicalSmiles": [
+      "C=C(CCCC)C(C)C"
+    ],
+    "sha256": "f0edbbc144b361cc9531eae43e158abcb445e6c3ea83a5cd285458440f152f09"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0095",
+    "path": "assets/questions/IMG-CHM11-B13-0095.svg",
+    "description": "Original molecular skeletal structure for Sigma and pi bond counts",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-004950",
+    "canonicalSmiles": [
+      "C=CCC"
+    ],
+    "sha256": "f436a8fd619368762096025f71df36627e75bf42e54fa50df092e292533310db"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0096",
+    "path": "assets/questions/IMG-CHM11-B13-0096.svg",
+    "description": "Original molecular skeletal structure for Sigma and pi bond counts",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-004951",
+    "canonicalSmiles": [
+      "C=CC(C)C"
+    ],
+    "sha256": "aa5638bb647f7dd51d4e3c9572ca011b6d8e2478ee0d05039efb3729b5c0cd15"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0097",
+    "path": "assets/questions/IMG-CHM11-B13-0097.svg",
+    "description": "Original molecular skeletal structure for Sigma and pi bond counts",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-004952",
+    "canonicalSmiles": [
+      "C1=CCCCC1"
+    ],
+    "sha256": "0675b5fae08866c7c866366f4c12985cfd6b5b2707b83547354dbf41292be320"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0098",
+    "path": "assets/questions/IMG-CHM11-B13-0098.svg",
+    "description": "Original molecular skeletal structure for Sigma and pi bond counts",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-004953",
+    "canonicalSmiles": [
+      "CC#CC(C)(C)C"
+    ],
+    "sha256": "b8e3f41397de4ed0f5b510ed462f7b8d1be25a35cc8a72c718006a376bdc8039"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0099",
+    "path": "assets/questions/IMG-CHM11-B13-0099.svg",
+    "description": "Original molecular skeletal structure for Sigma and pi bond counts",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-004954",
+    "canonicalSmiles": [
+      "CCCCCC(C)C"
+    ],
+    "sha256": "312e42be8c27075bbc9663103188cb73bb0cf0fd25e443434711c7baadf02954"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0100",
+    "path": "assets/questions/IMG-CHM11-B13-0100.svg",
+    "description": "Original molecular skeletal structure for Sigma and pi bond counts",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-004955",
+    "canonicalSmiles": [
+      "C=CC(C)CC(C)CC"
+    ],
+    "sha256": "fc513ad5f3f6006d9cd8afccb6e97c5532a38859476df0d81e7c4da3de0a0cda"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0101",
+    "path": "assets/questions/IMG-CHM11-B13-0101.svg",
+    "description": "Original molecular skeletal structure for Degree of unsaturation from structures",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-004956",
+    "canonicalSmiles": [
+      "C1CC1"
+    ],
+    "sha256": "1cf626c0c63c985c31b5c24b9e936a0e26b84a5979f5a86cd2f704386786b6e1"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0102",
+    "path": "assets/questions/IMG-CHM11-B13-0102.svg",
+    "description": "Original molecular skeletal structure for Degree of unsaturation from structures",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-004957",
+    "canonicalSmiles": [
+      "CCCC"
+    ],
+    "sha256": "57e5e242fb0fa984c12b9b090e7f78f50ce1947fbb8c69ca97ab5bcfebede84c"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0103",
+    "path": "assets/questions/IMG-CHM11-B13-0103.svg",
+    "description": "Original molecular skeletal structure for Degree of unsaturation from structures",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-004958",
+    "canonicalSmiles": [
+      "CC=CCC"
+    ],
+    "sha256": "1061a7816e89429d5d7f9b3fd20a2f81da3570247792b0d03b9d12d94c1cfbac"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0104",
+    "path": "assets/questions/IMG-CHM11-B13-0104.svg",
+    "description": "Original molecular skeletal structure for Degree of unsaturation from structures",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-004959",
+    "canonicalSmiles": [
+      "CCC#CCC"
+    ],
+    "sha256": "237267f47cf45a67e76f97065669bba914b67be56eee6d968d430e7fd7c68f37"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0105",
+    "path": "assets/questions/IMG-CHM11-B13-0105.svg",
+    "description": "Original molecular skeletal structure for Degree of unsaturation from structures",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-004960",
+    "canonicalSmiles": [
+      "CC=C(C)CCC"
+    ],
+    "sha256": "2e5ccee0875d415edc5683254e281ae7908338e106f0743495a489cb7c4b1fd7"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0106",
+    "path": "assets/questions/IMG-CHM11-B13-0106.svg",
+    "description": "Original molecular skeletal structure for Degree of unsaturation from structures",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-004961",
+    "canonicalSmiles": [
+      "CCC(C)C=C(C)C"
+    ],
+    "sha256": "aee86ab72090701a836fd2933664b984155d822607e94db483f8f00911ebffd0"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0107",
+    "path": "assets/questions/IMG-CHM11-B13-0107.svg",
+    "description": "Original molecular skeletal structure for Degree of unsaturation from structures",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-004962",
+    "canonicalSmiles": [
+      "C=CCC(C)(C)C(C)C"
+    ],
+    "sha256": "b09b3aeaf9301d07ef362c999da5e8ef383262e7acb0c3f92f06ac65990964c0"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0108",
+    "path": "assets/questions/IMG-CHM11-B13-0108.svg",
+    "description": "Original molecular skeletal structure for Degree of unsaturation from structures",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-004963",
+    "canonicalSmiles": [
+      "C1=CCC1"
+    ],
+    "sha256": "81c6fe1709b675b9040599d57d9bc3bbf06e3465cfdffd5d8fb07e5f6fffcc62"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0109",
+    "path": "assets/questions/IMG-CHM11-B13-0109.svg",
+    "description": "Original molecular skeletal structure for Degree of unsaturation from structures",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-004964",
+    "canonicalSmiles": [
+      "CCC(C)C"
+    ],
+    "sha256": "58d6b35b61e809d63aae2728f1a2856644cce0fc684caf9d0570e9f44d3daf7c"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0110",
+    "path": "assets/questions/IMG-CHM11-B13-0110.svg",
+    "description": "Original molecular skeletal structure for Degree of unsaturation from structures",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-004965",
+    "canonicalSmiles": [
+      "C=CCC(C)C"
+    ],
+    "sha256": "91362119f83a4c7948b75679a5719e53f8ec13b74c3d5cce85df9c152bda017e"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0111",
+    "path": "assets/questions/IMG-CHM11-B13-0111.svg",
+    "description": "Original molecular skeletal structure for Degree of unsaturation from structures",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-004966",
+    "canonicalSmiles": [
+      "CCC#CC(C)C"
+    ],
+    "sha256": "642c532d5bd996e395e16e6657d1ef28e6c00d058d670568151899cfc65f3b74"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0112",
+    "path": "assets/questions/IMG-CHM11-B13-0112.svg",
+    "description": "Original molecular skeletal structure for Degree of unsaturation from structures",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-004967",
+    "canonicalSmiles": [
+      "CC#CC(C)CCC"
+    ],
+    "sha256": "df127f7becb5a3d94992e1c1e649541715e5e1480293ea6a99dd419aa4e96c7d"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0113",
+    "path": "assets/questions/IMG-CHM11-B13-0113.svg",
+    "description": "Original molecular skeletal structure for Degree of unsaturation from structures",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-004968",
+    "canonicalSmiles": [
+      "CC=C(C)C(CC)CC"
+    ],
+    "sha256": "7e1c803f9eb806296e3e7815a18754b39ccaf382b353211603ea7d6252df35d5"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0114",
+    "path": "assets/questions/IMG-CHM11-B13-0114.svg",
+    "description": "Original molecular skeletal structure for Degree of unsaturation from structures",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-004969",
+    "canonicalSmiles": [
+      "C=CCC"
+    ],
+    "sha256": "f436a8fd619368762096025f71df36627e75bf42e54fa50df092e292533310db"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0115",
+    "path": "assets/questions/IMG-CHM11-B13-0115.svg",
+    "description": "Original molecular skeletal structure for Degree of unsaturation from structures",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-004970",
+    "canonicalSmiles": [
+      "CC=C(C)C"
+    ],
+    "sha256": "4d4e7daf4a5f39c3c2d42db30aad5890da55a995b949642178492209171d6b49"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0116",
+    "path": "assets/questions/IMG-CHM11-B13-0116.svg",
+    "description": "Original molecular skeletal structure for Degree of unsaturation from structures",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-004971",
+    "canonicalSmiles": [
+      "C#CC(C)CC"
+    ],
+    "sha256": "10f6db1cbb157cb2aa00d7c49cbcf1ffc937eedd6046a131d4dac77c3726ba58"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0117",
+    "path": "assets/questions/IMG-CHM11-B13-0117.svg",
+    "description": "Original molecular skeletal structure for Degree of unsaturation from structures",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-004972",
+    "canonicalSmiles": [
+      "C=CCCC(C)C"
+    ],
+    "sha256": "e3b719413b1500d3c75e26fcc3a6263d2718385711e9331907fc914064b03ecf"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0118",
+    "path": "assets/questions/IMG-CHM11-B13-0118.svg",
+    "description": "Original molecular skeletal structure for Degree of unsaturation from structures",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-004973",
+    "canonicalSmiles": [
+      "CCCC#CCCC"
+    ],
+    "sha256": "bde69676f0b22f9b1f43a49688dc247d0cee6b4e9683fe90de803643920595b9"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0119",
+    "path": "assets/questions/IMG-CHM11-B13-0119.svg",
+    "description": "Original molecular skeletal structure for Degree of unsaturation from structures",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-004974",
+    "canonicalSmiles": [
+      "CCCCCCC(C)C"
+    ],
+    "sha256": "6588a8b2a45f030bf251ccab3b27fb785fefbffec1769ccadf501affa485f707"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0120",
+    "path": "assets/questions/IMG-CHM11-B13-0120.svg",
+    "description": "Original molecular skeletal structure for Degree of unsaturation from structures",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-004975",
+    "canonicalSmiles": [
+      "C#CCC"
+    ],
+    "sha256": "d5a2176c16ad0b0ff92e33cd06b4b72e2a589199832e6c79cda7b997e573ac3e"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0121",
+    "path": "assets/questions/IMG-CHM11-B13-0121.svg",
+    "description": "Original molecular skeletal structure for Degree of unsaturation from structures",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-004976",
+    "canonicalSmiles": [
+      "CC#CCC"
+    ],
+    "sha256": "444ffd41251b93bd69a4d7b61626e5b09dde7727dc6088f764e0b4bf9ea5418c"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0122",
+    "path": "assets/questions/IMG-CHM11-B13-0122.svg",
+    "description": "Original molecular skeletal structure for Degree of unsaturation from structures",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-004977",
+    "canonicalSmiles": [
+      "C#CC(C)(C)C"
+    ],
+    "sha256": "c026d6314303717566b0051012db649c49f2c66a7c65edc96ffec9d009e0cc59"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0123",
+    "path": "assets/questions/IMG-CHM11-B13-0123.svg",
+    "description": "Original molecular skeletal structure for Degree of unsaturation from structures",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-004978",
+    "canonicalSmiles": [
+      "CCCC(C)(C)C"
+    ],
+    "sha256": "c78b2df87189a4ae4f640809b618729e6fa803d2c47e7a346588855d959be301"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0124",
+    "path": "assets/questions/IMG-CHM11-B13-0124.svg",
+    "description": "Original molecular skeletal structure for Degree of unsaturation from structures",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-004979",
+    "canonicalSmiles": [
+      "CC#CCC(C)CC"
+    ],
+    "sha256": "ec5f50192f5a4147d6b951cf2a8b768fe0ef6d64f9b0f38acb2c87d08f960ef9"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0125",
+    "path": "assets/questions/IMG-CHM11-B13-0125.svg",
+    "description": "Original molecular skeletal structure for Degree of unsaturation from structures",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-004980",
+    "canonicalSmiles": [
+      "CC=CC(CC)C(C)C"
+    ],
+    "sha256": "5c242ee00fe5a06d18c4d7712582389fbf3d296bd73a8783066dd3d6ac94ecda"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0126",
+    "path": "assets/questions/IMG-CHM11-B13-0126.svg",
+    "description": "Original molecular skeletal structure for Naming branched alkanes from structures",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-004981",
+    "canonicalSmiles": [
+      "CCCC(C)(C)CC"
+    ],
+    "sha256": "eddeb0998f7d642269564c3c05a039401ec59e1bb7119f89879116f2977bd474"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0127",
+    "path": "assets/questions/IMG-CHM11-B13-0127.svg",
+    "description": "Original molecular skeletal structure for Naming branched alkanes from structures",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-004982",
+    "canonicalSmiles": [
+      "CCCCC(C)C(C)C"
+    ],
+    "sha256": "c787eb829659ad03cc86a54ae435a73eb6bebc6ee5de233f7f14abc2572a382e"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0128",
+    "path": "assets/questions/IMG-CHM11-B13-0128.svg",
+    "description": "Original molecular skeletal structure for Naming branched alkanes from structures",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-004983",
+    "canonicalSmiles": [
+      "CCC(C)(C)CC"
+    ],
+    "sha256": "384f9f50e42d0528f92d658b4b194f404d276502b0313d4aafe15b29abde8ecb"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0129",
+    "path": "assets/questions/IMG-CHM11-B13-0129.svg",
+    "description": "Original molecular skeletal structure for Naming branched alkanes from structures",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-004984",
+    "canonicalSmiles": [
+      "CCCCC(C)CCCC"
+    ],
+    "sha256": "c771483014035fd9a198f39e3754d8926ba4808dd907f7d01b1718180bd39a3f"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0130",
+    "path": "assets/questions/IMG-CHM11-B13-0130.svg",
+    "description": "Original molecular skeletal structure for Naming branched alkanes from structures",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-004985",
+    "canonicalSmiles": [
+      "CCCCCC(C)C(C)CC"
+    ],
+    "sha256": "d22d551eff5e206e9d39f47b31affeaf32e3b4dd51dee67de4d70e2a8a0a6dff"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0131",
+    "path": "assets/questions/IMG-CHM11-B13-0131.svg",
+    "description": "Original molecular skeletal structure for Naming branched alkanes from structures",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-004986",
+    "canonicalSmiles": [
+      "CCCC(C)C"
+    ],
+    "sha256": "85bbb841301d9d44b59c83700e4b153b1e905e85120a0ac693d5a2cc94000f42"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0132",
+    "path": "assets/questions/IMG-CHM11-B13-0132.svg",
+    "description": "Original molecular skeletal structure for Naming branched alkanes from structures",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-004987",
+    "canonicalSmiles": [
+      "CCCCCC(C)(C)CC"
+    ],
+    "sha256": "9c426e11cdf8401964fb633e3b2c881518d3db9ff69fb131f55a6a59172dbef7"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0133",
+    "path": "assets/questions/IMG-CHM11-B13-0133.svg",
+    "description": "Original molecular skeletal structure for Naming branched alkanes from structures",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-004988",
+    "canonicalSmiles": [
+      "CCCCC(C)(C)C"
+    ],
+    "sha256": "ce1d121afd04af64a1953401424a8bff0604c3e481bf1fa94e56d42a333771e6"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0134",
+    "path": "assets/questions/IMG-CHM11-B13-0134.svg",
+    "description": "Original molecular skeletal structure for Naming branched alkanes from structures",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-004989",
+    "canonicalSmiles": [
+      "CCCCC(C)CC"
+    ],
+    "sha256": "6ee2aa66cec6f674a2b1b33c9c8cd6eee7f356fdb8debb039cbeb1c1f8a479c1"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0135",
+    "path": "assets/questions/IMG-CHM11-B13-0135.svg",
+    "description": "Original molecular skeletal structure for Naming branched alkanes from structures",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-004990",
+    "canonicalSmiles": [
+      "CCCCC(C)C(C)CCC"
+    ],
+    "sha256": "e406caa47b2cfb89f0befa0670fbd0187a4ef7dd795616a9e5d1c456ba552634"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0136",
+    "path": "assets/questions/IMG-CHM11-B13-0136.svg",
+    "description": "Original molecular skeletal structure for Naming branched alkanes from structures",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-004991",
+    "canonicalSmiles": [
+      "CC(C)CCC(C)C"
+    ],
+    "sha256": "c883a90207aa0e22c195eca7026ebf1c9b9f8118f80b5318ed939be2c31cb9e4"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0137",
+    "path": "assets/questions/IMG-CHM11-B13-0137.svg",
+    "description": "Original molecular skeletal structure for Naming branched alkanes from structures",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-004992",
+    "canonicalSmiles": [
+      "CCCC(C)CCC(C)CC"
+    ],
+    "sha256": "2e83d873d2614e7b5eccf38959f4f5825bd93c2c94ddef5840a416f133455186"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0138",
+    "path": "assets/questions/IMG-CHM11-B13-0138.svg",
+    "description": "Original molecular skeletal structure for Naming branched alkanes from structures",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-004993",
+    "canonicalSmiles": [
+      "CCCCC(C)C"
+    ],
+    "sha256": "74521522522bdfd6be8930de5c785d3a38f31860556f3ebb0774f71d7601431f"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0139",
+    "path": "assets/questions/IMG-CHM11-B13-0139.svg",
+    "description": "Original molecular skeletal structure for Naming branched alkanes from structures",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-004994",
+    "canonicalSmiles": [
+      "CCCCCCC(C)C"
+    ],
+    "sha256": "c0dba0d142eee0ce2168d5c8de946dc624e1d0a79a9dde8a75ac9d6bf4cbcd08"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0140",
+    "path": "assets/questions/IMG-CHM11-B13-0140.svg",
+    "description": "Original molecular skeletal structure for Naming branched alkanes from structures",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-004995",
+    "canonicalSmiles": [
+      "CCC(C)C(C)C"
+    ],
+    "sha256": "2e3e2f16a3f9896190d1b5ae12386d3239df6fc072ba1f93cc8602000b5c0b15"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0141",
+    "path": "assets/questions/IMG-CHM11-B13-0141.svg",
+    "description": "Original molecular skeletal structure for Naming branched alkanes from structures",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-004996",
+    "canonicalSmiles": [
+      "CCC(C)C"
+    ],
+    "sha256": "b8f2daca2191916fc6f2f4fa6454ca0f55c9e6ec7363500890f85c9fac46f8d4"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0142",
+    "path": "assets/questions/IMG-CHM11-B13-0142.svg",
+    "description": "Original molecular skeletal structure for Naming branched alkanes from structures",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-004997",
+    "canonicalSmiles": [
+      "CCCCC(C)(C)CCCC"
+    ],
+    "sha256": "975507fc3aa2df4f0f86cb5743b1102674f1e8599aa18dac395b9d8d8963da7b"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0143",
+    "path": "assets/questions/IMG-CHM11-B13-0143.svg",
+    "description": "Original molecular skeletal structure for Naming branched alkanes from structures",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-004998",
+    "canonicalSmiles": [
+      "CCCCCCC(C)(C)CC"
+    ],
+    "sha256": "2105c6b565593bd53b3a405065dca3504471179c0b0f97f45900133a8116b785"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0144",
+    "path": "assets/questions/IMG-CHM11-B13-0144.svg",
+    "description": "Original molecular skeletal structure for Naming branched alkanes from structures",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-004999",
+    "canonicalSmiles": [
+      "CCCC(C)CC(C)CC"
+    ],
+    "sha256": "04e9741362603bf6bc3c338881f18f88ad4f8640ef99cfe35fec76059ab07521"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0145",
+    "path": "assets/questions/IMG-CHM11-B13-0145.svg",
+    "description": "Original molecular skeletal structure for Naming branched alkanes from structures",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-005000",
+    "canonicalSmiles": [
+      "CCCCCC(C)C(C)C"
+    ],
+    "sha256": "a97ed88277301ad6f6c4161c356af579fbafa67ba58e8778a08c4f6bf6b0d2c7"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0146",
+    "path": "assets/questions/IMG-CHM11-B13-0146.svg",
+    "description": "Original molecular skeletal structure for Naming branched alkanes from structures",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-005001",
+    "canonicalSmiles": [
+      "CC(C)CC(C)C"
+    ],
+    "sha256": "b3961bd4abcd15f54c3685d0cfa3d5b6c21a1fcb18c0b4b70179ef155d72d540"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0147",
+    "path": "assets/questions/IMG-CHM11-B13-0147.svg",
+    "description": "Original molecular skeletal structure for Naming branched alkanes from structures",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-005002",
+    "canonicalSmiles": [
+      "CCCCCCC(C)CC"
+    ],
+    "sha256": "68964faae85c91997c83e26ce483c11ec4ead53c87ab55b98ead34301f137620"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0148",
+    "path": "assets/questions/IMG-CHM11-B13-0148.svg",
+    "description": "Original molecular skeletal structure for Naming branched alkanes from structures",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-005003",
+    "canonicalSmiles": [
+      "CCC(C)CC(C)CC"
+    ],
+    "sha256": "bb67e137c4ff5168ef7008e2c31c2c2ed151633ab2e412b135b1e7e96ad300fc"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0149",
+    "path": "assets/questions/IMG-CHM11-B13-0149.svg",
+    "description": "Original molecular skeletal structure for Naming branched alkanes from structures",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-005004",
+    "canonicalSmiles": [
+      "CC(C)CCCCCC(C)C"
+    ],
+    "sha256": "817fb9f09a6320a11682c55d946c21291da5985fb4bf5651fba67040492d2591"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0150",
+    "path": "assets/questions/IMG-CHM11-B13-0150.svg",
+    "description": "Original molecular skeletal structure for Naming branched alkanes from structures",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-005005",
+    "canonicalSmiles": [
+      "CCCCCCCC(C)(C)C"
+    ],
+    "sha256": "674f41e25f60741b658cef56cf373ad0d82bf2af750365628484173bafc2f766"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0151",
+    "path": "assets/questions/IMG-CHM11-B13-0151.svg",
+    "description": "Original molecular skeletal structure for Naming simple oxygen-containing compounds",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-005006",
+    "canonicalSmiles": [
+      "CCCCCCCCO"
+    ],
+    "sha256": "e0d01586d7bdd2e3f8a9d6f4837d1879bbd5bc65d1082215a708b1b1e7eac680"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0152",
+    "path": "assets/questions/IMG-CHM11-B13-0152.svg",
+    "description": "Original molecular skeletal structure for Naming simple oxygen-containing compounds",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-005007",
+    "canonicalSmiles": [
+      "CCCCCC(C)=O"
+    ],
+    "sha256": "f9bc25ebc33669838f0d0139031cbe6b655047b96f25b990c77fbff9f4a8de6e"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0153",
+    "path": "assets/questions/IMG-CHM11-B13-0153.svg",
+    "description": "Original molecular skeletal structure for Naming simple oxygen-containing compounds",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-005008",
+    "canonicalSmiles": [
+      "CCCCCCCCC(=O)O"
+    ],
+    "sha256": "a3d8bc9747e5eff4ad40af558e182abe659f606b90d40d477f5b05c2b52b4b3b"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0154",
+    "path": "assets/questions/IMG-CHM11-B13-0154.svg",
+    "description": "Original molecular skeletal structure for Naming simple oxygen-containing compounds",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-005009",
+    "canonicalSmiles": [
+      "CCCCC(C)=O"
+    ],
+    "sha256": "b30b9243cd0f3cd0d2f0d26c534ff333e79e3b5679e25e064ee8178da75e0a07"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0155",
+    "path": "assets/questions/IMG-CHM11-B13-0155.svg",
+    "description": "Original molecular skeletal structure for Naming simple oxygen-containing compounds",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-005010",
+    "canonicalSmiles": [
+      "CCCCCC(O)CCC"
+    ],
+    "sha256": "f7e51c583f15ebdaa14ef35b941fe2d942fc5f5a04d708bbf229bc45f6a7302e"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0156",
+    "path": "assets/questions/IMG-CHM11-B13-0156.svg",
+    "description": "Original molecular skeletal structure for Naming simple oxygen-containing compounds",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-005011",
+    "canonicalSmiles": [
+      "CCCCCO"
+    ],
+    "sha256": "3771e8e200ecff9b30d96e480c92b08d43025ae8393d7ceea365cacdbe1d4329"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0157",
+    "path": "assets/questions/IMG-CHM11-B13-0157.svg",
+    "description": "Original molecular skeletal structure for Naming simple oxygen-containing compounds",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-005012",
+    "canonicalSmiles": [
+      "CCCC(C)O"
+    ],
+    "sha256": "a9bd479a353a09084e1e11fb66393c01f10310dcbe2b10ed0d5384fb66764151"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0158",
+    "path": "assets/questions/IMG-CHM11-B13-0158.svg",
+    "description": "Original molecular skeletal structure for Naming simple oxygen-containing compounds",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-005013",
+    "canonicalSmiles": [
+      "CCCC(O)CCC"
+    ],
+    "sha256": "0de9700a82936a20acfb2b41bfbefdcbe82a511a6020ac3fe19fc0cc188eb373"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0159",
+    "path": "assets/questions/IMG-CHM11-B13-0159.svg",
+    "description": "Original molecular skeletal structure for Naming simple oxygen-containing compounds",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-005014",
+    "canonicalSmiles": [
+      "CCCC=O"
+    ],
+    "sha256": "1997de3ae1d185081377964bd8d5678e38d17dfcfa32d0c6fb52793d63254037"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0160",
+    "path": "assets/questions/IMG-CHM11-B13-0160.svg",
+    "description": "Original molecular skeletal structure for Naming simple oxygen-containing compounds",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-005015",
+    "canonicalSmiles": [
+      "CCCCCC(=O)O"
+    ],
+    "sha256": "6d6c03d50b61f7aed0977f857fa077799a310faa7238245c20a364f47d3c9e89"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0161",
+    "path": "assets/questions/IMG-CHM11-B13-0161.svg",
+    "description": "Original molecular skeletal structure for Naming simple oxygen-containing compounds",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-005016",
+    "canonicalSmiles": [
+      "CCCC(O)CC"
+    ],
+    "sha256": "bf63e4912f1595aa68f29cdcdd6987d86b97169281b09b05cb1cb3e6835831ce"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0162",
+    "path": "assets/questions/IMG-CHM11-B13-0162.svg",
+    "description": "Original molecular skeletal structure for Naming simple oxygen-containing compounds",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-005017",
+    "canonicalSmiles": [
+      "CCCCCCC(C)O"
+    ],
+    "sha256": "f22ef71838348695bf6b354797bcec28ad23f52cd8767415dcf1b4491f0749e9"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0163",
+    "path": "assets/questions/IMG-CHM11-B13-0163.svg",
+    "description": "Original molecular skeletal structure for Naming simple oxygen-containing compounds",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-005018",
+    "canonicalSmiles": [
+      "CCCC(=O)CCC"
+    ],
+    "sha256": "6e7d7a64e292b8df9d3c91912d6aefb16781987df5e08ca358f5c2db0a864504"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0164",
+    "path": "assets/questions/IMG-CHM11-B13-0164.svg",
+    "description": "Original molecular skeletal structure for Naming simple oxygen-containing compounds",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-005019",
+    "canonicalSmiles": [
+      "CCCCCCCC(=O)O"
+    ],
+    "sha256": "62334fa332b18e38b9a5857249535f505cfbed3b48acb0a5d3f0fb1aebf9678d"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0165",
+    "path": "assets/questions/IMG-CHM11-B13-0165.svg",
+    "description": "Original molecular skeletal structure for Naming simple oxygen-containing compounds",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-005020",
+    "canonicalSmiles": [
+      "CCCCCCC(C)=O"
+    ],
+    "sha256": "55f3159675b7726a286c060fe0d5ba3334fa8bbcb99e23ea0174f94908ce8f16"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0166",
+    "path": "assets/questions/IMG-CHM11-B13-0166.svg",
+    "description": "Original molecular skeletal structure for Naming simple oxygen-containing compounds",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-005021",
+    "canonicalSmiles": [
+      "CCCC(C)=O"
+    ],
+    "sha256": "c0be1dcac649f93329331252211fc57d5fbb3d7ff3ab1940b157b408cc198479"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0167",
+    "path": "assets/questions/IMG-CHM11-B13-0167.svg",
+    "description": "Original molecular skeletal structure for Naming simple oxygen-containing compounds",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-005022",
+    "canonicalSmiles": [
+      "CCCCCC(=O)CCC"
+    ],
+    "sha256": "ff3cdd6bc5fe7c0cb5492d0a3ac96dc0b5560ba08c872388833544b1bf6097bc"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0168",
+    "path": "assets/questions/IMG-CHM11-B13-0168.svg",
+    "description": "Original molecular skeletal structure for Naming simple oxygen-containing compounds",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-005023",
+    "canonicalSmiles": [
+      "CCC(C)=O"
+    ],
+    "sha256": "d8c1fc0f3e10f3c7d7b6ce123c9c95aaebf19403e53e2bbc722699b3b8791b1f"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0169",
+    "path": "assets/questions/IMG-CHM11-B13-0169.svg",
+    "description": "Original molecular skeletal structure for Naming simple oxygen-containing compounds",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-005024",
+    "canonicalSmiles": [
+      "CCCCC(=O)CCC"
+    ],
+    "sha256": "c2268a6168b917756a5503830316b07e0488356660ab12c247b648e6f837fdc4"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0170",
+    "path": "assets/questions/IMG-CHM11-B13-0170.svg",
+    "description": "Original molecular skeletal structure for Naming simple oxygen-containing compounds",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-005025",
+    "canonicalSmiles": [
+      "CCC(=O)O"
+    ],
+    "sha256": "a1c83939a680399d33f50d7cf14a678e6a16ccfbae926b8b2c05233b7b962877"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0171",
+    "path": "assets/questions/IMG-CHM11-B13-0171.svg",
+    "description": "Original molecular skeletal structure for Naming simple oxygen-containing compounds",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-005026",
+    "canonicalSmiles": [
+      "CCCCC=O"
+    ],
+    "sha256": "f1239d54e732db5c5b0603f21185bcd55f7e9753c2a1f44c8fa67a09a72af3f7"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0172",
+    "path": "assets/questions/IMG-CHM11-B13-0172.svg",
+    "description": "Original molecular skeletal structure for Naming simple oxygen-containing compounds",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-005027",
+    "canonicalSmiles": [
+      "CCCCCC=O"
+    ],
+    "sha256": "086ff299bab3b9d92b1032159263813bf9543ab5c1159820b71081303940dd6d"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0173",
+    "path": "assets/questions/IMG-CHM11-B13-0173.svg",
+    "description": "Original molecular skeletal structure for Naming simple oxygen-containing compounds",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-005028",
+    "canonicalSmiles": [
+      "CCCCCCC=O"
+    ],
+    "sha256": "09930313ef8b2a259423265a10541f91101481acb2e864bbd444f99ad9780ae6"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0174",
+    "path": "assets/questions/IMG-CHM11-B13-0174.svg",
+    "description": "Original molecular skeletal structure for Naming simple oxygen-containing compounds",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-005029",
+    "canonicalSmiles": [
+      "CCCCC(=O)CC"
+    ],
+    "sha256": "fe35d4177bc00031bead26af0f543f6bb98d638d8ac68bed0f77f64e42de6ce3"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0175",
+    "path": "assets/questions/IMG-CHM11-B13-0175.svg",
+    "description": "Original molecular skeletal structure for Naming simple oxygen-containing compounds",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-005030",
+    "canonicalSmiles": [
+      "CCCCC(O)CCCC"
+    ],
+    "sha256": "156e2bd9e7d357caf9415c06adfd6e3b27e3cdbb73b6f730b57959309ce58954"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0176",
+    "path": "assets/questions/IMG-CHM11-B13-0176.svg",
+    "description": "Original molecular skeletal structure for Identify structural isomer relationships",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-005031",
+    "canonicalSmiles": [
+      "CCCCCCCC",
+      "CCC(CC)C(C)C"
+    ],
+    "sha256": "46b52ec422cf49b89eb827ce49281a215fcfc5c1870cc300dd239904a6cab9e0"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0177",
+    "path": "assets/questions/IMG-CHM11-B13-0177.svg",
+    "description": "Original molecular skeletal structure for Identify structural isomer relationships",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-005032",
+    "canonicalSmiles": [
+      "CCC=CCCCC",
+      "CCCC=CCCC"
+    ],
+    "sha256": "4a862796bcd410540f9b6f176a0e0a341665cf471c8fb43d25adb5404e3336a9"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0178",
+    "path": "assets/questions/IMG-CHM11-B13-0178.svg",
+    "description": "Original molecular skeletal structure for Identify structural isomer relationships",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-005033",
+    "canonicalSmiles": [
+      "CCCCCO",
+      "CCCOCC"
+    ],
+    "sha256": "2a0519c8f2e56d84bfe9cdc857032bfe66a9406528a208fd542cd4f743a14b97"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0179",
+    "path": "assets/questions/IMG-CHM11-B13-0179.svg",
+    "description": "Original molecular skeletal structure for Identify structural isomer relationships",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-005034",
+    "canonicalSmiles": [
+      "CCCCCCC",
+      "CCCCCCCC"
+    ],
+    "sha256": "db790cbbd6151e964de21bdfeebaf095831cb557146da534ad00cdfd583de3a6"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0180",
+    "path": "assets/questions/IMG-CHM11-B13-0180.svg",
+    "description": "Original molecular skeletal structure for Identify structural isomer relationships",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-005035",
+    "canonicalSmiles": [
+      "CCC(CC)CC",
+      "CCC(C)(C)CC"
+    ],
+    "sha256": "9cf26a43412dd83c19b6d20522d36a39a33d0cbdb4248730b726ed929a5f08f0"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0181",
+    "path": "assets/questions/IMG-CHM11-B13-0181.svg",
+    "description": "Original molecular skeletal structure for Identify structural isomer relationships",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-005036",
+    "canonicalSmiles": [
+      "C=CCCC",
+      "CC=CCC"
+    ],
+    "sha256": "56e80e4682af8f8412f1de75bb5fbe7c3ff3ab1f321f6031f209fabf8050f237"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0182",
+    "path": "assets/questions/IMG-CHM11-B13-0182.svg",
+    "description": "Original molecular skeletal structure for Identify structural isomer relationships",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-005037",
+    "canonicalSmiles": [
+      "CCCCCCCCO",
+      "CCCCOCCCC"
+    ],
+    "sha256": "ba4e56fc4c7e2d8829b5935b4ac2c65cb8620ca4d2e2176123fa0c0291c9651a"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0183",
+    "path": "assets/questions/IMG-CHM11-B13-0183.svg",
+    "description": "Original molecular skeletal structure for Identify structural isomer relationships",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-005038",
+    "canonicalSmiles": [
+      "CCCC",
+      "CCCCC"
+    ],
+    "sha256": "2a28447fb9898bcf63b161da47def45b29f03be4a20d918cd532d7ee6a59cdf9"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0184",
+    "path": "assets/questions/IMG-CHM11-B13-0184.svg",
+    "description": "Original molecular skeletal structure for Identify structural isomer relationships",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-005039",
+    "canonicalSmiles": [
+      "CCCC(C)CC",
+      "CCC(C)(C)CC"
+    ],
+    "sha256": "e5d1e07b1256f033f8863eb77eedd7c48e7b969f09a3d3f8ca758583d986a4ac"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0185",
+    "path": "assets/questions/IMG-CHM11-B13-0185.svg",
+    "description": "Original molecular skeletal structure for Identify structural isomer relationships",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-005040",
+    "canonicalSmiles": [
+      "CC=CCCCC",
+      "CCC=CCCC"
+    ],
+    "sha256": "5461d7d947608c422f2ae41de45a6df4314b7ee1414bf0a40f7032bae281987d"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0186",
+    "path": "assets/questions/IMG-CHM11-B13-0186.svg",
+    "description": "Original molecular skeletal structure for Identify structural isomer relationships",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-005041",
+    "canonicalSmiles": [
+      "CCCCCCO",
+      "CCCCOCC"
+    ],
+    "sha256": "ca542fdf189d82d5afd5e7528224e1fb2e5bc5ec416bae60e8a870533e70ca66"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0187",
+    "path": "assets/questions/IMG-CHM11-B13-0187.svg",
+    "description": "Original molecular skeletal structure for Identify structural isomer relationships",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-005042",
+    "canonicalSmiles": [
+      "CCCCC(C)C",
+      "CCCCCCCC"
+    ],
+    "sha256": "b58d33afb2702a5f7f957fbcdaef82b783ddbab76f7f16961949baa214db364a"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0188",
+    "path": "assets/questions/IMG-CHM11-B13-0188.svg",
+    "description": "Original molecular skeletal structure for Identify structural isomer relationships",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-005043",
+    "canonicalSmiles": [
+      "CCCC(C)(C)CC",
+      "CC(C)CC(C)(C)C"
+    ],
+    "sha256": "f8d8acee30bc9e31b7a03f8a2e184dc80e328d58a8725ccd25163914a3dd7129"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0189",
+    "path": "assets/questions/IMG-CHM11-B13-0189.svg",
+    "description": "Original molecular skeletal structure for Identify structural isomer relationships",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-005044",
+    "canonicalSmiles": [
+      "CCC=CCCCCC",
+      "CCCC=CCCCC"
+    ],
+    "sha256": "e3b45f97e840836f4eec8ab653ce0341155293da8f98c45b76e0f632f862ce28"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0190",
+    "path": "assets/questions/IMG-CHM11-B13-0190.svg",
+    "description": "Original molecular skeletal structure for Identify structural isomer relationships",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-005045",
+    "canonicalSmiles": [
+      "CCCCCCCCO",
+      "CCCCCCOCC"
+    ],
+    "sha256": "760f214c3f1f5c4823c246f78df828c29a6cba1837e6e82758f1ee8bda634319"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0191",
+    "path": "assets/questions/IMG-CHM11-B13-0191.svg",
+    "description": "Original molecular skeletal structure for Identify structural isomer relationships",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-005046",
+    "canonicalSmiles": [
+      "CCC(C)C",
+      "CCCCCC"
+    ],
+    "sha256": "c2054446dc76e312f1e841685aafe1238f344fa306d265dd9a06453c6303dff2"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0192",
+    "path": "assets/questions/IMG-CHM11-B13-0192.svg",
+    "description": "Original molecular skeletal structure for Identify structural isomer relationships",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-005047",
+    "canonicalSmiles": [
+      "CCCCCCCC",
+      "CCC(C)(C)C(C)C"
+    ],
+    "sha256": "7d0ee495cb6018d473afa2a0c7e353fad45bd76e8f903f624e018dd5a5b38a62"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0193",
+    "path": "assets/questions/IMG-CHM11-B13-0193.svg",
+    "description": "Original molecular skeletal structure for Identify structural isomer relationships",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-005048",
+    "canonicalSmiles": [
+      "CC=CCCCCC",
+      "CCCC=CCCC"
+    ],
+    "sha256": "b17bb228d08941e695472ddda1da50d5102629be532c997448b17507eda314e2"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0194",
+    "path": "assets/questions/IMG-CHM11-B13-0194.svg",
+    "description": "Original molecular skeletal structure for Identify structural isomer relationships",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-005049",
+    "canonicalSmiles": [
+      "CCCCO",
+      "CCOCC"
+    ],
+    "sha256": "7ca8889c596df989ff6896ef1ca6da01c96a58f69d9bd35a653fb1715075096c"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0195",
+    "path": "assets/questions/IMG-CHM11-B13-0195.svg",
+    "description": "Original molecular skeletal structure for Identify structural isomer relationships",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-005050",
+    "canonicalSmiles": [
+      "CCCC(C)CC",
+      "CCCCCCCC"
+    ],
+    "sha256": "f302ea99e56be8b4c9b76227b3a73d97f413c1ea225ae892f1a68f770e7b80b6"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0196",
+    "path": "assets/questions/IMG-CHM11-B13-0196.svg",
+    "description": "Original molecular skeletal structure for Identify structural isomer relationships",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-005051",
+    "canonicalSmiles": [
+      "CCCCCC(C)C",
+      "CCCC(C)C(C)C"
+    ],
+    "sha256": "2283f4b39a76866bae174dc139e19c142b4538d0db7946159aad928d2a5014dd"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0197",
+    "path": "assets/questions/IMG-CHM11-B13-0197.svg",
+    "description": "Original molecular skeletal structure for Identify structural isomer relationships",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-005052",
+    "canonicalSmiles": [
+      "C=CCCCCCC",
+      "CC=CCCCCC"
+    ],
+    "sha256": "8d33dd1024c7dcc366e8721b594199cb4e1457d2f84d37e9f7a8dae87705874d"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0198",
+    "path": "assets/questions/IMG-CHM11-B13-0198.svg",
+    "description": "Original molecular skeletal structure for Identify structural isomer relationships",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-005053",
+    "canonicalSmiles": [
+      "CCCCCCCO",
+      "CCCCCCOC"
+    ],
+    "sha256": "9fd82f6db22d6e311338ee907d8aea3567be817224052391f5f2a3143fbf3455"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0199",
+    "path": "assets/questions/IMG-CHM11-B13-0199.svg",
+    "description": "Original molecular skeletal structure for Identify structural isomer relationships",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-005054",
+    "canonicalSmiles": [
+      "CC(C)C",
+      "CCCCC"
+    ],
+    "sha256": "54b8f3846f04ecbe09fba14f6eea1f236259e166ec596d6d9478d91414dc8e31"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0200",
+    "path": "assets/questions/IMG-CHM11-B13-0200.svg",
+    "description": "Original molecular skeletal structure for Identify structural isomer relationships",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-005055",
+    "canonicalSmiles": [
+      "CCCC(C)CCC",
+      "CCC(C)C(C)(C)C"
+    ],
+    "sha256": "d5143963eb1ab49d786d872540dcc6f01f36aa2279b18e6e5ea7660807c26960"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0201",
+    "path": "assets/questions/IMG-CHM11-B13-0201.svg",
+    "description": "Original molecular skeletal structure for Naming monoalkenes and monoalkynes",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-005556",
+    "canonicalSmiles": [
+      "CC#CCCCCCC"
+    ],
+    "sha256": "653df66330b4b45918e7151d4254bf3005149f77743c5e7c1527f7c2a7cb9f82"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0202",
+    "path": "assets/questions/IMG-CHM11-B13-0202.svg",
+    "description": "Original molecular skeletal structure for Naming monoalkenes and monoalkynes",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-005557",
+    "canonicalSmiles": [
+      "CCC#CCC"
+    ],
+    "sha256": "237267f47cf45a67e76f97065669bba914b67be56eee6d968d430e7fd7c68f37"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0203",
+    "path": "assets/questions/IMG-CHM11-B13-0203.svg",
+    "description": "Original molecular skeletal structure for Naming monoalkenes and monoalkynes",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-005558",
+    "canonicalSmiles": [
+      "CCC#CCCCC"
+    ],
+    "sha256": "3a5c3c1693e6e4860b3d418ee7620921066e2da035cbc4959719e91adc83a85f"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0204",
+    "path": "assets/questions/IMG-CHM11-B13-0204.svg",
+    "description": "Original molecular skeletal structure for Naming monoalkenes and monoalkynes",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-005559",
+    "canonicalSmiles": [
+      "C#CCC"
+    ],
+    "sha256": "82d6250601b02db8d2854988f0c0542a9553e6cad156ec01d74a89eed2398ae6"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0205",
+    "path": "assets/questions/IMG-CHM11-B13-0205.svg",
+    "description": "Original molecular skeletal structure for Naming monoalkenes and monoalkynes",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-005560",
+    "canonicalSmiles": [
+      "CCC=CCCCC"
+    ],
+    "sha256": "7efb4f8cfedacd051c7a379556672d512e220c92660d2b94ec762cd42012ace1"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0206",
+    "path": "assets/questions/IMG-CHM11-B13-0206.svg",
+    "description": "Original molecular skeletal structure for Naming monoalkenes and monoalkynes",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-005561",
+    "canonicalSmiles": [
+      "CCCC#CCCCC"
+    ],
+    "sha256": "8e12ea1eeb09515575b2b756b5df566a0c69f71f8f97d1b9f8aff7818a12a8d3"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0207",
+    "path": "assets/questions/IMG-CHM11-B13-0207.svg",
+    "description": "Original molecular skeletal structure for Naming monoalkenes and monoalkynes",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-005562",
+    "canonicalSmiles": [
+      "CCC=CCCCCC"
+    ],
+    "sha256": "fddf3e944147fa7880a519090db02618443894557288ae26d4e86893fead1d5d"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0208",
+    "path": "assets/questions/IMG-CHM11-B13-0208.svg",
+    "description": "Original molecular skeletal structure for Naming monoalkenes and monoalkynes",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-005563",
+    "canonicalSmiles": [
+      "C=CCCCCCCC"
+    ],
+    "sha256": "b6b91801d492d5e273b8555a19f41fcc47979e1f9ff50dc0b6a865248e8cb1c4"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0209",
+    "path": "assets/questions/IMG-CHM11-B13-0209.svg",
+    "description": "Original molecular skeletal structure for Naming monoalkenes and monoalkynes",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-005564",
+    "canonicalSmiles": [
+      "CC=CCC"
+    ],
+    "sha256": "79a2ff341cd6c77caa41e1308d8705523ca1915af61135b2216c28c12a53d742"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0210",
+    "path": "assets/questions/IMG-CHM11-B13-0210.svg",
+    "description": "Original molecular skeletal structure for Naming monoalkenes and monoalkynes",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-005565",
+    "canonicalSmiles": [
+      "CC#CCCCCC"
+    ],
+    "sha256": "5dbef2b12ec095035955129da78596e59dfe0bfc92c970f01da68a294e46a9c3"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0211",
+    "path": "assets/questions/IMG-CHM11-B13-0211.svg",
+    "description": "Original molecular skeletal structure for Naming monoalkenes and monoalkynes",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-005566",
+    "canonicalSmiles": [
+      "CC#CC"
+    ],
+    "sha256": "af3d6efe13f12d5b4540aa7d6241e9094f5c74298a27ef84255f8ec89b6b3e17"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0212",
+    "path": "assets/questions/IMG-CHM11-B13-0212.svg",
+    "description": "Original molecular skeletal structure for Naming monoalkenes and monoalkynes",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-005567",
+    "canonicalSmiles": [
+      "CCC#CCCC"
+    ],
+    "sha256": "c867499765db13dac965eb9b25c40eb1224d90cd0d7c74b243306858f2dfdc35"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0213",
+    "path": "assets/questions/IMG-CHM11-B13-0213.svg",
+    "description": "Original molecular skeletal structure for Naming monoalkenes and monoalkynes",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-005568",
+    "canonicalSmiles": [
+      "CC=CCCCCCC"
+    ],
+    "sha256": "8f015f62aaa87dad26c9acc4376f845627624cf28abae8de200769b3fc6dbd20"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0214",
+    "path": "assets/questions/IMG-CHM11-B13-0214.svg",
+    "description": "Original molecular skeletal structure for Naming monoalkenes and monoalkynes",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-005569",
+    "canonicalSmiles": [
+      "C=CCCCCC"
+    ],
+    "sha256": "ce3ac5461e2dd6d1aeeb47b534b923f898e8873ef7d38a3f86cabad39b3c0765"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0215",
+    "path": "assets/questions/IMG-CHM11-B13-0215.svg",
+    "description": "Original molecular skeletal structure for Naming monoalkenes and monoalkynes",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-005570",
+    "canonicalSmiles": [
+      "C#CCCCCC"
+    ],
+    "sha256": "2293ca5bb56657deb5aa9d4cf33622b542813d0f134cf28a1d01b1edd9fa39d6"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0216",
+    "path": "assets/questions/IMG-CHM11-B13-0216.svg",
+    "description": "Original molecular skeletal structure for Naming monoalkenes and monoalkynes",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-005571",
+    "canonicalSmiles": [
+      "C#CCCCCCC"
+    ],
+    "sha256": "7059ac476384de515819dbe378c9eeb54d85429895edd5c3b02eb49901e7d2ee"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0217",
+    "path": "assets/questions/IMG-CHM11-B13-0217.svg",
+    "description": "Original molecular skeletal structure for Naming monoalkenes and monoalkynes",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-005572",
+    "canonicalSmiles": [
+      "CCCC#CCCC"
+    ],
+    "sha256": "bde69676f0b22f9b1f43a49688dc247d0cee6b4e9683fe90de803643920595b9"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0218",
+    "path": "assets/questions/IMG-CHM11-B13-0218.svg",
+    "description": "Original molecular skeletal structure for Naming monoalkenes and monoalkynes",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-005573",
+    "canonicalSmiles": [
+      "C=CCCCCCC"
+    ],
+    "sha256": "165bf4f3bcfa3730921a76f2aaab14f8223734d05c56c7c6d25cb58fa5324b1c"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0219",
+    "path": "assets/questions/IMG-CHM11-B13-0219.svg",
+    "description": "Original molecular skeletal structure for Naming monoalkenes and monoalkynes",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-005574",
+    "canonicalSmiles": [
+      "CC#CCCC"
+    ],
+    "sha256": "8cfcca96c680c6445f2cf3e861979fb3e03347b858ebb8997efa1904f0bd1375"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0220",
+    "path": "assets/questions/IMG-CHM11-B13-0220.svg",
+    "description": "Original molecular skeletal structure for Naming monoalkenes and monoalkynes",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-005575",
+    "canonicalSmiles": [
+      "CCCC=CCCC"
+    ],
+    "sha256": "06732784e6c61832125ba5c8b8cb4dec1cd78ec24052575d91d2b7f847245fa1"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0221",
+    "path": "assets/questions/IMG-CHM11-B13-0221.svg",
+    "description": "Original molecular skeletal structure for Naming monoalkenes and monoalkynes",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-005576",
+    "canonicalSmiles": [
+      "CC=CCCCCC"
+    ],
+    "sha256": "38ebeabd12e1491c51e63f6255b0e6f45cbef3197a5f3dd658f26663533613a9"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0222",
+    "path": "assets/questions/IMG-CHM11-B13-0222.svg",
+    "description": "Original molecular skeletal structure for Naming monoalkenes and monoalkynes",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-005577",
+    "canonicalSmiles": [
+      "C=CCCCC"
+    ],
+    "sha256": "0756a73b3db0998b757c17fb06b7d5a24fce1f8b89c54d8f1b33b2acb2fb4e4d"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0223",
+    "path": "assets/questions/IMG-CHM11-B13-0223.svg",
+    "description": "Original molecular skeletal structure for Naming monoalkenes and monoalkynes",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-005578",
+    "canonicalSmiles": [
+      "CC=CCCC"
+    ],
+    "sha256": "8642386e2759740c7a7ddcfdbf83e755bcdba1c57e0a321179efa2097fc9ba43"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0224",
+    "path": "assets/questions/IMG-CHM11-B13-0224.svg",
+    "description": "Original molecular skeletal structure for Naming monoalkenes and monoalkynes",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-005579",
+    "canonicalSmiles": [
+      "CCC#CCCCCC"
+    ],
+    "sha256": "97f9f611a17a93b2cc5dacd6351e045ad1c493fbf621520a99a50e5498c9feb9"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0225",
+    "path": "assets/questions/IMG-CHM11-B13-0225.svg",
+    "description": "Original molecular skeletal structure for Naming monoalkenes and monoalkynes",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-005580",
+    "canonicalSmiles": [
+      "C#CCCCCCCC"
+    ],
+    "sha256": "b420bc34d1a6869553e27874e1545fad8ac2b73c7a634aaa7bad15f3b602dbb4"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0226",
+    "path": "assets/questions/IMG-CHM11-B13-0226.svg",
+    "description": "Original molecular skeletal structure for Geometrical-isomer eligibility from structures",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-005581",
+    "canonicalSmiles": [
+      "CCC=CCC(C)C"
+    ],
+    "sha256": "0fcbf8f4c1c904576bd936f9907a35f74c17d868e04b760cedda1bf77cba5d74"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0227",
+    "path": "assets/questions/IMG-CHM11-B13-0227.svg",
+    "description": "Original molecular skeletal structure for Geometrical-isomer eligibility from structures",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-005582",
+    "canonicalSmiles": [
+      "C=C(CCC)CCCC"
+    ],
+    "sha256": "3e574a1886ca762146eb017cac91eeeca432c01de636b43778c154de7918a42c"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0228",
+    "path": "assets/questions/IMG-CHM11-B13-0228.svg",
+    "description": "Original molecular skeletal structure for Geometrical-isomer eligibility from structures",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-005583",
+    "canonicalSmiles": [
+      "CCCC=CCC(C)C"
+    ],
+    "sha256": "7c7e9572a4cd4c6cc8ae2c772b659efe96d8873aaf6d057ce409afdc6ad647ad"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0229",
+    "path": "assets/questions/IMG-CHM11-B13-0229.svg",
+    "description": "Original molecular skeletal structure for Geometrical-isomer eligibility from structures",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-005584",
+    "canonicalSmiles": [
+      "C=C(CC)C(C)CCC"
+    ],
+    "sha256": "2ee56643d2782f76fe71b2f6004ee050be6d4b13e63d63f6ff46e4a67e694e4d"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0230",
+    "path": "assets/questions/IMG-CHM11-B13-0230.svg",
+    "description": "Original molecular skeletal structure for Geometrical-isomer eligibility from structures",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-005585",
+    "canonicalSmiles": [
+      "CC=CCCCC"
+    ],
+    "sha256": "82216bffaf65e9e361d480feed259a9e514f08c9e99b18ba511e477e4bcf8e14"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0231",
+    "path": "assets/questions/IMG-CHM11-B13-0231.svg",
+    "description": "Original molecular skeletal structure for Geometrical-isomer eligibility from structures",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-005586",
+    "canonicalSmiles": [
+      "C=CCC(C)C"
+    ],
+    "sha256": "91362119f83a4c7948b75679a5719e53f8ec13b74c3d5cce85df9c152bda017e"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0232",
+    "path": "assets/questions/IMG-CHM11-B13-0232.svg",
+    "description": "Original molecular skeletal structure for Geometrical-isomer eligibility from structures",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-005587",
+    "canonicalSmiles": [
+      "CC=C(C)C(C)C(C)C"
+    ],
+    "sha256": "5f37d858b2c015200bff4466a477b0c6b07c266122d08e6bf432424c3eeacfa4"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0233",
+    "path": "assets/questions/IMG-CHM11-B13-0233.svg",
+    "description": "Original molecular skeletal structure for Geometrical-isomer eligibility from structures",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-005588",
+    "canonicalSmiles": [
+      "C=C(C)CCCC(C)C"
+    ],
+    "sha256": "943cb806cd085056911f8a1ffd9b600e96a4870840c9ae3d536bdd304f916c12"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0234",
+    "path": "assets/questions/IMG-CHM11-B13-0234.svg",
+    "description": "Original molecular skeletal structure for Geometrical-isomer eligibility from structures",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-005589",
+    "canonicalSmiles": [
+      "CCCC=CCCC"
+    ],
+    "sha256": "06732784e6c61832125ba5c8b8cb4dec1cd78ec24052575d91d2b7f847245fa1"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0235",
+    "path": "assets/questions/IMG-CHM11-B13-0235.svg",
+    "description": "Original molecular skeletal structure for Geometrical-isomer eligibility from structures",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-005590",
+    "canonicalSmiles": [
+      "C=CC(C)C(C)C(C)C"
+    ],
+    "sha256": "7f2cb74d2a88b7b670f4fccc26921be7d52a69e6ead866c3db969f38fabc670d"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0236",
+    "path": "assets/questions/IMG-CHM11-B13-0236.svg",
+    "description": "Original molecular skeletal structure for Geometrical-isomer eligibility from structures",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-005591",
+    "canonicalSmiles": [
+      "CCC=CC(C)C"
+    ],
+    "sha256": "13dc5452d32c35429ea3fc0ad3bd304279df276a3098514c5c938d2602cac182"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0237",
+    "path": "assets/questions/IMG-CHM11-B13-0237.svg",
+    "description": "Original molecular skeletal structure for Geometrical-isomer eligibility from structures",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-005592",
+    "canonicalSmiles": [
+      "C=C(C)C(C)C(C)C"
+    ],
+    "sha256": "f45921de234b7b708d93acb13dd9f4f2ea1efe65c758248d14688ba9f5f11fe2"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0238",
+    "path": "assets/questions/IMG-CHM11-B13-0238.svg",
+    "description": "Original molecular skeletal structure for Geometrical-isomer eligibility from structures",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-005593",
+    "canonicalSmiles": [
+      "CCCC=CC(C)(C)C"
+    ],
+    "sha256": "5fca92126c3e3216f5a7904d8dc8f8a83f28e653fd1acfc03ad1976ab5ddebe7"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0239",
+    "path": "assets/questions/IMG-CHM11-B13-0239.svg",
+    "description": "Original molecular skeletal structure for Geometrical-isomer eligibility from structures",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-005594",
+    "canonicalSmiles": [
+      "C=CCCC(C)C"
+    ],
+    "sha256": "e3b719413b1500d3c75e26fcc3a6263d2718385711e9331907fc914064b03ecf"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0240",
+    "path": "assets/questions/IMG-CHM11-B13-0240.svg",
+    "description": "Original molecular skeletal structure for Geometrical-isomer eligibility from structures",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-005595",
+    "canonicalSmiles": [
+      "CC=C(CC)C(C)C"
+    ],
+    "sha256": "2f39a6608f06a2237084899197eb924112032c8b8fad09dce2584a869a1174a3"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0241",
+    "path": "assets/questions/IMG-CHM11-B13-0241.svg",
+    "description": "Original molecular skeletal structure for Geometrical-isomer eligibility from structures",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-005596",
+    "canonicalSmiles": [
+      "C=C(C)CCC(C)C"
+    ],
+    "sha256": "edaf69f1ac2dd608835560b050750820bd3a56076be1598cc13f14913cc84c5d"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0242",
+    "path": "assets/questions/IMG-CHM11-B13-0242.svg",
+    "description": "Original molecular skeletal structure for Geometrical-isomer eligibility from structures",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-005597",
+    "canonicalSmiles": [
+      "CC=C(C)CCCCC"
+    ],
+    "sha256": "c6ffc579aa5f5d19ee0921e63627cbec44224730f33dbc592e1063438637a6a8"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0243",
+    "path": "assets/questions/IMG-CHM11-B13-0243.svg",
+    "description": "Original molecular skeletal structure for Geometrical-isomer eligibility from structures",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-005598",
+    "canonicalSmiles": [
+      "C=CCC(CC)C(C)C"
+    ],
+    "sha256": "2ca63111aebc231866a1feb52ce3a5b73a832bb66a68c89bf0147e6792f9fcea"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0244",
+    "path": "assets/questions/IMG-CHM11-B13-0244.svg",
+    "description": "Original molecular skeletal structure for Geometrical-isomer eligibility from structures",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-005599",
+    "canonicalSmiles": [
+      "CCC=C(C)CC(C)C"
+    ],
+    "sha256": "b37db4a61fe1c1a6ddac4ca26f0bb8b262f32d72913e19761bb1270a44669780"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0245",
+    "path": "assets/questions/IMG-CHM11-B13-0245.svg",
+    "description": "Original molecular skeletal structure for Geometrical-isomer eligibility from structures",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-005600",
+    "canonicalSmiles": [
+      "C=CC(C)C(C)(C)C"
+    ],
+    "sha256": "9a9b8bbccdc636ea9c0503a16970fbb940e78889abbae40157fe99cab483b0d6"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0246",
+    "path": "assets/questions/IMG-CHM11-B13-0246.svg",
+    "description": "Original molecular skeletal structure for Geometrical-isomer eligibility from structures",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-005601",
+    "canonicalSmiles": [
+      "CC=CCC(C)(C)CC"
+    ],
+    "sha256": "6f457e75469d0f218cf10809221fbff17864359a9c061479c0f28b6e754a0546"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0247",
+    "path": "assets/questions/IMG-CHM11-B13-0247.svg",
+    "description": "Original molecular skeletal structure for Geometrical-isomer eligibility from structures",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-005602",
+    "canonicalSmiles": [
+      "C=CC(C)CC"
+    ],
+    "sha256": "5eb4a22a1f7cd6613bfacf8751dc962fbf057e1e298ae414da9038b48270aa7a"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0248",
+    "path": "assets/questions/IMG-CHM11-B13-0248.svg",
+    "description": "Original molecular skeletal structure for Geometrical-isomer eligibility from structures",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-005603",
+    "canonicalSmiles": [
+      "CCC=C(C)CCC"
+    ],
+    "sha256": "6480ffb52896358e8d2cf4f781862abd56b5185068539a2e8479686f5e9d2e8d"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0249",
+    "path": "assets/questions/IMG-CHM11-B13-0249.svg",
+    "description": "Original molecular skeletal structure for Geometrical-isomer eligibility from structures",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-005604",
+    "canonicalSmiles": [
+      "C=CCC(C)C(C)C"
+    ],
+    "sha256": "aca2e4d6a5c38567bb85a1a61fff5ec4c4825c1f602f1a0dde61505bd51b4339"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0250",
+    "path": "assets/questions/IMG-CHM11-B13-0250.svg",
+    "description": "Original molecular skeletal structure for Geometrical-isomer eligibility from structures",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-005605",
+    "canonicalSmiles": [
+      "CC(=CC(C)C)C(C)C"
+    ],
+    "sha256": "f7817c0c8e9b708ac8781622428b8b9900aee3c2f1cedf4e36ab4269e2f00e17"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0251",
+    "path": "assets/questions/IMG-CHM11-B13-0251.svg",
+    "description": "Original molecular skeletal structure for Ozonolysis fragment reasoning from structures",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-005606",
+    "canonicalSmiles": [
+      "C=C(C)C"
+    ],
+    "sha256": "a46d012cfb545971d40cff650397c5a02a8c22e440c39f54c520e9cc668c6cd7"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0252",
+    "path": "assets/questions/IMG-CHM11-B13-0252.svg",
+    "description": "Original molecular skeletal structure for Ozonolysis fragment reasoning from structures",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-005607",
+    "canonicalSmiles": [
+      "C=CC(C)C"
+    ],
+    "sha256": "aa5638bb647f7dd51d4e3c9572ca011b6d8e2478ee0d05039efb3729b5c0cd15"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0253",
+    "path": "assets/questions/IMG-CHM11-B13-0253.svg",
+    "description": "Original molecular skeletal structure for Ozonolysis fragment reasoning from structures",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-005608",
+    "canonicalSmiles": [
+      "C=C(C)C(C)C"
+    ],
+    "sha256": "06ebcf85c6a57ca9bcbe56b31cfc18e0d2da5698144be76877e18dc8f6ea1da4"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0254",
+    "path": "assets/questions/IMG-CHM11-B13-0254.svg",
+    "description": "Original molecular skeletal structure for Ozonolysis fragment reasoning from structures",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-005609",
+    "canonicalSmiles": [
+      "C=C(C)CC(C)C"
+    ],
+    "sha256": "9ed6508db0d064b9e265414580dc03ecf2418eb134830ff6322cf253183d705b"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0255",
+    "path": "assets/questions/IMG-CHM11-B13-0255.svg",
+    "description": "Original molecular skeletal structure for Ozonolysis fragment reasoning from structures",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-005610",
+    "canonicalSmiles": [
+      "CC=CC(C)CCC"
+    ],
+    "sha256": "740944abf23eed3aa7de53a7ef28fd1544edf1d9111e1fd45e7de2279afd5368"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0256",
+    "path": "assets/questions/IMG-CHM11-B13-0256.svg",
+    "description": "Original molecular skeletal structure for Ozonolysis fragment reasoning from structures",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-005611",
+    "canonicalSmiles": [
+      "CCC(C)=CC(C)CC"
+    ],
+    "sha256": "8a6e9b4722c65c549a2cf9efe1a2caad0b487a6d6bf5917d184d986c40406a9e"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0257",
+    "path": "assets/questions/IMG-CHM11-B13-0257.svg",
+    "description": "Original molecular skeletal structure for Ozonolysis fragment reasoning from structures",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-005612",
+    "canonicalSmiles": [
+      "C=CCC"
+    ],
+    "sha256": "f436a8fd619368762096025f71df36627e75bf42e54fa50df092e292533310db"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0258",
+    "path": "assets/questions/IMG-CHM11-B13-0258.svg",
+    "description": "Original molecular skeletal structure for Ozonolysis fragment reasoning from structures",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-005613",
+    "canonicalSmiles": [
+      "C=C(C)CC"
+    ],
+    "sha256": "c098a6fddb6cd894266ad22e8ec1df8ba0b34cf01b6a4017dd40cec01d076d58"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0259",
+    "path": "assets/questions/IMG-CHM11-B13-0259.svg",
+    "description": "Original molecular skeletal structure for Ozonolysis fragment reasoning from structures",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-005614",
+    "canonicalSmiles": [
+      "CCC=C(C)C"
+    ],
+    "sha256": "61b79b27f8b83ad1e744cedf6ae5ad1bd6ff058a0dc6f528450e892442526ec8"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0260",
+    "path": "assets/questions/IMG-CHM11-B13-0260.svg",
+    "description": "Original molecular skeletal structure for Ozonolysis fragment reasoning from structures",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-005615",
+    "canonicalSmiles": [
+      "CCCC=C(C)C"
+    ],
+    "sha256": "ef878539b42aa5bef0ad0a98716b1b88ec75a375165a203dae3e8321a43454fb"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0261",
+    "path": "assets/questions/IMG-CHM11-B13-0261.svg",
+    "description": "Original molecular skeletal structure for Ozonolysis fragment reasoning from structures",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-005616",
+    "canonicalSmiles": [
+      "C=C(CC)C(C)CC"
+    ],
+    "sha256": "2e490536127de6495e67d8a7959f279baa65ca660418b4e61c33f364c177ed80"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0262",
+    "path": "assets/questions/IMG-CHM11-B13-0262.svg",
+    "description": "Original molecular skeletal structure for Ozonolysis fragment reasoning from structures",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-005617",
+    "canonicalSmiles": [
+      "C=C(CC)C(CC)CC"
+    ],
+    "sha256": "4fd15496d9a037e7ee4af932749599a80a1f91fcfe12b0faf138a21da4ba0b6a"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0263",
+    "path": "assets/questions/IMG-CHM11-B13-0263.svg",
+    "description": "Original molecular skeletal structure for Ozonolysis fragment reasoning from structures",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-005618",
+    "canonicalSmiles": [
+      "CC=CC"
+    ],
+    "sha256": "7c11bf7dd588373594901bb51e673e29fad20189b1586cb549cad52b22fd7802"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0264",
+    "path": "assets/questions/IMG-CHM11-B13-0264.svg",
+    "description": "Original molecular skeletal structure for Ozonolysis fragment reasoning from structures",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-005619",
+    "canonicalSmiles": [
+      "CC=CCC"
+    ],
+    "sha256": "1061a7816e89429d5d7f9b3fd20a2f81da3570247792b0d03b9d12d94c1cfbac"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0265",
+    "path": "assets/questions/IMG-CHM11-B13-0265.svg",
+    "description": "Original molecular skeletal structure for Ozonolysis fragment reasoning from structures",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-005620",
+    "canonicalSmiles": [
+      "CC=C(C)CC"
+    ],
+    "sha256": "d6bfb172649c9bd1b29619903bd0d78d981cc023eaad8f6c57831db9e8f802d3"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0266",
+    "path": "assets/questions/IMG-CHM11-B13-0266.svg",
+    "description": "Original molecular skeletal structure for Ozonolysis fragment reasoning from structures",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-005621",
+    "canonicalSmiles": [
+      "C=C(C)C(C)(C)C"
+    ],
+    "sha256": "c1a935c68f64e118238f7a39016fbd7a13a299a3e31c7d7eef14559172c91907"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0267",
+    "path": "assets/questions/IMG-CHM11-B13-0267.svg",
+    "description": "Original molecular skeletal structure for Ozonolysis fragment reasoning from structures",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-005622",
+    "canonicalSmiles": [
+      "CC=CC(C)(C)CC"
+    ],
+    "sha256": "9d81fc3157e4d568ac062ae2cc8e4b39c67dbee9cc85be05ec8d9b183bf6d7ad"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0268",
+    "path": "assets/questions/IMG-CHM11-B13-0268.svg",
+    "description": "Original molecular skeletal structure for Ozonolysis fragment reasoning from structures",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-005623",
+    "canonicalSmiles": [
+      "C=CC(CC)C(C)CC"
+    ],
+    "sha256": "184573e3976a214c935a244566b3e3ba94df9d525652ff7cc1e91598002aab85"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0269",
+    "path": "assets/questions/IMG-CHM11-B13-0269.svg",
+    "description": "Original molecular skeletal structure for Ozonolysis fragment reasoning from structures",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-005624",
+    "canonicalSmiles": [
+      "C=CCCC"
+    ],
+    "sha256": "e6c4a69b25385390bf33fe96be2165214e83c2b055c1575349d91164487fd957"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0270",
+    "path": "assets/questions/IMG-CHM11-B13-0270.svg",
+    "description": "Original molecular skeletal structure for Ozonolysis fragment reasoning from structures",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-005625",
+    "canonicalSmiles": [
+      "C=C(CC)CC"
+    ],
+    "sha256": "c7076d1a46b7879d7ca25517a0f699644cd6153c8198e387380a1e0a62d91b25"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0271",
+    "path": "assets/questions/IMG-CHM11-B13-0271.svg",
+    "description": "Original molecular skeletal structure for Ozonolysis fragment reasoning from structures",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-005626",
+    "canonicalSmiles": [
+      "C=CCC(C)CC"
+    ],
+    "sha256": "d93ab75b5d358a09ff8b8bde39a3f440b3b77962f4364616584aa92f3f5c8a4d"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0272",
+    "path": "assets/questions/IMG-CHM11-B13-0272.svg",
+    "description": "Original molecular skeletal structure for Ozonolysis fragment reasoning from structures",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-005627",
+    "canonicalSmiles": [
+      "C=CC(C)(C)C(C)C"
+    ],
+    "sha256": "ffe64899dcedc4a96d097710cbb768c3d286bd7585e6cd8348684117a6d8cffd"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0273",
+    "path": "assets/questions/IMG-CHM11-B13-0273.svg",
+    "description": "Original molecular skeletal structure for Ozonolysis fragment reasoning from structures",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-005628",
+    "canonicalSmiles": [
+      "CCCC(CC)=C(C)C"
+    ],
+    "sha256": "2ef7b954d798bca3f2be78b446d92856a91648b70b759b8ea3db634d707dc609"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0274",
+    "path": "assets/questions/IMG-CHM11-B13-0274.svg",
+    "description": "Original molecular skeletal structure for Ozonolysis fragment reasoning from structures",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-005629",
+    "canonicalSmiles": [
+      "CC=C(C)C"
+    ],
+    "sha256": "4d4e7daf4a5f39c3c2d42db30aad5890da55a995b949642178492209171d6b49"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0275",
+    "path": "assets/questions/IMG-CHM11-B13-0275.svg",
+    "description": "Original molecular skeletal structure for Ozonolysis fragment reasoning from structures",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-005630",
+    "canonicalSmiles": [
+      "CC=CC(C)C"
+    ],
+    "sha256": "4c55631e781fce79bd7faa9a75da7bbbb593d7855719bf1ef1d29191e9e1f1ab"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0276",
+    "path": "assets/questions/IMG-CHM11-B13-0276.svg",
+    "description": "Original molecular skeletal structure for Ortho, meta and para position recognition",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-005631",
+    "canonicalSmiles": [
+      "Nc1ccc(O)cc1"
+    ],
+    "sha256": "f57c2998a7933114b5d70a6c4be3d5363bca7aaf6e767813e5f9917028ac379e"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0277",
+    "path": "assets/questions/IMG-CHM11-B13-0277.svg",
+    "description": "Original molecular skeletal structure for Ortho, meta and para position recognition",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-005632",
+    "canonicalSmiles": [
+      "Oc1ccc(Br)cc1"
+    ],
+    "sha256": "bc6fb3981098092e578dbc1592f231369c308b369dab4c034c165591afe13e6b"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0278",
+    "path": "assets/questions/IMG-CHM11-B13-0278.svg",
+    "description": "Original molecular skeletal structure for Ortho, meta and para position recognition",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-005633",
+    "canonicalSmiles": [
+      "Cc1ccc(Cl)cc1"
+    ],
+    "sha256": "eb4bfb6ca5040b1bcfa86f1dcc86aab8dd126d5f9b89ad6ae074edfbbf92cc5c"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0279",
+    "path": "assets/questions/IMG-CHM11-B13-0279.svg",
+    "description": "Original molecular skeletal structure for Ortho, meta and para position recognition",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-005634",
+    "canonicalSmiles": [
+      "CCc1ccc(N)cc1"
+    ],
+    "sha256": "0374881eb034e6dca34ebccccbb1733cc511ff0ae2708554dd48d12ad5d76dcb"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0280",
+    "path": "assets/questions/IMG-CHM11-B13-0280.svg",
+    "description": "Original molecular skeletal structure for Ortho, meta and para position recognition",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-005635",
+    "canonicalSmiles": [
+      "Oc1ccccc1Br"
+    ],
+    "sha256": "5779b4545d945c10fe9c8621418d8640928f3d44e8e6233b60188c02e12e43ce"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0281",
+    "path": "assets/questions/IMG-CHM11-B13-0281.svg",
+    "description": "Original molecular skeletal structure for Ortho, meta and para position recognition",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-005636",
+    "canonicalSmiles": [
+      "Oc1cccc(Br)c1"
+    ],
+    "sha256": "fd3c4bfc8152db7f7b7258e9cf6695ebd1853eb58ae2125173b546dca14c0dcb"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0282",
+    "path": "assets/questions/IMG-CHM11-B13-0282.svg",
+    "description": "Original molecular skeletal structure for Ortho, meta and para position recognition",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-005637",
+    "canonicalSmiles": [
+      "Fc1ccccc1Br"
+    ],
+    "sha256": "dbe63ad99530db2419c11af26612ed33cc9b08cbd1338153b7668e13099ad09f"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0283",
+    "path": "assets/questions/IMG-CHM11-B13-0283.svg",
+    "description": "Original molecular skeletal structure for Ortho, meta and para position recognition",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-005638",
+    "canonicalSmiles": [
+      "CCc1cccc(F)c1"
+    ],
+    "sha256": "01be902e27eba4dbb8b0f17bb8222903bd2607548774064812f13ada750fccc4"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0284",
+    "path": "assets/questions/IMG-CHM11-B13-0284.svg",
+    "description": "Original molecular skeletal structure for Ortho, meta and para position recognition",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-005639",
+    "canonicalSmiles": [
+      "Cc1ccccc1N"
+    ],
+    "sha256": "27baafd039713637438056728b0294201f1a6caf496c4cc4c4aca9393695becc"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0285",
+    "path": "assets/questions/IMG-CHM11-B13-0285.svg",
+    "description": "Original molecular skeletal structure for Ortho, meta and para position recognition",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-005640",
+    "canonicalSmiles": [
+      "Fc1cccc(Cl)c1"
+    ],
+    "sha256": "ac626200bc84f21f49a3515c98f6e229badf93727fc0dbd4593e48d0623a6525"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0286",
+    "path": "assets/questions/IMG-CHM11-B13-0286.svg",
+    "description": "Original molecular skeletal structure for Ortho, meta and para position recognition",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-005641",
+    "canonicalSmiles": [
+      "Clc1ccc(Br)cc1"
+    ],
+    "sha256": "8b60b1cea26190c6870f1f2f16cb7ee38471a90dd73d0fe329ec95d5f8ed473a"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0287",
+    "path": "assets/questions/IMG-CHM11-B13-0287.svg",
+    "description": "Original molecular skeletal structure for Ortho, meta and para position recognition",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-005642",
+    "canonicalSmiles": [
+      "Cc1ccccc1O"
+    ],
+    "sha256": "9f13ee07558dd28c15dc793d61ca29e4f591b38499883d9d743990faad217f24"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0288",
+    "path": "assets/questions/IMG-CHM11-B13-0288.svg",
+    "description": "Original molecular skeletal structure for Ortho, meta and para position recognition",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-005643",
+    "canonicalSmiles": [
+      "CCc1ccccc1O"
+    ],
+    "sha256": "1226b7d02735d61ec288d4d71f69916e422f130acf50e83adbe3c5ad311dfe9b"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0289",
+    "path": "assets/questions/IMG-CHM11-B13-0289.svg",
+    "description": "Original molecular skeletal structure for Ortho, meta and para position recognition",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-005644",
+    "canonicalSmiles": [
+      "Oc1ccccc1F"
+    ],
+    "sha256": "24981b915c22173bca5a2f716e3369460fe6f9b7544ef6678196d934c859e309"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0290",
+    "path": "assets/questions/IMG-CHM11-B13-0290.svg",
+    "description": "Original molecular skeletal structure for Ortho, meta and para position recognition",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-005645",
+    "canonicalSmiles": [
+      "Cc1ccc(Br)cc1"
+    ],
+    "sha256": "cfc18fcda18bb842d861b85f0c3f9bae9f169cf3409ac95ae2b4e7e1ac0f5971"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0291",
+    "path": "assets/questions/IMG-CHM11-B13-0291.svg",
+    "description": "Original molecular skeletal structure for Ortho, meta and para position recognition",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-005646",
+    "canonicalSmiles": [
+      "Nc1ccc(Br)cc1"
+    ],
+    "sha256": "916a287f8b193243f3d855e66e0ab42a751ec7d02dd5606f9390327ac54c58ee"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0292",
+    "path": "assets/questions/IMG-CHM11-B13-0292.svg",
+    "description": "Original molecular skeletal structure for Ortho, meta and para position recognition",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-005647",
+    "canonicalSmiles": [
+      "CCc1ccc(Br)cc1"
+    ],
+    "sha256": "f82d8fdf20a95023c7e8143c69a1fd2ad9544f78c195532020fe503c20ca68d1"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0293",
+    "path": "assets/questions/IMG-CHM11-B13-0293.svg",
+    "description": "Original molecular skeletal structure for Ortho, meta and para position recognition",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-005648",
+    "canonicalSmiles": [
+      "Fc1ccccc1Cl"
+    ],
+    "sha256": "10253504491013971314e9d8d2063fa578a387f474dc251c634bb5b72b21c231"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0294",
+    "path": "assets/questions/IMG-CHM11-B13-0294.svg",
+    "description": "Original molecular skeletal structure for Ortho, meta and para position recognition",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-005649",
+    "canonicalSmiles": [
+      "Fc1ccc(Cl)cc1"
+    ],
+    "sha256": "00ff9df5a768be9d10daab081568a4fd599c32e826d7ea1d28c4dc7370653867"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0295",
+    "path": "assets/questions/IMG-CHM11-B13-0295.svg",
+    "description": "Original molecular skeletal structure for Ortho, meta and para position recognition",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-005650",
+    "canonicalSmiles": [
+      "Brc1cccc(Br)c1"
+    ],
+    "sha256": "726fc6df4081e51107215ef1cec61603284b8f14e742180294c81ee752845c3f"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0296",
+    "path": "assets/questions/IMG-CHM11-B13-0296.svg",
+    "description": "Original molecular skeletal structure for Ortho, meta and para position recognition",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-005651",
+    "canonicalSmiles": [
+      "CCc1ccccc1C"
+    ],
+    "sha256": "2741c76063354ff9f6b6b8e20dd6f37ed26c9397030cdce875aa4278f1868d78"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0297",
+    "path": "assets/questions/IMG-CHM11-B13-0297.svg",
+    "description": "Original molecular skeletal structure for Ortho, meta and para position recognition",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-005652",
+    "canonicalSmiles": [
+      "Oc1ccc(Cl)cc1"
+    ],
+    "sha256": "acf3826feb5f3f567d420787dcf4d149519a94fd04f16e2e2376aa4df6c60649"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0298",
+    "path": "assets/questions/IMG-CHM11-B13-0298.svg",
+    "description": "Original molecular skeletal structure for Ortho, meta and para position recognition",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-005653",
+    "canonicalSmiles": [
+      "Fc1ccccc1F"
+    ],
+    "sha256": "89c9df7ca29f8f49593c54eb64f5dcde8c6c39cc3e786853cb729d5c7526c290"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0299",
+    "path": "assets/questions/IMG-CHM11-B13-0299.svg",
+    "description": "Original molecular skeletal structure for Ortho, meta and para position recognition",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-005654",
+    "canonicalSmiles": [
+      "Clc1ccccc1Cl"
+    ],
+    "sha256": "f95371b71058a5622183c491d64f60f84f5df3ad5439c9f457a44b8efb4c84e0"
+  },
+  {
+    "visualId": "IMG-CHM11-B13-0300",
+    "path": "assets/questions/IMG-CHM11-B13-0300.svg",
+    "description": "Original molecular skeletal structure for Ortho, meta and para position recognition",
+    "mimeType": "image/svg+xml",
+    "source": "RDKit vector drawing of generated molecular graph; not an external textbook or coaching image",
+    "licenseStatus": "Original generated diagram; RDKit attribution in source register",
+    "questionId": "NEET-CHM11-005655",
+    "canonicalSmiles": [
+      "Fc1ccc(Br)cc1"
+    ],
+    "sha256": "cdead58a1954e588dad5fb6c3ad264b07904696f3834fbe22d0e8e0a0b3b8af2"
+  }
+]

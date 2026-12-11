@@ -1,0 +1,35 @@
+NEETSCORE / BIO11 / MASTER BATCH 02 - VALIDATION REPORT
+Status: count complete; DRAFT FOR ACADEMIC REVIEW. Not publication-ready.
+
+COUNT & STRUCTURE
+3,425 records (3,400 structured variants, 25 authored application/numerical), 137 groups x 25.
+IDs NEET-BIO11-003431 through NEET-BIO11-006855, contiguous, no ID collision with Batch 01.
+6,850 cumulative records, 259 micro-topic groups; 0 expert-approved and 0 visual MCQs.
+Every item has 4 distinct options and a single designated answer index, 3 explanations mapped to the complete wrong-option text, explanation, short take, difficulty and full taxonomy.
+13,700 options, 10,275 wrong-option explanations; 4 numerical items with formula/worked steps.
+Difficulty: {'Easy': 1027, 'Medium': 1370, 'Hard': 754, 'Rank Booster': 274}
+Answer positions: {'D': 856, 'A': 857, 'C': 856, 'B': 856}
+Chapter counts: {'Morphology of Flowering Plants': 275, 'Anatomy of Flowering Plants': 600, 'Structural Organisation in Animals': 800, 'Cell: The Unit of Life': 1150, 'Biomolecules': 600}
+Source-scope counts: {'NCERT': 1975, 'MIXED': 850, 'NCERT-ADDITIONAL': 25, 'SUPP': 575}
+Exact normalized stem checks across both batches PASS.
+TF-IDF >= 0.80 flagged 234 pairs involving Batch 02 (234 within, 0 cross-batch); see similarity_review_queue.json. The check cannot establish conceptual uniqueness or single scientifically correct answer.
+
+SOURCE & ACADEMIC LIMITATIONS
+- 3425 candidate records: 3400 structured practice candidates based on 822 manually prepared concept associations, plus 25 authored application/numerical items. These are not 3425 independently authored or expert-approved questions.
+- Repeated concepts are deliberately retrieved in different ways. Exact normalized stems are unique within and across both batches, but semantic redundancy and ambiguous matches/distractors may remain. Similarity queue is a screening aid, not a correctness certificate.
+- Current NCERT 2026-27 chapter PDFs 5–9 were accessible and inspected; chapter/section references are approximate. No claim-by-claim edition/page verification or teacher review is asserted.
+- NTA 2026 lists five named plant families and animal tissues, insect and frog. Older or supporting biology details (including cockroach and animal tissues) are mapped as supplemental, not falsely attributed to the rationalised chapter. Solanaceae is included as an extra current-textbook family and flagged for scope review. Some further details are syllabus-aligned inference/support and need review.
+- Difficulty labels are editorial estimates; statement/match questions may not actually reach Hard or Rank Booster difficulty.
+- No official NCERT images reproduced because permission has not been established. All questions in this batch are text-only; visual targets are still outstanding. Replacement of selected items with approved visual questions must preserve counts and IDs.
+- Morphology is completed by count (900 cumulative). Biomolecules has 600/900 candidates, with remaining 300 planned for enzymes. The approved bank count remains zero until review.
+- NEETScore v0.4 frozen: no site integration, no changes to Batch 01.
+
+BROWSER QA
+Direct local file navigation unavailable: Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at file:///mnt/data/NEET_BIO11_Batch02_3425_DRAFT.html
+Call log:
+  - navigating to "file:///mnt/data/NEET_BIO11_Batch02_3425_DRAFT.html", waiting until "lo
+Render mode: browser set_content exact HTML
+PASS: 3425 records rendered, 5 chapter filters, 25-item microtopic filter, correct option submission +4, full distractor text match, notes import/export (cross-batch rejected), last ID jump, exported JSON equality, 4 numerical formulas, theme, 1440/834/390/320 widths, no page errors.
+Direct local-file opening and storage persistence not verified in this browser environment.
+
+NEXT: Batch 03 = 3,425 candidates; starts NEET-BIO11-006856. Biomolecules remaining 300; chapter allocation provisional. No website changes.

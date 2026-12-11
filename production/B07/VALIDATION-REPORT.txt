@@ -1,0 +1,76 @@
+NEETScore | BIO12 Batch 07 | Full-count review draft
+
+{
+  "count": 3800,
+  "chapterCounts": {
+    "Biotechnology: Principles and Processes": 1050,
+    "Biotechnology and Its Applications": 700,
+    "Organisms and Populations": 800,
+    "Ecosystem": 650,
+    "Biodiversity and Conservation": 600
+  },
+  "microtopics": 152,
+  "methods": {
+    "structured_concept_practice": 3621,
+    "authored_application": 49,
+    "parameterised_numerical": 130
+  },
+  "conceptAssociations": 760,
+  "difficultyCounts": {
+    "Easy": 1471,
+    "Medium": 1509,
+    "Hard": 820,
+    "Rank Booster": 0
+  },
+  "groupsWithAllThreeDifficulties": 152,
+  "optionPositions": {
+    "B": 950,
+    "D": 950,
+    "C": 950,
+    "A": 950
+  },
+  "typeCounts": {
+    "Direct": 760,
+    "Concept Application": 49,
+    "Conceptual": 711,
+    "Incorrect Match": 695,
+    "Paired Identification": 695,
+    "Statement": 760,
+    "Numerical": 130
+  },
+  "scopeCounts": {
+    "CORE MAPPED; DETAIL REVIEW": 2750,
+    "SUPPLEMENTARY REVIEW": 1050
+  },
+  "wrongOptionExplanations": 11010,
+  "priorRecordsChecked": 39855,
+  "crossBankIdCollisionCount": 0,
+  "crossBankExactStemCollisionCount": 0,
+  "withinBankExactStemCollisionCount": 0,
+  "numericExpressionChecks": 130,
+  "similarityFlagCount": 40,
+  "similarityThreshold": 0.85,
+  "visualCount": 0,
+  "limitations": [
+    "3621 structured variants based on 760 authored concept associations; repeated recognition, reverse, paired, error and statement practice is intentional and is not 3,800 independently authored or semantically unique questions.",
+    "130 numerical variants from a limited number of formula families; expression cross-check is not independent expert derivation.",
+    "40 within-batch lexical nearest-neighbour pairs at cosine ≥ 0.85 (top four neighbours per item); not exhaustive and no cross-bank semantic audit. Exact checks only across 39,855 prior records.",
+    "152/152 groups contain Easy, Medium and Hard; difficulty labels provisional. Rank Booster quota unfilled. No difficulty label inflated to satisfy a target.",
+    "Official NCERT chapters 9, 10, 12 and 13 opened; chapter 11 official PDF inaccessible, mirror extracts checked. Topic-level references only, no individual claim or printed-page verification. Some supplementary detail requires NEET scope review. NEET 2027 not confirmed.",
+    "No licensed NCERT images; no visual questions credited. No independent teacher review or publication approval. No website changes."
+  ],
+  "htmlJsonMatch": true,
+  "crossClass12TaxonomyIdCollisionCount": 0,
+  "browserTests": "see browser-test-log.txt; embedded HTML tests passed; direct file URL blocked"
+}
+
+Browser QA:
+Direct file navigation unavailable: Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at file:///mnt/data/NEET_BIO12_Batch07_3800_DRAFT.html
+embedded actual HTML: 3800 questions loaded.
+Five chapter filters and representative 25-question micro-topic filters passed.
+Last ID jump, ID search, correct scoring +4, full option explanations passed.
+Browser restart persistence not tested.
+Review note save, export, re-import passed.
+Numerical formula and worked solution appear, wrong-option boxes omitted.
+320, 390, 834, 1440 px viewports: no document horizontal overflow.
+No page JavaScript errors during tested flows. Windows/Edge, browser restart, real mobile device not tested.

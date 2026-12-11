@@ -1,0 +1,27 @@
+NEETSCORE BIO11 MASTER BATCH 04 — VALIDATION REPORT
+DRAFT FOR ACADEMIC REVIEW.
+
+COUNT AND STRUCTURE
+3,425 items across 137 groups × 25; 6 chapter groups. IDs NEET-BIO11-010281 through NEET-BIO11-013705.
+No new exact normalized stem or ID collision with 22,525 prior production records and 30 demo records.
+All answer options, answer index and full wrong-option label/text mapping validated. 10,149 mapped conceptual distractor explanations.
+Chapter counts: {'Breathing and Exchange of Gases': 225, 'Body Fluids and Circulation': 750, 'Excretory Products and their Elimination': 550, 'Locomotion and Movement': 500, 'Neural Control and Coordination': 600, 'Chemical Coordination and Integration': 800}
+Difficulty estimates: {'Easy': 1107, 'Medium': 1751, 'Hard': 561, 'Rank Booster': 6}
+Question types: {'Direct': 1103, 'Concept application': 279, 'Statement': 760, 'Paired identification': 405, 'Match': 524, 'Incorrect match': 265, 'Integrated reasoning': 28, 'Sequence': 19, 'Numerical': 42}
+Methods: {'structured_concept_practice': 3057, 'authored_application': 279, 'authored_integrated_case': 28, 'authored_sequence': 19, 'authored_numerical': 42}
+Correct option positions: {'C': 856, 'A': 857, 'D': 856, 'B': 856}
+Scope: {'CORE': 2196, 'MIXED': 1179, 'SUPPLEMENTARY': 50}
+All 137 microtopics contain Easy, Medium and Hard tagged records. Rank Booster count below the provisional quota; no relabelling to meet target.
+TF-IDF stem similarity >= 0.80: 290 pairs (290 within batch; 0 with previous BIO11 batches). All flags preserved. This is a lexical screen, not a semantic uniqueness or factual validation guarantee.
+
+LIMITATIONS
+- 3,057 structured practice variants from 832 curated term-feature associations; 279 authored scenario stems, 28 integrated cases, 42 explicitly written numerical problems and 19 curated sequence items. Distinct stems do not imply distinct concepts.
+- All question records remain DRAFT. Teacher verification, complete question-by-question NCERT alignment, independent answer validation and pedagogical duplicate audit are outstanding.
+- Difficulty tags are editorial estimates; especially Hard and Rank Booster require calibration with actual NEET students. Quota not forced by relabelling.
+- CORE = chapter-linked; MIXED = related inference/detail or numerical extension; SUPPLEMENTARY = textbook material outside explicit Human Physiology list. These scope classifications remain provisional. Supplementary items must be reviewed before inclusion in strict exam mode.
+- No NCERT diagram reproduced because reproduction rights have not been established; figure references are pointers only. Biology visual target remains outstanding.
+- Clinical scenarios are simplified educational examples, not diagnostic rules or treatment advice.
+- Existing website and previous seven batches are unchanged.
+
+PROJECT
+Class 11 Biology 13,700/13,700; Physics 6,250/6,250; Chemistry 6,000/6,000 draft records. Total 25,950/50,000 excluding demos. Class XII remains. Visual questions generated previously: 952/10,000. Website unchanged (22,525 production records in last website ZIP).

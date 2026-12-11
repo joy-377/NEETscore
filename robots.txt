@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+Disallow: /data/
+Disallow: /production/
+Disallow: /tools/
+Disallow: /config/
+Disallow: /qa-screenshots/
+# Sitemap submission disabled until actual domain and public-page approval are configured.

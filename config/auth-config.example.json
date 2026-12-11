@@ -1,0 +1,8 @@
+{
+  "provider": "google",
+  "enabled": false,
+  "clientId": "",
+  "authorizedOrigin": "",
+  "backend": "",
+  "note": "Use a separate NEETScore OAuth/Firebase project. Do not reuse MedSpore's production data or identity project without a deliberate migration. Guest mode works offline."
+}

@@ -1,0 +1,36 @@
+<svg version='1.1' baseProfile='full'
+              xmlns='http://www.w3.org/2000/svg'
+                      xmlns:rdkit='http://www.rdkit.org/xml'
+                      xmlns:xlink='http://www.w3.org/1999/xlink'
+                  xml:space='preserve'
+width='430px' height='230px' viewBox='0 0 430 230'>
+<!-- END OF HEADER -->
+<rect style='opacity:1.0;fill:#FFFFFF;stroke:none' width='430.0' height='230.0' x='0.0' y='0.0'> </rect>
+<path class='bond-0 atom-0 atom-1' d='M 70.8,32.2 L 166.0,87.2' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:2.2px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-1 atom-1 atom-2' d='M 166.0,87.2 L 166.0,197.2' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:2.2px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-2 atom-1 atom-3' d='M 166.0,87.2 L 261.3,32.2' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:2.2px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-3 atom-3 atom-4' d='M 261.3,32.2 L 304.0,56.9' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:2.2px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-3 atom-3 atom-4' d='M 304.0,56.9 L 346.8,81.5' style='fill:none;fill-rule:evenodd;stroke:#FF0000;stroke-width:2.2px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-3 atom-3 atom-4' d='M 261.3,51.3 L 295.8,71.2' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:2.2px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-3 atom-3 atom-4' d='M 295.8,71.2 L 338.5,95.8' style='fill:none;fill-rule:evenodd;stroke:#FF0000;stroke-width:2.2px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path d='M 256.5,35.0 L 261.3,32.2 L 263.4,33.4' style='fill:none;stroke:#000000;stroke-width:2.2px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />
+<path class='atom-4' d='M 346.3 94.4
+Q 346.3 91.2, 347.9 89.3
+Q 349.5 87.5, 352.4 87.5
+Q 355.4 87.5, 357.0 89.3
+Q 358.6 91.2, 358.6 94.4
+Q 358.6 97.7, 357.0 99.5
+Q 355.4 101.4, 352.4 101.4
+Q 349.5 101.4, 347.9 99.5
+Q 346.3 97.7, 346.3 94.4
+M 352.4 99.8
+Q 354.5 99.8, 355.6 98.5
+Q 356.7 97.1, 356.7 94.4
+Q 356.7 91.7, 355.6 90.4
+Q 354.5 89.1, 352.4 89.1
+Q 350.4 89.1, 349.3 90.4
+Q 348.2 91.7, 348.2 94.4
+Q 348.2 97.1, 349.3 98.5
+Q 350.4 99.8, 352.4 99.8
+' fill='#FF0000'/>
+</svg>

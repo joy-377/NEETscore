@@ -1,0 +1,858 @@
+{
+  "project": "NEETScore",
+  "baseline": "Original V0.4 retained unchanged; V0.5 integrated local QA copy now authorized by user.",
+  "referenceLibraryPath": "/Medspore_reference.zip",
+  "totalProductionTarget": 50000,
+  "demoExcluded": 30,
+  "subjectTargets": {
+    "BIO11": 13700,
+    "BIO12": 11300,
+    "PHY11": 6250,
+    "PHY12": 6250,
+    "CHM11": 6000,
+    "CHM12": 6500
+  },
+  "chemistryClassSplitStatus": "provisional pending syllabus audit",
+  "branchTargets": {
+    "biology": {
+      "Botany": 12500,
+      "Zoology": 12500,
+      "status": "initial planning target; shared general biology taxonomy unresolved"
+    },
+    "chemistry": {
+      "Physical": 4500,
+      "Organic": 4000,
+      "Inorganic": 4000,
+      "status": "includes planned practical assignments; subject totals fixed"
+    }
+  },
+  "difficultyTargets": {
+    "Biology": {
+      "Easy": 7500,
+      "Medium": 10000,
+      "Hard": 5500,
+      "Rank Booster": 2000
+    },
+    "Physics": {
+      "Easy": 1875,
+      "Medium": 5000,
+      "Hard": 3750,
+      "Rank Booster": 1875
+    },
+    "Chemistry": {
+      "Easy": 3125,
+      "Medium": 5000,
+      "Hard": 3250,
+      "Rank Booster": 1125
+    }
+  },
+  "visualTargets": {
+    "Biology": 7000,
+    "Physics": 1800,
+    "Chemistry": 1200,
+    "total": 10000,
+    "countsWithin50000": true,
+    "biologyPolicy": "only official NCERT images when reproduction rights confirmed; no unauthorized image assets"
+  },
+  "taxonomyPolicy": {
+    "hierarchy": [
+      "subject/class",
+      "branch tag",
+      "unit",
+      "chapter",
+      "topic",
+      "subtopic",
+      "micro-topic"
+    ],
+    "plannedMicrotopicCountApprox": 2000,
+    "questionRangePerMicrotopic": [
+      15,
+      50
+    ],
+    "usualCount": [
+      25,
+      30
+    ],
+    "requiredDifficulties": [
+      "Easy",
+      "Medium",
+      "Hard"
+    ],
+    "provisionalTaxonomy": true
+  },
+  "explanationPolicy": {
+    "conceptual": "correct option and explanation; repeat each incorrect option full text and its explanation; Short Take; honest source mapping",
+    "numerical": "correct option, formula, worked solution, units, Short Take or valid exam trick; wrong-option analysis only when useful",
+    "hybrid": "use both when educationally helpful"
+  },
+  "deliveryPolicy": "15 complete master-batch deliverables, first standalone HTML with matching JSON; later ZIP/JSON; internal work blocks are not master deliveries; do not claim academic approval when incomplete Batch 12 requested as standalone MCQ HTML and JSON, no ZIP and no website update. Batch 13 delivered as standalone HTML and JSON; no ZIP and no website integration. Batch 09 standalone HTML + portable JSON, no ZIP, no website integration. Batch 04 standalone HTML and JSON; no website integration. Batch 05 standalone HTML and JSON; no website integration. Batch 10 standalone HTML and JSON; no website integration. Batch 14 standalone HTML and portable JSON; no ZIP, no website integration.",
+  "batchRegister": [
+    {
+      "batch": 1,
+      "subject": "BIO11",
+      "target": 3425,
+      "firstQuestionId": "NEET-BIO11-000006",
+      "lastQuestionId": "NEET-BIO11-003430",
+      "cumulativeTarget": 3425,
+      "candidateCount": 3425,
+      "approvedCount": 0,
+      "status": "count complete; academic review pending"
+    },
+    {
+      "batch": 2,
+      "subject": "BIO11",
+      "target": 3425,
+      "firstQuestionId": "NEET-BIO11-003431",
+      "lastQuestionId": "NEET-BIO11-006855",
+      "cumulativeTarget": 6850,
+      "candidateCount": 3425,
+      "approvedCount": 0,
+      "status": "count complete; academic review pending"
+    },
+    {
+      "batch": 3,
+      "subject": "BIO11",
+      "target": 3425,
+      "firstQuestionId": "NEET-BIO11-006856",
+      "lastQuestionId": "NEET-BIO11-010280",
+      "cumulativeTarget": 10275,
+      "candidateCount": 3425,
+      "approvedCount": 0,
+      "status": "count complete; academic review pending"
+    },
+    {
+      "batch": 4,
+      "subject": "BIO11",
+      "target": 3425,
+      "firstQuestionId": "NEET-BIO11-010281",
+      "lastQuestionId": "NEET-BIO11-013705",
+      "cumulativeTarget": 13700,
+      "candidateCount": 3425,
+      "approvedCount": 0,
+      "status": "count complete; academic review pending"
+    },
+    {
+      "batch": 5,
+      "subject": "BIO12",
+      "target": 3750,
+      "firstQuestionId": "NEET-BIO12-000006",
+      "lastQuestionId": "NEET-BIO12-003755",
+      "cumulativeTarget": 17450,
+      "candidateCount": 3750,
+      "approvedCount": 0,
+      "status": "count complete; academic review pending"
+    },
+    {
+      "batch": 6,
+      "subject": "BIO12",
+      "target": 3750,
+      "firstQuestionId": "NEET-BIO12-003756",
+      "lastQuestionId": "NEET-BIO12-007505",
+      "cumulativeTarget": 21200,
+      "candidateCount": 3750,
+      "approvedCount": 0,
+      "status": "full count review draft; academic review pending; not integrated",
+      "visualCount": 0
+    },
+    {
+      "batch": 7,
+      "subject": "BIO12",
+      "target": 3800,
+      "firstQuestionId": "NEET-BIO12-007506",
+      "lastQuestionId": "NEET-BIO12-011305",
+      "cumulativeTarget": 25000,
+      "candidateCount": 0,
+      "approvedCount": 0,
+      "status": "not started"
+    },
+    {
+      "batch": 8,
+      "subject": "PHY11",
+      "target": 3125,
+      "firstQuestionId": "NEET-PHY11-000006",
+      "lastQuestionId": "NEET-PHY11-003130",
+      "cumulativeTarget": 28125,
+      "candidateCount": 3125,
+      "approvedCount": 0,
+      "status": "count complete; academic review pending; integrated test copy",
+      "visualCount": 349
+    },
+    {
+      "batch": 9,
+      "subject": "PHY11",
+      "target": 3125,
+      "firstQuestionId": "NEET-PHY11-003131",
+      "lastQuestionId": "NEET-PHY11-006255",
+      "cumulativeTarget": 31250,
+      "candidateCount": 3125,
+      "approvedCount": 0,
+      "status": "count complete; academic review pending; not integrated",
+      "visualCount": 288
+    },
+    {
+      "batch": 10,
+      "subject": "PHY12",
+      "target": 3125,
+      "firstQuestionId": "NEET-PHY12-000006",
+      "lastQuestionId": "NEET-PHY12-003130",
+      "cumulativeTarget": 34375,
+      "candidateCount": 3125,
+      "approvedCount": 0,
+      "status": "count complete; academic review pending; not integrated",
+      "visualCount": 575
+    },
+    {
+      "batch": 11,
+      "subject": "PHY12",
+      "target": 3125,
+      "firstQuestionId": "NEET-PHY12-003131",
+      "lastQuestionId": "NEET-PHY12-006255",
+      "cumulativeTarget": 37500,
+      "candidateCount": 0,
+      "approvedCount": 0,
+      "status": "not started"
+    },
+    {
+      "batch": 12,
+      "subject": "CHM11",
+      "target": 3000,
+      "firstQuestionId": "NEET-CHM11-000006",
+      "lastQuestionId": "NEET-CHM11-003005",
+      "cumulativeTarget": 40500,
+      "candidateCount": 3000,
+      "approvedCount": 0,
+      "status": "count complete; academic review pending; not integrated",
+      "visualCount": 15
+    },
+    {
+      "batch": 13,
+      "subject": "CHM11",
+      "target": 3000,
+      "firstQuestionId": "NEET-CHM11-003006",
+      "lastQuestionId": "NEET-CHM11-006005",
+      "cumulativeTarget": 43500,
+      "candidateCount": 3000,
+      "approvedCount": 0,
+      "status": "count complete; academic review pending; not integrated",
+      "visualCount": 300
+    },
+    {
+      "batch": 14,
+      "subject": "CHM12",
+      "target": 3250,
+      "firstQuestionId": "NEET-CHM12-000006",
+      "lastQuestionId": "NEET-CHM12-003255",
+      "cumulativeTarget": 46750,
+      "candidateCount": 3250,
+      "approvedCount": 0,
+      "status": "full count review draft; academic review pending"
+    },
+    {
+      "batch": 15,
+      "subject": "CHM12",
+      "target": 3250,
+      "firstQuestionId": "NEET-CHM12-003256",
+      "lastQuestionId": "NEET-CHM12-006505",
+      "cumulativeTarget": 50000,
+      "candidateCount": 0,
+      "approvedCount": 0,
+      "status": "not started"
+    }
+  ],
+  "batch01": {
+    "candidateCount": 3425,
+    "approvedCount": 0,
+    "preservedAuthoredQuestions": 210,
+    "structuredCandidates": 3215,
+    "conceptRecords": 648,
+    "learningGroups": 122,
+    "similarityFlags": 138,
+    "chapterCounts": {
+      "The Living World": 300,
+      "Biological Classification": 650,
+      "Plant Kingdom": 800,
+      "Animal Kingdom": 1050,
+      "Morphology of Flowering Plants": 625
+    },
+    "chapter5RemainderNextBatch": 275,
+    "nextReservedId": "NEET-BIO11-003431",
+    "visualCount": 0,
+    "status": "full count draft, academic and source review pending",
+    "sourceStatus": "NMC NEET 2026 scope verified; exact chapter edition/page and independent subject review pending"
+  },
+  "retentionPolicy": "Preserve every batch separately (original data, review HTML and QA records), master register and website backups in Library; do not overwrite previous batch files.",
+  "batch02": {
+    "candidateCount": 3425,
+    "approvedCount": 0,
+    "authoredApplicationCount": 25,
+    "structuredCandidates": 3400,
+    "conceptRecords": 822,
+    "learningGroups": 137,
+    "similarityFlags": 234,
+    "crossBatchSimilarityFlags": 0,
+    "chapterCounts": {
+      "Morphology of Flowering Plants": 275,
+      "Anatomy of Flowering Plants": 600,
+      "Structural Organisation in Animals": 800,
+      "Cell: The Unit of Life": 1150,
+      "Biomolecules": 600
+    },
+    "chapter9RemainderNextBatch": 300,
+    "nextReservedId": "NEET-BIO11-006856",
+    "visualCount": 0,
+    "status": "full count draft; academic and source review pending"
+  },
+  "cumulativeCandidateCount": 39825,
+  "cumulativeApprovedCount": 0,
+  "cumulativeVisualCount": 1637,
+  "batch03": {
+    "candidateCount": 3425,
+    "approvedCount": 0,
+    "authoredApplicationCount": 54,
+    "authoredSequenceCount": 15,
+    "parameterisedNumericalCount": 54,
+    "structuredCandidates": 3302,
+    "conceptRecords": 822,
+    "learningGroups": 137,
+    "similarityFlags": 217,
+    "crossBatchSimilarityFlags": 0,
+    "chapterCounts": {
+      "Biomolecules": 300,
+      "Cell Cycle and Cell Division": 800,
+      "Photosynthesis in Higher Plants": 850,
+      "Respiration in Plants": 600,
+      "Plant Growth and Development": 600,
+      "Breathing and Exchange of Gases": 275
+    },
+    "chapter14RemainderNextBatch": 225,
+    "nextReservedId": "NEET-BIO11-010281",
+    "visualCount": 0,
+    "status": "full count draft; academic and source review pending"
+  },
+  "sourcePolicy": "Original question writing from scientific concepts; coaching public examples used for pattern benchmarking only. No close paraphrase, option shuffling as a copyright workaround, or unlicensed image reproduction. Exact and similarity checks are not copyright clearance.",
+  "batch08": {
+    "candidateCount": 3125,
+    "approvedCount": 0,
+    "chapterCounts": {
+      "Units and Measurements": 600,
+      "Motion in a Straight Line": 400,
+      "Motion in a Plane": 400,
+      "Laws of Motion": 550,
+      "Work, Energy and Power": 450,
+      "System of Particles and Rotational Motion": 700,
+      "Gravitation": 25
+    },
+    "difficultyCounts": {
+      "Easy": 757,
+      "Medium": 1787,
+      "Hard": 459,
+      "Rank Booster": 122
+    },
+    "conceptualChecks": 36,
+    "parameterisedNumericalCount": 3089,
+    "visualCount": 349,
+    "microtopicGroups": 125,
+    "variantFamilies": 448,
+    "deliveryOrder": 4,
+    "academicStatus": "Pending; same authored scenario family reused with different numbers or target. Formula expression re-evaluation is structural/computational QA, not independent derivation. Difficulty not forced to planned quota. Some concept groups may lack all four difficulty labels."
+  },
+  "completedBatchNumbers": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    8,
+    9,
+    10,
+    12,
+    13,
+    14
+  ],
+  "nextReservedBatch": 7,
+  "integration": {
+    "latestUserWebsite": "NEETScore_Integrated_v0.5.1_22525_MCQs.zip",
+    "productionLoaded": 22525,
+    "demoLoaded": 30,
+    "newBatch04Integrated": false,
+    "note": "User reports some website issues; website left unchanged on this request."
+  },
+  "batch12": {
+    "count": 3000,
+    "microtopicGroups": 120,
+    "chapterCounts": {
+      "Some Basic Concepts of Chemistry": 650,
+      "Structure of Atom": 450,
+      "Classification of Elements and Periodicity in Properties": 500,
+      "Chemical Bonding and Molecular Structure": 850,
+      "Thermodynamics": 550
+    },
+    "difficultyCounts": {
+      "Easy": 278,
+      "Medium": 1732,
+      "Hard": 990,
+      "Rank Booster": 0
+    },
+    "questionTypeCounts": {
+      "Direct": 66,
+      "Correct match": 132,
+      "Incorrect statement": 132,
+      "Statement combination": 1287,
+      "Numerical": 1345,
+      "Concept application": 23,
+      "Visual numerical": 7,
+      "Visual conceptual": 8
+    },
+    "methods": {
+      "structured_conceptual": 1617,
+      "parameterised_numerical": 1352,
+      "authored_conceptual": 23,
+      "authored_visual": 8
+    },
+    "conceptAssociations": 432,
+    "variantFamilies": 723,
+    "numericalCount": 1352,
+    "conceptualCount": 1648,
+    "wrongOptionExplanations": 4944,
+    "visualCount": 15,
+    "exactStemDuplicates": 0,
+    "idDuplicates": 0,
+    "priorRecordsChecked": 13430,
+    "crossBankIdDuplicates": 0,
+    "crossBankExactStemCollisions": 0,
+    "numericalExpressionRecalculationPass": 1352,
+    "highSimilarityPairs": 3941,
+    "scopeCounts": {
+      "NEET 2026 unit concept mapping": 2775,
+      "NCERT foundation/supplementary; not separately enumerated in relevant NEET 2026 unit": 100,
+      "NCERT XI foundation; concentration terms also NEET 2026 Unit 5 (Solutions)": 100,
+      "Hydrogen/one-electron model practice": 25
+    },
+    "limitations": [
+      "1,617 structured conceptual variants and 1,352 numerical variants reuse curated facts/formula families; they are not independently authored distinct concepts.",
+      "3941 high text-similarity pairs among nearest neighbours (cosine ≥0.90); academic review queue, not a guarantee against semantic duplication. Cross-batch exact stem collisions: 0.",
+      "No individual claim/page or teacher validation. Numerical recalculation checks the authored formulas, not an independent derivation. Difficulty labels are provisional and not forced to the 50,000-bank target; Rank Booster count is zero in this batch because multi-statement recall and ordinary calculations are not automatically top difficulty.",
+      "Measurement basics, historic periodic models, particle discovery and diagonal relationships are tagged foundation/supplementary; concentration methods are also mapped to official Unit 5. NEET 2027 not independently verified.",
+      "Original SVGs only, embedded in HTML/JSON. The visual quota of 1,200 chemistry questions is not met by this batch; remaining visuals must be planned separately.",
+      "No live website integration and no production release approval."
+    ],
+    "nextReservedId": "NEET-CHM11-003006",
+    "status": "full count review draft, no website integration"
+  },
+  "batch13": {
+    "count": 3000,
+    "microtopicGroups": 120,
+    "chapterCounts": {
+      "Equilibrium": 850,
+      "Redox Reactions": 300,
+      "Organic Chemistry: Some Basic Principles and Techniques": 900,
+      "Hydrocarbons": 600,
+      "P-Block Elements (Groups 13 and 14)": 350
+    },
+    "difficultyCounts": {
+      "Easy": 327,
+      "Medium": 2446,
+      "Hard": 227,
+      "Rank Booster": 0
+    },
+    "questionTypeCounts": {
+      "Single correct statement": 355,
+      "Incorrect statement": 355,
+      "Two-statement reasoning": 710,
+      "Three-statement reasoning": 284,
+      "Concept application": 71,
+      "Numerical": 925,
+      "Diagram interpretation": 125,
+      "Structure nomenclature": 100,
+      "Structural comparison": 25,
+      "Structural reasoning": 25,
+      "Reaction prediction": 25
+    },
+    "generationMethodCounts": {
+      "structured_conceptual": 1704,
+      "authored_conceptual": 71,
+      "parameterised_numerical": 925,
+      "generated_structure_reasoning": 300
+    },
+    "conceptPairs": 356,
+    "variantFamilies": 490,
+    "numericalCount": 925,
+    "conceptualCount": 2075,
+    "wrongOptionExplanations": 6225,
+    "visualCount": 300,
+    "exactQuestionStemDuplicates": 0,
+    "idDuplicates": 0,
+    "priorRecordsChecked": 16430,
+    "crossBankIdDuplicates": 0,
+    "crossBankExactStemCollisions": 0,
+    "crossBankCollisionIds": [],
+    "numericalExpressionRecalculationPass": 925,
+    "highSimilarityPairs": 3311,
+    "distinctStructurePromptPairs": 1380,
+    "otherHighSimilarityPairs": 1931,
+    "groupsWithEasyMediumHard": 45,
+    "correctOptionDistribution": {
+      "C": 750,
+      "A": 750,
+      "B": 750,
+      "D": 750
+    },
+    "limitations": [
+      "1,704 statement-based practice variants built from 356 curated fact/misconception pairs; 925 parameterised numerical variants and 300 molecular-structure variants. In addition, 71 separately authored application scenarios. Full count is not 3,000 independently authored distinct concepts.",
+      "1,931 high textual-similarity neighbour pairs need review; 1,380 additional identical common-prompt pairs involve different molecular structures. Screening is not a complete semantic-duplicate or copyright check.",
+      "Only 45 of 120 learning groups currently include Easy, Medium and Hard items. No Rank Booster label was forced onto routine practice. Difficulty quotas require later calibration.",
+      "Formula recalculation validates the encoded expressions, not an independent chemistry derivation; molecular graphs are RDKit-validated but systematic names and reasoning still need expert review.",
+      "Direct 2026–27 NCERT Equilibrium PDF was inaccessible; 2025–26 mirror text and official NEET 2026 syllabus were used. P-block is a supplementary group 13–14 module under the official syllabus; individual page, claim, distractor, and scope/depth verification remain pending.",
+      "This batch has 300 original structural visuals; no NCERT/coaching images copied. Chemistry visual quota remains incomplete.",
+      "Cross-batch exact normalized stem collisions: 0. No website integration; no publication approval."
+    ],
+    "status": "full count review draft; no website integration",
+    "class11ChemistryDraftCount": 6000,
+    "group13and14PBlockCount": 350,
+    "remainingGroup15to18PBlockTarget": 300
+  },
+  "batch09": {
+    "count": 3125,
+    "microtopicGroups": 125,
+    "chapterCounts": {
+      "Gravitation": 425,
+      "Mechanical Properties of Solids": 250,
+      "Mechanical Properties of Fluids": 450,
+      "Thermal Properties of Matter": 350,
+      "Thermodynamics": 450,
+      "Kinetic Theory": 300,
+      "Oscillations": 500,
+      "Waves": 400
+    },
+    "difficultyCounts": {
+      "Medium": 1720,
+      "Hard": 458,
+      "Easy": 891,
+      "Rank Booster": 56
+    },
+    "questionTypeCounts": {
+      "Numerical": 2712,
+      "Conceptual": 125,
+      "Visual numerical": 288
+    },
+    "generationMethodCounts": {
+      "parameterised_numerical": 3000,
+      "authored_conceptual": 125
+    },
+    "wrongOptionExplanations": 375,
+    "variantFamilies": 500,
+    "numericalRecalculationPass": 3000,
+    "originalVisuals": 288,
+    "uniqueGraphHashes": 223,
+    "fallbackDistractorCount": 130,
+    "exactQuestionAndGraphDuplicates": 0,
+    "repeatedTextStemOccurrencesForDifferentGraphData": 252,
+    "priorRecordsChecked": 19430,
+    "crossBankIdDuplicates": 0,
+    "crossBankExactStemCollisions": 0,
+    "groupsWithEasyMediumHard": 40,
+    "correctOptionDistribution": {
+      "B": 781,
+      "C": 781,
+      "D": 781,
+      "A": 782
+    },
+    "scopeCounts": {
+      "Core": 2900,
+      "Application of NEET unit; extension review pending": 150,
+      "Supplementary: quantitative entropy, second-law extension": 25,
+      "Supplementary: Carnot cycle not separately named in NEET 2026 Unit 8": 25,
+      "Supplementary: Carnot bound as second-law application": 25
+    },
+    "limitations": [
+      "3,000 numerical practice variants from authored formula/target families, plus 125 authored conceptual checks; not 3,125 independently authored distinct concepts.",
+      "252 repeated text-only stems correspond to different original graph data; exact question+graph keys unique. Variant families still repeat the same solving method, and require semantic review.",
+      "Only 40 of 125 micro-topics include Easy, Medium and Hard. Rank Booster labels are provisional and applied to multi-step scenarios, not quota-forced.",
+      "75 explicitly supplementary questions (Carnot and quantitative entropy); keep separate from core NEET practice until approved. Other marked extensions also need scope review.",
+      "Computational re-evaluation uses the same authored expressions and is not independent physical derivation. Conceptual distractors use the complete option text; most explanations share a core rationale rather than individually written distractor diagnostics.",
+      "All items are review drafts. No teacher approval, item-level textbook page check, or full semantic duplicate/copyright clearance. No website changes."
+    ],
+    "status": "full count review draft; not integrated",
+    "firstId": "NEET-PHY11-003131",
+    "lastId": "NEET-PHY11-006255",
+    "browserTests": [
+      "Direct file:// load unavailable: Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at file:///mnt/data/NEET_PHY11_Batch09_3125_DRAFT.html",
+      "HTTP unavailable: Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at http://127.0.0.1:46383/NEET_PHY11_Batch09_3125_DRAFT.html",
+      "Embedded browser load: PASS",
+      "Initial count 3125: PASS",
+      "All eight chapter counts: PASS",
+      "Micro-topic 25 items: PASS",
+      "Syllabus scope filters 2900/225: PASS",
+      "Visual filter and graph rendering: PASS",
+      "Conceptual distractors: PASS",
+      "Practice answer scoring +4: PASS",
+      "Review note export/import: PASS",
+      "Final ID jump: PASS",
+      "No page horizontal overflow at 320/390/834/1440 px: PASS",
+      "Uncaught JS errors: 0"
+    ]
+  },
+  "batch04": {
+    "candidateCount": 3425,
+    "approvedCount": 0,
+    "methodCounts": {
+      "structured_concept_practice": 3057,
+      "authored_application": 279,
+      "authored_integrated_case": 28,
+      "authored_sequence": 19,
+      "authored_numerical": 42
+    },
+    "conceptRecords": 832,
+    "learningGroups": 137,
+    "chapterCounts": {
+      "Breathing and Exchange of Gases": 225,
+      "Body Fluids and Circulation": 750,
+      "Excretory Products and their Elimination": 550,
+      "Locomotion and Movement": 500,
+      "Neural Control and Coordination": 600,
+      "Chemical Coordination and Integration": 800
+    },
+    "difficultyCounts": {
+      "Easy": 1107,
+      "Medium": 1751,
+      "Hard": 561,
+      "Rank Booster": 6
+    },
+    "nearDuplicateFlags": 290,
+    "withinBatchFlags": 290,
+    "crossBatchFlags": 0,
+    "visualCount": 0,
+    "status": "Full count draft; independent review pending"
+  },
+  "batch05": {
+    "candidateCount": 3750,
+    "approvedCount": 0,
+    "methodCounts": {
+      "authored_application": 150,
+      "structured_concept_practice": 3436,
+      "parameterised_numerical": 164
+    },
+    "conceptRecords": 900,
+    "learningGroups": 150,
+    "chapterCounts": {
+      "Sexual Reproduction in Flowering Plants": 1000,
+      "Human Reproduction": 950,
+      "Reproductive Health": 500,
+      "Principles of Inheritance and Variation": 1250,
+      "Molecular Basis of Inheritance": 50
+    },
+    "difficultyCounts": {
+      "Easy": 1200,
+      "Medium": 1948,
+      "Hard": 602,
+      "Rank Booster": 0
+    },
+    "nearDuplicateFlags": 478,
+    "withinBatchFlags": 478,
+    "crossBatchFlags": 0,
+    "visualCount": 0,
+    "status": "Full count draft; independent review pending"
+  },
+  "nextBatchReason": "Continue Biology Class 12 Batch 07, then Physics 12 and Chemistry 12 remaining batches.",
+  "batch10": {
+    "batch": 10,
+    "target": 3125,
+    "candidateCount": 3125,
+    "approvedCount": 0,
+    "chapterCounts": {
+      "Electric Charges and Fields": 450,
+      "Electrostatic Potential and Capacitance": 650,
+      "Current Electricity": 750,
+      "Moving Charges and Magnetism": 600,
+      "Magnetism and Matter": 300,
+      "Electromagnetic Induction": 375
+    },
+    "microtopicCount": 125,
+    "numericalCount": 2775,
+    "conceptualCount": 350,
+    "visualQuestionCount": 575,
+    "distinctSVGs": 195,
+    "difficultyCounts": {
+      "Easy": 660,
+      "Medium": 1758,
+      "Hard": 671,
+      "Rank Booster": 36
+    },
+    "questionTypeCounts": {
+      "Numerical": 2200,
+      "Visual numerical": 575,
+      "Conceptual": 70,
+      "Statement": 280
+    },
+    "correctOptionDistribution": {
+      "C": 781,
+      "A": 782,
+      "D": 781,
+      "B": 781
+    },
+    "microtopicsWithEasyMediumHard": 34,
+    "previousRecordsChecked": 29730,
+    "idCollisions": 0,
+    "nonvisualExactStemCollisions": 0,
+    "distinctQuestionPlusFigure": 3125,
+    "variantFamilies": 719,
+    "numericalTargetFamilies": 369,
+    "fallbackDistractors": 97,
+    "integratedFourthTargetGroups": 36,
+    "secondDerivationGridCases": 60885,
+    "secondDerivationDeliveredChecks": 2775,
+    "scopeCounts": {
+      "Core": 2850,
+      "Application / supplementary review": 275
+    },
+    "reviewStatus": "draft; independent review pending",
+    "firstId": "NEET-PHY12-000006",
+    "lastId": "NEET-PHY12-003130"
+  },
+  "batch14": {
+    "count": 3250,
+    "microtopicGroups": 130,
+    "chapterCounts": {
+      "Solutions": 500,
+      "Electrochemistry": 550,
+      "Chemical Kinetics": 450,
+      "P-Block Elements (Groups 15–18)": 300,
+      "The d- and f-Block Elements": 700,
+      "Coordination Compounds": 750
+    },
+    "difficultyCounts": {
+      "Easy": 774,
+      "Medium": 2248,
+      "Hard": 228,
+      "Rank Booster": 0
+    },
+    "questionTypeCounts": {
+      "Single correct statement": 614,
+      "Incorrect statement": 395,
+      "2-statement reasoning": 1010,
+      "3-statement reasoning": 360,
+      "Numerical": 640,
+      "Concept application": 96,
+      "Graph-based numerical": 50,
+      "Electronic configuration": 15,
+      "Nomenclature": 10,
+      "Diagram interpretation": 60
+    },
+    "generationMethodCounts": {
+      "structured_conceptual": 2379,
+      "parameterised_numerical": 690,
+      "authored_conceptual": 46,
+      "data_driven_application": 75,
+      "generated_structure_reasoning": 60
+    },
+    "conceptPairs": 650,
+    "numericCount": 690,
+    "explicitExpressionRecalculationPass": 630,
+    "wrongOptionExplanations": 7680,
+    "visualCount": 110,
+    "distinctVisualContents": 100,
+    "correctOptionDistribution": {
+      "D": 812,
+      "A": 813,
+      "C": 812,
+      "B": 813
+    },
+    "variantFamilies": 2573,
+    "priorProductionRecordsChecked": 32825,
+    "priorDemoRecordsChecked": 30,
+    "exactStemDuplicates": 0,
+    "idDuplicates": 0,
+    "crossBankIdDuplicates": 0,
+    "crossBankExactStemCollisions": 0,
+    "crossBankCollisionRecords": [],
+    "highSimilarityNearestNeighbourPairs": 439,
+    "highSimilarityPairsBothVisual": 165,
+    "groupsWithEasyMediumHard": 45,
+    "scopeCounts": {
+      "NEET 2026 unit concept mapping": 2950,
+      "NCERT solubility; Henry law also NEET Unit 6": 25,
+      "Nernst application: concentration cell, depth review": 25,
+      "NCERT electrolysis application; detailed products depth review": 25,
+      "NCERT Faraday calculations; not explicitly enumerated in 2026 Unit 7": 50,
+      "Fuel cells core; corrosion NCERT extension": 25,
+      "Unit 10 trends; first-element anomaly and illustrative hydrides": 75,
+      "Unit 10 trends; illustrative xenon compounds": 25,
+      "NEET 2026 Unit 11; examples and depth review": 25,
+      "NEET Unit 11 permanganate properties; medium-dependent example depth review": 25
+    },
+    "limitations": [
+      "2,379 structured statement-based candidates reuse 650 curated true/misconception pairs. 690 numerical candidates include 630 generated expression-based cases plus other electron-balance/spin cases. 36 separately authored application questions are included; other data-driven and visual cases also reuse scenario families. The 3,250 records are not 3,250 independently authored distinct concepts.",
+      "439 high-similarity within-chapter nearest-neighbour pairs (character TF-IDF, stem plus options, ≥0.90, up to 6 neighbours per record). 165 are both visual. Exact comparison with 32,825 prior production records found 0 stem collisions including any demo matches; no complete cross-bank semantic audit. Figure numbers distinguish visual records and are not proof of unique educational tasks.",
+      "Only 45 of 130 groups currently have all Easy/Medium/Hard labels. No Rank Booster label forced on standard calculations or multi-statement recall; difficulty calibration and quota correction pending.",
+      "Expression recalculation verifies the encoded relationships, not independent chemical derivation or independent teacher review. Source mapping is chapter-level, not printed-page or individual claim validation. Solutions accessible NCERT copy 2025–26; Electrochemistry, Kinetics, d/f and Coordination 2026–27. P-block groups 15–18 is a project-specific supplementary chapter mapped to official Unit 10 trends. Some textbook applications need depth/scope review; 2027 syllabus not verified.",
+      "110 original diagram-bearing candidates; 100 distinct SVG contents. No external image reproduced. Not yet enough to fulfill the 1,200 Chemistry visual target.",
+      "Draft for academic review, not approved for publication. No website integration."
+    ],
+    "status": "full count review draft, no website integration",
+    "nextReservedId": "NEET-CHM12-003256",
+    "coordinationCompoundsRemaining": 300
+  },
+  "batch06": {
+    "count": 3750,
+    "chapterCounts": {
+      "Molecular Basis of Inheritance": 1300,
+      "Evolution": 900,
+      "Human Health and Disease": 1000,
+      "Microbes in Human Welfare": 500,
+      "Biotechnology: Principles and Processes": 50
+    },
+    "microtopics": 150,
+    "methods": {
+      "structured_concept_practice": 3599,
+      "authored_application": 61,
+      "parameterised_numerical": 90
+    },
+    "conceptAssociations": 750,
+    "difficultyCounts": {
+      "Easy": 1439,
+      "Medium": 1531,
+      "Hard": 780,
+      "Rank Booster": 0
+    },
+    "groupsWithAllThreeDifficulties": 150,
+    "optionPositions": {
+      "A": 938,
+      "C": 937,
+      "B": 938,
+      "D": 937
+    },
+    "typeCounts": {
+      "Direct": 750,
+      "Concept Application": 61,
+      "Conceptual": 689,
+      "Incorrect Match": 705,
+      "Paired Identification": 705,
+      "Statement": 750,
+      "Numerical": 90
+    },
+    "scopeCounts": {
+      "CORE MAPPED; DETAIL REVIEW": 3250,
+      "SUPPLEMENTARY REVIEW": 500
+    },
+    "wrongOptionExplanations": 10980,
+    "priorRecordsChecked": 36105,
+    "crossBankIdCollisionCount": 0,
+    "crossBankExactStemCollisionCount": 0,
+    "withinBankExactStemCollisionCount": 0,
+    "numericExpressionChecks": 90,
+    "similarityFlagCount": 46,
+    "similarityThreshold": 0.85,
+    "visualCount": 0,
+    "limitations": [
+      "3599 structured variants based on 750 authored concept associations; repeated recognition, reverse, paired, error and statement practice is intentional and is not 3,750 independently authored or semantically unique questions.",
+      "90 numerical variants from a limited number of formula families; expression cross-check is not independent expert derivation.",
+      "46 within-batch lexical nearest-neighbour pairs at cosine ≥ 0.85 (top four neighbours per item); not exhaustive and no cross-bank semantic audit. Exact checks only across 36,105 prior records.",
+      "150/150 groups contain Easy, Medium and Hard; difficulty labels provisional. Rank Booster quota unfilled. No difficulty label inflated to satisfy a target.",
+      "Official NCERT chapters 5, 7 and 9 opened; full chapter 6 and 8 PDFs unavailable. Topic-level references only, no individual claim or printed-page verification. Some supplementary detail requires NEET scope review. NEET 2027 not confirmed.",
+      "No licensed NCERT images; no visual questions credited. No independent teacher review or publication approval. No website changes."
+    ],
+    "nextReservedId": "NEET-BIO12-007506",
+    "status": "full count review draft; no website integration"
+  }
+}
