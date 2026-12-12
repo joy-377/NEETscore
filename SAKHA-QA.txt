@@ -1,0 +1,56 @@
+EMBEDDED BROWSER CHECKS (not live hosted tests)
+PASS First language prompt appears
+PASS Dismiss does not persist language
+PASS English choice saved
+PASS Home Daily Learning 4 tiles
+PASS Home Toolkit 8 tiles
+PASS Home renders without bank
+PASS Desktop compact hero
+PASS Shared drawer groups
+PASS Drawer language at bottom
+PASS Home 390px no horizontal overflow
+PASS Home 390px responsive five navigation items
+PASS Home 768px no horizontal overflow
+PASS Home 768px responsive five navigation items
+PASS Home 1024px no horizontal overflow
+PASS Home 1024px responsive five navigation items
+PASS Home 1440px no horizontal overflow
+PASS Home 1440px responsive five navigation items
+PASS Static page shows one question
+PASS Static answer reveal
+PASS Static attempt uses shared storage
+PASS Static bookmark uses shared storage
+PASS Hindi draft question displayed
+PASS Hindi explanation displayed
+PASS English restored
+PASS Static theme switch
+PASS Static shared drawer
+PASS Static mobile bottom nav
+PASS Static mobile no overflow
+PASS Static palette 15
+PASS Daily enters quiz immediately using separate pool
+PASS Five daily date buttons
+PASS Five days in one desktop row
+PASS Daily feedback
+PASS Daily ten-question palette
+PASS Custom all six subjects visible
+PASS Select class selects all 3 subjects
+PASS Removed three custom filters
+PASS Ten separate mocks
+PASS Full mock configuration
+PASS Reset has explicit cancel
+PASS Reset cancel closes without deletion
+PASS No page errors in completed embedded tests
+
+FULL LOADER SUMMARY
+{'loadedCount': 52439, 'productionDraftCount': 52409, 'demoCount': 30, 'visualProductionCount': 5212, 'approvedCount': 0, 'warnings': []}
+{'loadedCount': 6255, 'productionDraftCount': 6250, 'demoCount': 5, 'visualProductionCount': 637, 'approvedCount': 0, 'warnings': []}
+
+STATIC VALIDATION
+registry schema <class 'dict'> ['bio11-d0a80f/cell-structu-b6441a/biomolecules-7f8ef4/biomacromole-ed8865/functional-i-d3b9ce/monomers-lin-1eeb76', 'bio11-d0a80f/cell-structu-b6441a/biomolecules-7f8ef4/carbohydrate-3c333a/functional-c-0f617b/storage-vers-469e15']
+static sets 1985 hubs 2209 static records 52409 unique 52409 refs 230415 bad [] navbad [] bodydiff [] oversize []
+unchanged pack files 237
+registry byte-identical; question content and static URL membership unchanged
+largest (2884725, 'data/daily/pool.js')
+longest path 132
+current files 9290

@@ -1,0 +1,16 @@
+NEETSAKHA - REDESIGN REVIEW BUILD
+
+1. Download the complete ZIP, extract it to a short path such as C:\NeetSakha.
+2. Open index.html (not inside the ZIP). For best results use a static HTTP server.
+   Start-Local-Server.cmd requires Python. Google login requires an authorized HTTPS domain.
+3. For Cloudflare Pages: no build command; output directory is the extracted project root.
+   IMPORTANT: replace/synchronize the old repository tree; uploading new files on top does not delete stale files.
+   The old data/questions.json (63.6 MiB) must NOT remain in the repository or output directory.
+   This build has no file larger than 25 MiB. No giant combined question JSON is included.
+4. Read REDESIGN-REVIEW.md for the actual completed checks and outstanding limitations.
+5. For an existing exact NEETScore_FIXED.zip installation, the separate update ZIP contains only changed/new files.
+   Extract over that baseline with overwrite. Do not delete data/packs or practice folders.
+   If the existing project is a different version, use the full ZIP instead.
+
+REVIEW BUILD: The original 52,409 selected MCQs are retained, with 30 runtime-only demos.
+Academic review remains pending; noindex and the empty sitemap intentionally remain in place.
