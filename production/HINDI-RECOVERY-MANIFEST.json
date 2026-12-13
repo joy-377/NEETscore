@@ -1,0 +1,151 @@
+{
+  "project": "NeetSakha / NEETScore",
+  "library_path": "/NEETScore_Production/Hindi_Translation",
+  "library_url": "https://chatgpt.com/library/d/6b1dc386361881918c64c7e08df6c386",
+  "integration_base": "NeetSakha_Hindi_Expanded.zip",
+  "original_english_records": 52409,
+  "unique_hindi_draft_records": 50698,
+  "remaining": 1711,
+  "coverage_by_subject": {
+    "BIO": {
+      "total": 27000,
+      "translated": 25858
+    },
+    "PHY": {
+      "total": 12500,
+      "translated": 12194
+    },
+    "CHM": {
+      "total": 12909,
+      "translated": 12646
+    }
+  },
+  "batches": [
+    {
+      "batch": 1,
+      "file": "NeetSakha_Hindi_Expanded.zip",
+      "new_translation_count": 2484,
+      "bytes": 37999091,
+      "sha256": "f30b84dab113070c1829653e3a9d0287e8c2e0fccfb543b799f7a74242726567"
+    },
+    {
+      "batch": 2,
+      "file": "NeetSakha_Hindi_Batch_02.zip",
+      "new_translation_count": 3755,
+      "bytes": 452951,
+      "sha256": "77b5654b3f8ce0dbc4a69782b8564fefce371706f98bdb6d4c9116ae891fb12c"
+    },
+    {
+      "batch": 3,
+      "file": "NeetSakha_Hindi_Batch_03.zip",
+      "new_translation_count": 3144,
+      "bytes": 358041,
+      "sha256": "467c4c0744e35a5322c20c2670d2f1f744c5eef7cfdbb7a9dcf3db6bf14fc847"
+    },
+    {
+      "batch": 4,
+      "file": "NeetSakha_Hindi_Batch_04.zip",
+      "new_translation_count": 5000,
+      "bytes": 289203,
+      "sha256": "c1f0b2d0bf3c43fb9c047fc02239acced5338b20c7cb4c2a2fb1ee5cbd4ca6bb"
+    },
+    {
+      "batch": 5,
+      "file": "NeetSakha_Hindi_Batch_05.zip",
+      "new_translation_count": 5000,
+      "bytes": 383365,
+      "sha256": "6c1acec568a09252d94e1573d82748f9646fec53cc7b87c01ec5b6d7facd10ce"
+    },
+    {
+      "batch": 6,
+      "file": "NeetSakha_Hindi_Batch_06.zip",
+      "new_translation_count": 2002,
+      "bytes": 273966,
+      "sha256": "7c326550633281f40f46bb78338621a78a88d6f41ef8e0b38a86a29f01b3a530"
+    },
+    {
+      "batch": 7,
+      "file": "NeetSakha_Hindi_Batch_07.zip",
+      "new_translation_count": 5000,
+      "bytes": 779609,
+      "sha256": "f7f7f58d9cdf91023f5b9505973b54b641895ec436867fad32c9c8a22aa2c2bf"
+    },
+    {
+      "batch": 8,
+      "file": "NeetSakha_Hindi_Batch_08.zip",
+      "new_translation_count": 2299,
+      "bytes": 339180,
+      "sha256": "f1a122b88f1ff5a301a71da7ae0b25f68c9cd67f107706776c0c4f4e1806a508"
+    },
+    {
+      "batch": 9,
+      "file": "NeetSakha_Hindi_Batch_09.zip",
+      "new_translation_count": 5000,
+      "bytes": 609957,
+      "sha256": "97085e8f3ae04a69a7315ac87effded8f478b8218a355cb7cefe6e0fc3f1d5b1"
+    },
+    {
+      "batch": 10,
+      "file": "NeetSakha_Hindi_Batch_10.zip",
+      "new_translation_count": 5000,
+      "bytes": 520429,
+      "sha256": "847875b3df8c6258aed047bc24f0e39b6c9f07292786412ac9d77aa8f6024d69"
+    },
+    {
+      "batch": 11,
+      "file": "NeetSakha_Hindi_Batch_11.zip",
+      "new_translation_count": 2172,
+      "bytes": 372859,
+      "sha256": "a81117dfff0ff83467e863c3e6f4e7daa3af40abcda2f0d13ca276f7090c6cd7"
+    },
+    {
+      "batch": 12,
+      "file": "NeetSakha_Hindi_Batch_12.zip",
+      "new_translation_count": 2023,
+      "bytes": 212690,
+      "sha256": "fa286d9d9f78caed8948e9d9397f17f04867f4c4bb3a8015447a9edfec393e8a"
+    },
+    {
+      "batch": 13,
+      "file": "NeetSakha_Hindi_Batch_13.zip",
+      "new_translation_count": 2065,
+      "bytes": 225060,
+      "sha256": "6b4a7e6f3147d7e5db0cff3df98c49941bd1994157c1cb37ea9794cddda936a4"
+    },
+    {
+      "batch": 14,
+      "file": "NeetSakha_Hindi_Batch_14.zip",
+      "new_translation_count": 5000,
+      "bytes": 470898,
+      "sha256": "05a5552c89c045f35c67bdcd11ddc02bfb2b3476d1bd4b84c03908d1e7f7de0d"
+    },
+    {
+      "batch": 15,
+      "file": "NeetSakha_Hindi_Batch_15_Updated.zip",
+      "new_translation_count": 754,
+      "bytes": 68161,
+      "sha256": "63fafd5c6da34d6bf6880caedd4a24109daac8ae68c7a053d32e31f554eb8287",
+      "replaces": "NeetSakha_Hindi_Batch_15.zip"
+    }
+  ],
+  "earlier_backup_not_for_integration": {
+    "file": "NeetSakha_December_Review.zip",
+    "sha256": "bc988f45c3723f0924e939629687bab9b06528839e66e1484f4c5e49ed1449f1"
+  },
+  "next_batch": 15,
+  "target_per_batch": 5000,
+  "max_individual_deployment_file_bytes_exclusive": 15000000,
+  "status": "Draft translation batches; independent linguistic and academic audit pending. No integration of batches 02-14, no deployment or SEO approval. Visual embedded labels remain unchanged.",
+  "instructions": [
+    "Recover the exact ZIP files listed in batches from the Library folder. Verify checksums and counts.",
+    "For subsequent translation batches, use original English data/packs from the base archive, restrict to the production IDs in the static registry, exclude every previously translated ID from batches 01-14. Preserve original IDs, option order, answer keys, formulae and numeric values.",
+    "Only when the user asks to integrate, extract the integration base (already contains batch 01). Do not re-add batch 01 or use the December backup as an additional bank. Merge batch 02 onward part files into data/i18n/hi/, rejecting duplicate IDs, and reconcile taxonomy additions. Keep each JSON below 15000000 bytes.",
+    "Run tools/build-hindi.py and tools/build-cloudflare.py from the extracted base after inspecting their current requirements. Preserve original English routes, generate Hindi HTML only for fully translated sets, update sitemap/alternate links, validate all assets and links. Keep review noindex safeguards until approved.",
+    "Deliver a single verified Windows-compatible full-site ZIP only on explicit integration request. The recovery backup is not a deployable website; unpack it first."
+  ],
+  "remaining_worklist": "NeetSakha_Hindi_Remaining_1711.zip",
+  "current_status": "Draft integrated; independent review, remaining translation and hosted verification pending.",
+  "current_integrated_zip": "NeetSakha_Integrated_Hindi_Review.zip",
+  "static_hindi_sets": 996,
+  "sitemap_urls": 5203
+}

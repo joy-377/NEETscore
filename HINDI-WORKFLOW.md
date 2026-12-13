@@ -1,0 +1,13 @@
+# Hindi translation data workflow
+
+Current coverage: 50,698 of 52,409 selected MCQs. 1,711 remain untranslated. 996 complete sets have independent Hindi HTML pages. All included translations are drafts. The numerical notation, answer indices and original source bank are retained; diagram text and standard scientific names may remain unchanged.
+
+- Source: `data/json/manifest.json` and its independent subject JSON arrays, or the original runtime records in `data/packs`.
+- Translations: `data/i18n/hi/part-001.json`, `part-002.json`, etc. Each is an ID-to-translation object capped at 15,000,000 bytes (keep comfortably below the cap for the generated JS wrapper). Reuse the same question ID, option order, and original answer index. Translate `text`, all four `options`, `explanation`, `shortTake`, every `wrongOptionExplanations` entry, `workedSolution`, `examTrick`, and `visualDescription` wherever the English source has them. Preserve mathematical formulas, symbols, numerical values and units. Do not change scientific facts to fit a translation. Do not label an English fallback as Hindi. Use the existing parts as schema examples. The optional tools/translate-hindi-numerical.py applies only exact authored templates in the accompanying TSV files and appends missing records without overwriting previous translations.
+- The optional `answer` property is checked against the original source. The runtime only accepts whitelisted text fields; it cannot overwrite original IDs or answer keys.
+- Add human-reviewed taxonomy labels to `data/i18n/hi/taxonomy.json` so each complete translated micro-topic can have a real localized title and breadcrumb.
+- Run `python -m pip install beautifulsoup4` if needed, then `python tools/build-hindi.py`. It validates every supplied translation structurally, creates bounded JS overlays and an ID-to-part index, and generates standalone HTML only for complete translated sets whose title has a real Hindi translation. It does not machine-translate missing questions. Academic/linguistic review remains necessary.
+- Run `python tools/configure-site.py --review` to rebuild the single candidate sitemap and reciprocal hreflang for the actual translated pairs. After independent approval, use the publication command in START-HERE.txt with the confirmed domain.
+- Run `python tools/build-cloudflare.py` before deploying. Never create a merged data/questions.json.
+
+The translation job is large. Use a suitable licensed local translation model or a qualified human translation workflow, with source and target review, if you later choose to automate translation. Medical and science terminology, numeric notation and option ordering require special care. Do not publish automatically generated translations without review.

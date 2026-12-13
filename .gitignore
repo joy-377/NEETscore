@@ -1,0 +1,7 @@
+dist/
+__pycache__/
+node_modules/
+.env
+.env.*
+data/questions.json
+tools/push-worker/wrangler.toml

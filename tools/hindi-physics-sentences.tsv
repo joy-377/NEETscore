@@ -1,0 +1,559 @@
+Choose the value to @ significant figures where needed.	जहाँ आवश्यक हो, @ सार्थक अंकों तक का मान चुनिए।
+A measuring tape records @ cm and a clock records @ min.	एक मापन फीता @ cm और एक घड़ी @ min का पाठ्यांक देती है।
+Express the length in metres.	लंबाई मीटर में व्यक्त कीजिए।
+Express the length in millimetres.	लंबाई मिलीमीटर में व्यक्त कीजिए।
+Express the duration in seconds.	समयावधि सेकंड में व्यक्त कीजिए।
+Find the speed if this length is traversed uniformly in this duration.	यदि यह लंबाई उक्त समयावधि में एकसमान चाल से तय की जाती है, तो चाल ज्ञात कीजिए।
+Convert all measurements to consistent units before combining them.	सभी मापों को संयोजित करने से पहले संगत मात्रकों में बदलें।
+A sample has mass @ g and volume @ cm³.	एक नमूने का द्रव्यमान @ g और आयतन @ cm³ है।
+Find its mass in SI units.	इसका द्रव्यमान SI मात्रकों में ज्ञात कीजिए।
+Find its volume in SI units.	इसका आयतन SI मात्रकों में ज्ञात कीजिए।
+Find its density in SI units.	इसका घनत्व SI मात्रकों में ज्ञात कीजिए।
+Find its density in g/cm³.	इसका घनत्व g/cm³ में ज्ञात कीजिए।
+Cubic unit conversion cubes the length factor.	घनीय मात्रक के रूपांतरण में लंबाई के रूपांतरण गुणक का घन लिया जाता है।
+A cart moves at @ km/h; its acceleration is @ cm/s².	एक गाड़ी @ km/h की चाल से चल रही है; इसका त्वरण @ cm/s² है।
+Express the speed in m/s.	चाल को m/s में व्यक्त कीजिए।
+Express acceleration in m/s².	त्वरण को m/s² में व्यक्त कीजिए।
+Find the distance at the stated constant speed in @ s.	दी गई नियत चाल से @ s में तय दूरी ज्ञात कीजिए।
+Find the speed change due to the stated acceleration acting for @ s.	दिए गए त्वरण के @ s तक कार्य करने से चाल में परिवर्तन ज्ञात कीजिए।
+Time and length both enter the speed conversion.	चाल के मात्रक रूपांतरण में समय और लंबाई दोनों सम्मिलित होते हैं।
+A rectangular sheet measures @ cm by @ cm.	एक आयताकार चादर का माप @ cm × @ cm है।
+A cube has edge @ cm.	एक घन की भुजा @ cm है।
+Find sheet area in m².	चादर का क्षेत्रफल m² में ज्ञात कीजिए।
+Find cube volume in m³.	घन का आयतन m³ में ज्ञात कीजिए।
+Find the ratio of the cube face area to sheet area.	घन के एक फलक के क्षेत्रफल और चादर के क्षेत्रफल का अनुपात ज्ञात कीजिए।
+Find the total surface area of the cube in cm².	घन का कुल पृष्ठीय क्षेत्रफल cm² में ज्ञात कीजिए।
+Square and cube the conversion factor along with the numerical length.	लंबाई के संख्यात्मक मान के साथ रूपांतरण गुणक का भी वर्ग और घन करें।
+Define X = F^@ E^@ / t^@, where F is force, E is energy and t is time.	X = F^@ E^@ / t^@ परिभाषित है, जहाँ F बल, E ऊर्जा और t समय है।
+Find the exponent of mass M in [X].	[X] में द्रव्यमान M की घात ज्ञात कीजिए।
+Find the exponent of length L in [X].	[X] में लंबाई L की घात ज्ञात कीजिए।
+Find the exponent of time T in [X].	[X] में समय T की घात ज्ञात कीजिए।
+Dimension exponents add under multiplication and subtract under division.	गुणा में विमाओं की घातें जुड़ती हैं और भाग में घटती हैं।
+Let Y = p^@ P^@ L^@, where p is linear momentum, P is pressure and L is length.	मान लीजिए Y = p^@ P^@ L^@, जहाँ p रैखिक संवेग, P दाब और L लंबाई है।
+Find mass exponent.	द्रव्यमान की घात ज्ञात कीजिए।
+Find length exponent.	लंबाई की घात ज्ञात कीजिए।
+Find time exponent.	समय की घात ज्ञात कीजिए।
+Pressure has length exponent @.	दाब की विमा में लंबाई की घात @ है।
+A quantity Q is defined as W^@ ρ^@ / v^@, with W power, ρ mass density and v speed.	राशि Q = W^@ ρ^@ / v^@ है, जहाँ W शक्ति, ρ द्रव्यमान घनत्व और v चाल है।
+Find mass exponent in [Q].	[Q] में द्रव्यमान की घात ज्ञात कीजिए।
+Find length exponent in [Q].	[Q] में लंबाई की घात ज्ञात कीजिए।
+Find time exponent in [Q].	[Q] में समय की घात ज्ञात कीजिए।
+Power is energy per time; density is mass per volume.	शक्ति प्रति इकाई समय ऊर्जा है; घनत्व प्रति इकाई आयतन द्रव्यमान है।
+A displacement model is x = A t^@ + B t^@.	विस्थापन का एक मॉडल x = A t^@ + B t^@ है।
+A and B are dimensional constants; t is time.	A और B विमीय नियतांक हैं; t समय है।
+Find the time exponent of [A].	[A] में समय की घात ज्ञात कीजिए।
+Find the time exponent of [B].	[B] में समय की घात ज्ञात कीजिए।
+Find the time exponent of [A/B].	[A/B] में समय की घात ज्ञात कीजिए।
+Every additive term in a physical equation must have the same dimension.	भौतिक समीकरण में जोड़े जाने वाले प्रत्येक पद की विमा समान होनी चाहिए।
+In an experiment Q ∝ m L²/t³.	एक प्रयोग में Q ∝ m L²/t³ है।
+Mass is multiplied by @, length by @, and time by @.	द्रव्यमान @ गुना, लंबाई @ गुना और समय @ गुना किया जाता है।
+Find the new-to-old ratio of Q.	Q के नए मान और पुराने मान का अनुपात ज्ञात कीजिए।
+If only length changes by the stated factor, find Q₂/Q₁.	यदि केवल लंबाई दिए गए गुणक से बदलती है, तो Q₂/Q₁ ज्ञात कीजिए।
+If only time changes by the stated factor, find Q₂/Q₁.	यदि केवल समय दिए गए गुणक से बदलता है, तो Q₂/Q₁ ज्ञात कीजिए।
+Apply each scaling factor with the exponent shown in the law.	प्रत्येक परिवर्तन गुणक को नियम में दी गई घात के साथ लागू करें।
+New fundamental units of mass, length and time are @, @ and @ times their old units, respectively.	द्रव्यमान, लंबाई और समय के नए मूल मात्रक क्रमशः उनके पुराने मात्रकों के @, @ और @ गुने हैं।
+Find the ratio of new numerical value to old for a force.	बल के नए संख्यात्मक मान और पुराने संख्यात्मक मान का अनुपात ज्ञात कीजिए।
+Find this numerical-value ratio for energy.	ऊर्जा के लिए यह संख्यात्मक मान का अनुपात ज्ञात कीजिए।
+Find this ratio for pressure.	दाब के लिए यह अनुपात ज्ञात कीजिए।
+Find this ratio for speed.	चाल के लिए यह अनुपात ज्ञात कीजिए।
+The physical quantity is unchanged; numerical value and unit size vary inversely.	भौतिक राशि अपरिवर्तित रहती है; संख्यात्मक मान और मात्रक का आकार व्युत्क्रमानुपाती हैं।
+A length is reported as (@ ± @) cm; the stated uncertainty is absolute.	एक लंबाई (@ ± @) cm बताई गई है; दी गई अनिश्चितता निरपेक्ष है।
+Find fractional uncertainty.	भिन्नात्मक अनिश्चितता ज्ञात कीजिए।
+Find percentage uncertainty.	प्रतिशत अनिश्चितता ज्ञात कीजिए।
+Find upper limit of the reading.	पाठ्यांक की ऊपरी सीमा ज्ञात कीजिए।
+Find lower limit of the reading.	पाठ्यांक की निचली सीमा ज्ञात कीजिए।
+Relative error is dimensionless; percentage error multiplies it by @.	सापेक्ष त्रुटि विमाहीन है; इसे @ से गुणा करने पर प्रतिशत त्रुटि मिलती है।
+Two independent lengths are (@ ± @) cm and (@ ± @) cm.	दो स्वतंत्र लंबाइयाँ (@ ± @) cm और (@ ± @) cm हैं।
+Use worst-case absolute uncertainties.	अधिकतम संभावित निरपेक्ष अनिश्चितताओं का उपयोग कीजिए।
+Find the nominal sum.	नाममात्र योग ज्ञात कीजिए।
+Find the absolute uncertainty in the sum.	योग में निरपेक्ष अनिश्चितता ज्ञात कीजिए।
+Find the nominal difference (first minus second).	नाममात्र अंतर (पहली में से दूसरी घटाकर) ज्ञात कीजिए।
+Find the maximum absolute uncertainty in the difference.	अंतर में अधिकतम निरपेक्ष अनिश्चितता ज्ञात कीजिए।
+Worst-case absolute errors add even when measured values are subtracted.	अधिकतम संभावित निरपेक्ष त्रुटियाँ मापित मान घटाने पर भी जुड़ती हैं।
+The maximum percentage uncertainties in measurements A, B and C are @%, @% and @%, respectively.	माप A, B और C में अधिकतम प्रतिशत अनिश्चितताएँ क्रमशः @%, @% और @% हैं।
+Use first-order worst-case propagation.	प्रथम कोटि के अधिकतम त्रुटि संचरण का उपयोग कीजिए।
+Find the percentage uncertainty in AB/C.	AB/C में प्रतिशत अनिश्चितता ज्ञात कीजिए।
+Find the percentage uncertainty in A²B.	A²B में प्रतिशत अनिश्चितता ज्ञात कीजिए।
+Find the percentage uncertainty in C³/B².	C³/B² में प्रतिशत अनिश्चितता ज्ञात कीजिए।
+Find the percentage uncertainty in A/B.	A/B में प्रतिशत अनिश्चितता ज्ञात कीजिए।
+Power exponents multiply relative uncertainties in first-order propagation.	प्रथम कोटि के त्रुटि संचरण में घातें सापेक्ष अनिश्चितताओं को गुणा करती हैं।
+Radius R has percentage uncertainty @% and mass M has percentage uncertainty @%.	त्रिज्या R में प्रतिशत अनिश्चितता @% और द्रव्यमान M में प्रतिशत अनिश्चितता @% है।
+Use first-order maximum-error propagation.	प्रथम कोटि के अधिकतम त्रुटि संचरण का उपयोग कीजिए।
+Find percentage uncertainty in sphere volume.	गोले के आयतन में प्रतिशत अनिश्चितता ज्ञात कीजिए।
+Find percentage uncertainty in circle area.	वृत्त के क्षेत्रफल में प्रतिशत अनिश्चितता ज्ञात कीजिए।
+Find percentage uncertainty in sphere density M/V.	गोले के घनत्व M/V में प्रतिशत अनिश्चितता ज्ञात कीजिए।
+Find percentage uncertainty in surface mass density M/(πR²).	पृष्ठीय द्रव्यमान घनत्व M/(πR²) में प्रतिशत अनिश्चितता ज्ञात कीजिए।
+The power of radius determines the amplification of its uncertainty.	त्रिज्या की घात उसकी अनिश्चितता की वृद्धि निर्धारित करती है।
+Three readings (same unit) are @, @, and @.	तीन पाठ्यांक (समान मात्रक में) @, @ और @ हैं।
+Find their arithmetic mean.	इनका अंकगणितीय माध्य ज्ञात कीजिए।
+Find the range (largest minus smallest).	परास (सबसे बड़े मान में से सबसे छोटा घटाकर) ज्ञात कीजिए।
+Find the half-range estimate of uncertainty.	अर्ध-परास द्वारा अनिश्चितता का अनुमान ज्ञात कीजिए।
+Mean and spread describe different features of repeated measurements.	माध्य और फैलाव बार-बार किए गए मापों की अलग-अलग विशेषताएँ बताते हैं।
+A value is recorded as @ × @^@.	एक मान @ × @^@ के रूप में दर्ज किया गया है।
+The two digits in the coefficient are significant.	गुणांक के दोनों अंक सार्थक हैं।
+Find the value represented in ordinary decimal notation.	साधारण दशमलव संकेतन में इसका मान ज्ञात कीजिए।
+Find the absolute place value of the last significant digit.	अंतिम सार्थक अंक का निरपेक्ष स्थानीय मान ज्ञात कीजिए।
+Find half of that last digit place (an ideal rounding bound).	उस अंतिम अंक के स्थानीय मान का आधा (पूर्णांकन की आदर्श सीमा) ज्ञात कीजिए।
+A trailing zero in a recorded decimal coefficient can be significant.	दर्ज किए गए दशमलव गुणांक के अंत में शून्य सार्थक हो सकता है।
+A precise length is @ m.	एक सटीक लंबाई @ m है।
+A device reports to the nearest @ m.	एक उपकरण निकटतम @ m तक मान बताता है।
+Avoid half-way ambiguity by using the specified half-up rule.	ठीक मध्य मान पर अस्पष्टता से बचने के लिए निर्दिष्ट अर्ध-ऊर्ध्व पूर्णांकन नियम अपनाइए।
+Find the reported length using half-up rounding.	अर्ध-ऊर्ध्व पूर्णांकन से प्रदर्शित लंबाई ज्ञात कीजिए।
+Find the nominal resolution in centimetres.	नाममात्र विभेदन क्षमता सेंटीमीटर में ज्ञात कीजिए।
+Find the maximum rounding error in metres.	अधिकतम पूर्णांकन त्रुटि मीटर में ज्ञात कीजिए।
+Instrument resolution and maximum rounding uncertainty are not identical.	उपकरण की विभेदन क्षमता और अधिकतम पूर्णांकन अनिश्चितता एक समान नहीं हैं।
+A balance reads @ g for one sample and another instrument reads @ g for a second sample.	एक तुला पहले नमूने का पाठ्यांक @ g और दूसरा उपकरण दूसरे नमूने का पाठ्यांक @ g देता है।
+For addition/subtraction, report to the least precise decimal place.	योग/अंतर में सबसे कम परिशुद्ध दशमलव स्थान तक मान व्यक्त कीजिए।
+Find the unrounded sum.	बिना पूर्णांकन का योग ज्ञात कीजिए।
+Find the sum rounded to one decimal place (half-up).	एक दशमलव स्थान तक पूर्णांकित योग (अर्ध-ऊर्ध्व नियम से) ज्ञात कीजिए।
+For sums, compare decimal-place resolution, not merely significant-figure counts.	योग में केवल सार्थक अंकों की संख्या नहीं, बल्कि दशमलव स्थान की विभेदन क्षमता की तुलना करें।
+A vernier has @ divisions spanning @ main-scale divisions, each MSD = @ mm.	एक वर्नियर के @ भाग मुख्य स्केल के @ भागों के बराबर हैं, प्रत्येक MSD = @ mm है।
+Main reading is @ mm, coinciding division @, and positive zero error @ mm.	मुख्य पाठ्यांक @ mm, संपाती भाग @ और धनात्मक शून्य त्रुटि @ mm है।
+Find observed length.	प्रेक्षित लंबाई ज्ञात कीजिए।
+Find corrected length.	संशोधित लंबाई ज्ञात कीजिए।
+Find least count.	अल्पतमांक ज्ञात कीजिए।
+Subtract positive zero error from the observed reading.	प्रेक्षित पाठ्यांक से धनात्मक शून्य त्रुटि घटाएँ।
+Vernier least count is @ mm.	वर्नियर का अल्पतमांक @ mm है।
+MSR = @ mm, coincidence = @, zero error = @ mm.	MSR = @ mm, संपाती भाग = @, शून्य त्रुटि = @ mm है।
+Find observed reading.	प्रेक्षित पाठ्यांक ज्ञात कीजिए।
+Find corrected reading.	संशोधित पाठ्यांक ज्ञात कीजिए।
+Find the zero correction.	शून्य संशोधन ज्ञात कीजिए।
+A negative zero error requires a positive correction.	ऋणात्मक शून्य त्रुटि के लिए धनात्मक संशोधन आवश्यक है।
+A screw gauge has pitch @ mm and @ circular divisions.	एक स्क्रू गेज की पिच @ mm है और वृत्तीय स्केल में @ भाग हैं।
+Main scale reading = @ mm, circular reading = @, positive zero error = @ mm.	मुख्य स्केल पाठ्यांक = @ mm, वृत्तीय पाठ्यांक = @, धनात्मक शून्य त्रुटि = @ mm है।
+Find observed thickness.	प्रेक्षित मोटाई ज्ञात कीजिए।
+Find true thickness.	वास्तविक मोटाई ज्ञात कीजिए।
+Convert pitch to a distance per circular-scale division.	पिच को वृत्तीय स्केल के प्रति भाग की दूरी में बदलें।
+A micrometer has @ circular divisions and pitch @ mm.	एक माइक्रोमीटर के वृत्तीय स्केल में @ भाग हैं और पिच @ mm है।
+MSR = @ mm, CSR = @, zero error = @ mm.	MSR = @ mm, CSR = @, शून्य त्रुटि = @ mm है।
+Find corrected diameter.	संशोधित व्यास ज्ञात कीजिए।
+Find radius of the wire.	तार की त्रिज्या ज्ञात कीजिए।
+Find cross-sectional area in mm².	अनुप्रस्थ काट का क्षेत्रफल mm² में ज्ञात कीजिए।
+Area of a circular cross-section uses radius squared or diameter squared divided by four.	वृत्ताकार अनुप्रस्थ काट के क्षेत्रफल में त्रिज्या का वर्ग या व्यास का वर्ग चार से विभाजित करके उपयोग किया जाता है।
+At time @, a pendulum amplitude is @ mm.	समय @ पर एक लोलक का आयाम @ mm है।
+After @ min the amplitude is @ mm.	@ min बाद आयाम @ mm है।
+Find the initial amplitude squared.	प्रारंभिक आयाम का वर्ग ज्ञात कीजिए।
+Find the decrease in amplitude squared.	आयाम के वर्ग में कमी ज्ञात कीजिए।
+Find the average rate of decrease in amplitude squared over this interval.	इस अंतराल में आयाम के वर्ग में कमी की औसत दर ज्ञात कीजिए।
+Find the ratio of the energy at the later time to initial energy for small oscillations.	छोटे दोलनों के लिए बाद के समय की ऊर्जा और प्रारंभिक ऊर्जा का अनुपात ज्ञात कीजिए।
+For small harmonic oscillations, energy is proportional to amplitude squared.	छोटे आवर्त दोलनों में ऊर्जा आयाम के वर्ग के समानुपाती होती है।
+A cart starts at x = @ m, travels @ m in the positive direction, then travels @ m in the negative direction.	एक गाड़ी x = @ m से शुरू होती है, धनात्मक दिशा में @ m चलती है, फिर ऋणात्मक दिशा में @ m चलती है।
+Find its final position.	इसकी अंतिम स्थिति ज्ञात कीजिए।
+Find total distance travelled.	कुल तय दूरी ज्ञात कीजिए।
+Find signed displacement.	चिह्न सहित विस्थापन ज्ञात कीजिए।
+Distance is path length; displacement uses signed positions.	दूरी पथ की लंबाई है; विस्थापन में चिह्न सहित स्थितियों का उपयोग होता है।
+A runner travels @ m east in @ s, then @ m west in @ s.	एक धावक पूर्व की ओर @ m की दूरी @ s में, फिर पश्चिम की ओर @ m की दूरी @ s में तय करता है।
+East is positive.	पूर्व दिशा धनात्मक है।
+Find average speed.	औसत चाल ज्ञात कीजिए।
+Find signed average velocity.	चिह्न सहित औसत वेग ज्ञात कीजिए।
+Find the speed in the second leg.	दूसरे चरण की चाल ज्ञात कीजिए।
+Average speed and velocity use the same total time but different numerators.	औसत चाल और औसत वेग में कुल समय समान है, लेकिन अंश अलग हैं।
+A cyclist covers two successive lengths of @ m each at constant speeds @ and @ m/s.	एक साइकिल चालक @ m की दो बराबर क्रमिक दूरियाँ क्रमशः @ और @ m/s की नियत चाल से तय करता है।
+Find the average speed for the complete ride.	पूरी यात्रा की औसत चाल ज्ञात कीजिए।
+Find the total travel time.	यात्रा का कुल समय ज्ञात कीजिए।
+Find the time ratio first leg/second leg.	पहले चरण और दूसरे चरण के समय का अनुपात ज्ञात कीजिए।
+For equal distances, use the harmonic mean of the speeds.	समान दूरियों के लिए चालों का हरात्मक माध्य प्रयोग करें।
+A vehicle moves in one direction at @ m/s for @ s and at @ m/s for another @ s.	एक वाहन एक ही दिशा में @ m/s की चाल से @ s तथा @ m/s की चाल से अगले @ s तक चलता है।
+Find overall average speed.	पूरी गति की औसत चाल ज्ञात कीजिए।
+Find total displacement.	कुल विस्थापन ज्ञात कीजिए।
+Find first-leg fraction of total distance.	कुल दूरी का पहले चरण में तय भिन्नात्मक भाग ज्ञात कीजिए।
+Equal time intervals give the arithmetic mean of speeds.	समान समय अंतरालों में चालों का अंकगणितीय माध्य मिलता है।
+A laboratory trolley starts from rest and accelerates uniformly at @ m/s² for @ s.	एक प्रयोगशाला ट्रॉली विराम से शुरू होकर @ m/s² के एकसमान त्वरण से @ s तक चलती है।
+Find final speed.	अंतिम चाल ज्ञात कीजिए।
+Find displacement.	विस्थापन ज्ञात कीजिए।
+Find distance in the final one-second interval.	अंतिम एक सेकंड के अंतराल में तय दूरी ज्ञात कीजिए।
+Time squared appears in displacement, not velocity.	समय का वर्ग विस्थापन में आता है, वेग में नहीं।
+A robot moves at @ m/s initially and has constant acceleration @ m/s² for @ s.	एक रोबोट प्रारंभ में @ m/s की चाल से चलता है और @ m/s² के नियत त्वरण से @ s तक गति करता है।
+Find final velocity.	अंतिम वेग ज्ञात कीजिए।
+Find mean velocity.	माध्य वेग ज्ञात कीजिए।
+Find distance during the final second.	अंतिम सेकंड में तय दूरी ज्ञात कीजिए।
+Use the initial velocity term in both velocity and displacement equations.	वेग और विस्थापन दोनों के समीकरणों में प्रारंभिक वेग का पद प्रयोग करें।
+A carrier moves at @ m/s and brakes with constant deceleration of magnitude @ m/s² until it stops.	एक वाहक @ m/s की चाल से चलता है और रुकने तक @ m/s² परिमाण के नियत मंदन से ब्रेक लगाता है।
+Find stopping time.	रुकने में लगा समय ज्ञात कीजिए।
+Find stopping distance.	रुकने तक तय दूरी ज्ञात कीजिए।
+Find the mean speed before stopping.	रुकने से पहले की माध्य चाल ज्ञात कीजिए।
+If initial speed doubles and deceleration is unchanged, find the new stopping distance.	यदि प्रारंभिक चाल दोगुनी और मंदन अपरिवर्तित हो, तो रुकने तक की नई दूरी ज्ञात कीजिए।
+At fixed braking acceleration, stopping distance grows as speed squared.	ब्रेक के नियत त्वरण पर रुकने की दूरी चाल के वर्ग के समानुपाती होती है।
+A small object is dropped from rest and falls freely for @ s.	एक छोटी वस्तु विराम से छोड़ी जाती है और @ s तक मुक्त रूप से गिरती है।
+Ignore air resistance; g = @ m/s².	वायु प्रतिरोध की उपेक्षा कीजिए; g = @ m/s²।
+Find its speed at that instant.	उस क्षण इसकी चाल ज्ञात कीजिए।
+Find distance fallen.	गिरने की दूरी ज्ञात कीजिए।
+Find distance fallen in the last second.	अंतिम सेकंड में गिरने की दूरी ज्ञात कीजिए।
+Find the ratio of distances fallen in the first and last one-second intervals.	पहले और अंतिम एक-सेकंड के अंतरालों में गिरने की दूरियों का अनुपात ज्ञात कीजिए।
+Free-fall displacement from rest is proportional to t².	विराम से मुक्त पतन में विस्थापन t² के समानुपाती है।
+A ball is thrown vertically upward at @ m/s from ground level.	एक गेंद धरातल से @ m/s की चाल से ऊर्ध्वाधर ऊपर फेंकी जाती है।
+Take g=@ m/s² and ignore drag.	g=@ m/s² लीजिए और वायु प्रतिरोध की उपेक्षा कीजिए।
+Find maximum height above launch point.	प्रक्षेपण बिंदु से अधिकतम ऊँचाई ज्ञात कीजिए।
+Find time to the highest point.	उच्चतम बिंदु तक पहुँचने में लगा समय ज्ञात कीजिए।
+Find total flight time.	उड्डयन का कुल समय ज्ञात कीजिए।
+Find speed when returning to the initial level.	प्रारंभिक स्तर पर लौटते समय की चाल ज्ञात कीजिए।
+Velocity is zero at the top, but acceleration remains downward.	उच्चतम बिंदु पर वेग शून्य है, पर त्वरण नीचे की ओर बना रहता है।
+A faster cart has speed @ m/s.	एक तेज गाड़ी की चाल @ m/s है।
+It is @ m behind another cart moving in the same direction at @ m/s.	यह दूसरी गाड़ी से @ m पीछे है, जो उसी दिशा में @ m/s की चाल से चल रही है।
+Find the closing speed.	दोनों के बीच की दूरी घटने की चाल ज्ञात कीजिए।
+Find the catch-up time.	पकड़ने में लगा समय ज्ञात कीजिए।
+Find distance travelled by the slower cart by the meeting.	मिलने तक धीमी गाड़ी द्वारा तय दूरी ज्ञात कीजिए।
+Find distance travelled by the faster cart.	तेज गाड़ी द्वारा तय दूरी ज्ञात कीजिए।
+The gap closes at the relative speed, not the faster absolute speed.	अंतर सापेक्ष चाल से घटता है, तेज गाड़ी की निरपेक्ष चाल से नहीं।
+Two objects start @ m apart and move directly towards each other at constant speeds @ and @ m/s.	दो वस्तुएँ प्रारंभ में @ m दूर हैं और क्रमशः @ तथा @ m/s की नियत चाल से सीधे एक-दूसरे की ओर चलती हैं।
+Find time until they meet.	उनके मिलने में लगा समय ज्ञात कीजिए।
+Find distance travelled by the first object.	पहली वस्तु द्वारा तय दूरी ज्ञात कीजिए।
+Find ratio of distances travelled by first to second.	पहली और दूसरी वस्तुओं द्वारा तय दूरियों का अनुपात ज्ञात कीजिए।
+When approaching each other, add speed magnitudes.	एक-दूसरे के समीप आते समय चालों के परिमाण जोड़ें।
+A car starts from rest, accelerates at @ m/s² for @ s, then maintains the acquired speed for @ s.	एक कार विराम से शुरू होकर @ m/s² के त्वरण से @ s तक चलती है, फिर प्राप्त चाल को @ s तक बनाए रखती है।
+Find cruise speed.	नियत चाल वाले चरण की चाल ज्ञात कीजिए।
+Find total distance.	कुल दूरी ज्ञात कीजिए।
+Find distance in cruise phase.	नियत चाल वाले चरण में तय दूरी ज्ञात कीजिए।
+Separate accelerating and constant-velocity stages.	त्वरण और नियत वेग के चरणों को अलग-अलग लें।
+A displacement has components (@, @) m along the x and y axes.	एक विस्थापन के x और y अक्षों पर घटक (@, @) m हैं।
+Find its magnitude.	इसका परिमाण ज्ञात कीजिए।
+Find tangent of its angle with positive x.	धनात्मक x अक्ष से इसके कोण की स्पर्शज्या ज्ञात कीजिए।
+Find its x-component after multiplication by @.	@ से गुणा करने के बाद इसका x-घटक ज्ञात कीजिए।
+Find the x-component of its unit vector.	इसके एकांक सदिश का x-घटक ज्ञात कीजिए।
+A unit vector has magnitude one and preserves the direction.	एकांक सदिश का परिमाण एक है और दिशा वही रहती है।
+Vectors A = (@, @) and B = (@, @) in Cartesian components.	कार्तीय घटकों में सदिश A = (@, @) और B = (@, @) हैं।
+Find the x-component of A+B.	A+B का x-घटक ज्ञात कीजिए।
+Find the y-component of A+B.	A+B का y-घटक ज्ञात कीजिए।
+Find magnitude of A+B.	A+B का परिमाण ज्ञात कीजिए।
+Find magnitude of A−B.	A−B का परिमाण ज्ञात कीजिए।
+Subtracting a vector reverses both of its components.	सदिश को घटाने पर उसके दोनों घटकों के चिह्न उलट जाते हैं।
+Vectors A=(@,@) and B=(@,@) are expressed in rectangular components.	सदिश A=(@,@) और B=(@,@) समकोणीय घटकों में व्यक्त हैं।
+Find A·B.	A·B ज्ञात कीजिए।
+Find the scalar projection of A along B.	B की दिशा में A का अदिश प्रक्षेप ज्ञात कीजिए।
+Find cos of the angle between them.	उनके बीच के कोण का cos ज्ञात कीजिए।
+The scalar product uses corresponding components and returns a scalar.	अदिश गुणनफल संगत घटकों का उपयोग करता है और अदिश राशि देता है।
+Vectors A=(@,@,@) and B=(@,@,@) are in the xy plane.	सदिश A=(@,@,@) और B=(@,@,@) xy तल में हैं।
+Find the signed z-component of A×B.	A×B का चिह्न सहित z-घटक ज्ञात कीजिए।
+Find the magnitude of their cross product.	उनके सदिश गुणनफल का परिमाण ज्ञात कीजिए।
+Find signed z-component of B×A.	B×A का चिह्न सहित z-घटक ज्ञात कीजिए।
+Reversing cross-product order reverses its direction.	सदिश गुणनफल का क्रम उलटने पर उसकी दिशा उलट जाती है।
+A vector of magnitude @ units lies in the first quadrant and has direction ratio x:y = @:@.	@ मात्रक परिमाण का एक सदिश प्रथम चतुर्थांश में है और उसका दिशा अनुपात x:y = @:@ है।
+Find its horizontal component.	इसका क्षैतिज घटक ज्ञात कीजिए।
+Find its vertical component.	इसका ऊर्ध्वाधर घटक ज्ञात कीजिए।
+Find magnitude after adding a vector of @ units along +x.	+x दिशा में @ मात्रक का सदिश जोड़ने के बाद परिमाण ज्ञात कीजिए।
+Resolve vectors along perpendicular axes before addition.	योग करने से पहले सदिशों को परस्पर लंबवत अक्षों के अनुदिश घटकों में विभाजित करें।
+A particle starts from the origin with velocity (@,@) m/s and constant acceleration (@,@) m/s².	एक कण मूल बिंदु से (@,@) m/s के वेग और (@,@) m/s² के नियत त्वरण के साथ शुरू होता है।
+Consider t=@ s.	t=@ s पर विचार कीजिए।
+Find x-coordinate.	x-निर्देशांक ज्ञात कीजिए।
+Find y-coordinate.	y-निर्देशांक ज्ञात कीजिए।
+Find speed.	चाल ज्ञात कीजिए।
+Find magnitude of displacement.	विस्थापन का परिमाण ज्ञात कीजिए।
+The kinematic equations apply independently in x and y.	गतिकी समीकरण x और y दिशाओं में स्वतंत्र रूप से लागू होते हैं।
+A river is @ m wide.	एक नदी @ m चौड़ी है।
+A boat has speed @ m/s relative to water perpendicular to the banks; current flows along the bank at @ m/s.	पानी के सापेक्ष एक नाव की चाल तट के लंबवत @ m/s है; धारा तट के अनुदिश @ m/s से बहती है।
+Find crossing time.	नदी पार करने का समय ज्ञात कीजिए।
+Find downstream drift.	धारा की दिशा में बहाव की दूरी ज्ञात कीजिए।
+Find speed relative to bank.	तट के सापेक्ष चाल ज्ञात कीजिए।
+Find path length relative to bank.	तट के सापेक्ष पथ की लंबाई ज्ञात कीजिए।
+Crossing time depends only on the across-river component.	नदी पार करने का समय केवल नदी के आर-पार वाले घटक पर निर्भर करता है।
+One object moves east at @ m/s, another north at @ m/s.	एक वस्तु पूर्व की ओर @ m/s से और दूसरी उत्तर की ओर @ m/s से चलती है।
+They start at the same point at t=@.	वे t=@ पर एक ही बिंदु से शुरू होती हैं।
+Find relative speed.	सापेक्ष चाल ज्ञात कीजिए।
+Find separation after @ s.	@ s बाद उनके बीच की दूरी ज्ञात कीजिए।
+Find x-component of velocity of first relative to second.	दूसरी के सापेक्ष पहली वस्तु के वेग का x-घटक ज्ञात कीजिए।
+Find y-component of velocity of first relative to second.	दूसरी के सापेक्ष पहली वस्तु के वेग का y-घटक ज्ञात कीजिए।
+Relative velocity is a vector difference, not a difference of speed magnitudes.	सापेक्ष वेग एक सदिश अंतर है, चालों के परिमाणों का अंतर नहीं।
+A ball is launched horizontally at @ m/s from a height of @ m.	एक गेंद को @ m/s की चाल से @ m की ऊँचाई से क्षैतिज रूप में प्रक्षेपित किया जाता है।
+Ignore drag and take g=@ m/s².	वायु प्रतिरोध की उपेक्षा कीजिए और g=@ m/s² लीजिए।
+Find time to hit the ground.	भूमि से टकराने में लगा समय ज्ञात कीजिए।
+Find horizontal range.	क्षैतिज परास ज्ञात कीजिए।
+Find vertical speed at landing.	भूमि पर पहुँचते समय ऊर्ध्वाधर चाल ज्ञात कीजिए।
+Find impact speed.	टकराने के समय की चाल ज्ञात कीजिए।
+Horizontal speed stays constant in projectile motion without air drag.	वायु प्रतिरोध के बिना प्रक्षेप्य गति में क्षैतिज चाल नियत रहती है।
+A projectile is launched from ground with horizontal speed @ m/s and upward speed @ m/s.	एक प्रक्षेप्य को भूमि से @ m/s की क्षैतिज चाल और @ m/s की ऊपर की चाल के साथ छोड़ा जाता है।
+It lands at the launch level.	यह प्रक्षेपण स्तर पर ही लौटता है।
+Use g=@ m/s².	g=@ m/s² का उपयोग कीजिए।
+Find time of flight.	उड्डयन काल ज्ञात कीजिए।
+Find maximum height.	अधिकतम ऊँचाई ज्ञात कीजिए।
+Find speed at the highest point.	उच्चतम बिंदु पर चाल ज्ञात कीजिए।
+Vertical launch component determines time and height.	प्रक्षेपण का ऊर्ध्वाधर घटक समय और ऊँचाई निर्धारित करता है।
+Two projectiles launch from the same level with velocity components (horizontal, upward) = (@,@) and (@,@) m/s.	दो प्रक्षेप्य समान स्तर से वेग घटकों (क्षैतिज, ऊपर की ओर) = (@,@) तथा (@,@) m/s के साथ प्रक्षेपित किए जाते हैं।
+Take g=@ m/s².	g=@ m/s² लीजिए।
+Find the common range.	समान परास ज्ञात कीजिए।
+Find time-of-flight ratio first/second.	पहले और दूसरे के उड्डयन काल का अनुपात ज्ञात कीजिए।
+Find maximum-height ratio first/second.	पहले और दूसरे की अधिकतम ऊँचाई का अनुपात ज्ञात कीजिए।
+Find common launch speed.	समान प्रक्षेपण चाल ज्ञात कीजिए।
+Complementary launch angles at equal speed give equal ranges on level ground.	समान चाल और पूरक प्रक्षेपण कोणों पर समतल भूमि में समान परास मिलते हैं।
+A point on a disk rotates uniformly at @ revolutions per second, at radius @ m.	एक डिस्क पर स्थित बिंदु @ चक्कर प्रति सेकंड की दर से @ m त्रिज्या पर एकसमान घूमता है।
+Find the period.	आवर्तकाल ज्ञात कीजिए।
+Find angular speed.	कोणीय चाल ज्ञात कीजिए।
+Find tangential speed.	स्पर्शरेखीय चाल ज्ञात कीजिए।
+Find centripetal acceleration.	अभिकेंद्रीय त्वरण ज्ञात कीजिए।
+Angular speed is in radians per second; multiply by radius for linear speed.	कोणीय चाल रेडियन प्रति सेकंड में होती है; रैखिक चाल के लिए इसे त्रिज्या से गुणा करें।
+A small object moves on a circle of radius @ m at speed @ m/s.	एक छोटी वस्तु @ m त्रिज्या के वृत्त पर @ m/s की चाल से चलती है।
+Find centripetal acceleration magnitude.	अभिकेंद्रीय त्वरण का परिमाण ज्ञात कीजिए।
+Find period.	आवर्तकाल ज्ञात कीजिए।
+If speed doubles, find new centripetal acceleration.	यदि चाल दोगुनी हो जाए, तो नया अभिकेंद्रीय त्वरण ज्ञात कीजिए।
+Uniform circular motion has nonzero acceleration despite constant speed.	एकसमान वृत्तीय गति में नियत चाल के बावजूद त्वरण अशून्य होता है।
+A particle moves uniformly on a circle of radius @ m at speed @ m/s.	एक कण @ m त्रिज्या के वृत्त पर @ m/s की चाल से एकसमान गति करता है।
+Find distance along a quarter turn.	एक चौथाई चक्कर में तय दूरी ज्ञात कीजिए।
+Find magnitude of displacement after a quarter turn.	एक चौथाई चक्कर के बाद विस्थापन का परिमाण ज्ञात कीजिए।
+Find displacement magnitude after a half turn.	आधे चक्कर के बाद विस्थापन का परिमाण ज्ञात कीजिए।
+Find time for one quarter turn.	एक चौथाई चक्कर का समय ज्ञात कीजिए।
+Arc distance and straight chord displacement are different.	चाप की दूरी और सीधी जीवा का विस्थापन अलग होते हैं।
+A @ kg cart on a smooth horizontal surface experiences @ N east and @ N west.	चिकनी क्षैतिज सतह पर @ kg की एक गाड़ी पर पूर्व की ओर @ N तथा पश्चिम की ओर @ N बल लगते हैं।
+Find net force.	परिणामी बल ज्ञात कीजिए।
+Find signed acceleration.	चिह्न सहित त्वरण ज्ञात कीजिए।
+Find momentum change after @ s of these forces.	इन बलों के @ s तक लगने के बाद संवेग में परिवर्तन ज्ञात कीजिए।
+Use the net force, not a single applied force.	किसी एक आरोपित बल के बजाय परिणामी बल का उपयोग करें।
+A @ kg body has velocity @ m/s and a constant forward force @ N acts for @ s.	@ kg के पिंड का वेग @ m/s है और आगे की ओर @ N का नियत बल @ s तक लगता है।
+Find impulse.	आवेग ज्ञात कीजिए।
+Find speed at the end.	अंत में चाल ज्ञात कीजिए।
+Find final momentum.	अंतिम संवेग ज्ञात कीजिए।
+Impulse equals the vector change in momentum.	आवेग संवेग में सदिश परिवर्तन के बराबर है।
+A ball of mass @ kg approaches a wall at @ m/s and rebounds at @ m/s.	@ kg द्रव्यमान की एक गेंद @ m/s की चाल से दीवार की ओर आती है और @ m/s की चाल से वापस उछलती है।
+Contact lasts @ s.	संपर्क @ s तक रहता है।
+Toward the wall is positive.	दीवार की ओर की दिशा धनात्मक है।
+Find signed impulse on the ball.	गेंद पर चिह्न सहित आवेग ज्ञात कीजिए।
+Find average force magnitude on the ball.	गेंद पर औसत बल का परिमाण ज्ञात कीजिए।
+Find the ball’s initial momentum magnitude.	गेंद के प्रारंभिक संवेग का परिमाण ज्ञात कीजिए।
+A rebound reverses momentum; do not subtract the speed magnitudes.	वापस उछलने पर संवेग की दिशा उलटती है; चालों के परिमाणों को घटाएँ नहीं।
+Two bodies of masses @ kg and @ kg are initially at rest together on a smooth surface.	@ kg और @ kg द्रव्यमान के दो पिंड प्रारंभ में चिकनी सतह पर साथ-साथ विराम में हैं।
+They push apart; the second moves right at @ m/s.	वे एक-दूसरे को धकेलकर अलग होते हैं; दूसरा @ m/s से दाईं ओर चलता है।
+Find signed velocity of the first body (right positive).	पहले पिंड का चिह्न सहित वेग (दाईं दिशा धनात्मक) ज्ञात कीजिए।
+Find total kinetic energy after separation.	अलग होने के बाद कुल गतिज ऊर्जा ज्ञात कीजिए।
+Find the magnitude ratio of their momenta first/second.	पहले और दूसरे के संवेगों के परिमाण का अनुपात ज्ञात कीजिए।
+Total momentum can be zero even when both bodies possess kinetic energy.	दोनों पिंडों में गतिज ऊर्जा होने पर भी कुल संवेग शून्य हो सकता है।
+At a point, a force @ N acts east and another @ N acts north.	एक बिंदु पर @ N का बल पूर्व की ओर और @ N का दूसरा बल उत्तर की ओर लगता है।
+A third force maintains equilibrium.	एक तीसरा बल संतुलन बनाए रखता है।
+Find magnitude of the third force.	तीसरे बल का परिमाण ज्ञात कीजिए।
+Find its x-component (east positive).	इसका x-घटक (पूर्व धनात्मक) ज्ञात कीजिए।
+Find its y-component (north positive).	इसका y-घटक (उत्तर धनात्मक) ज्ञात कीजिए।
+The equilibrant is opposite to the vector resultant.	संतुलक बल परिणामी सदिश के विपरीत दिशा में होता है।
+A person of mass @ kg stands on a scale in a lift accelerating upward at @ m/s².	@ kg द्रव्यमान का एक व्यक्ति ऊपर की ओर @ m/s² से त्वरित होती लिफ्ट में एक तुला पर खड़ा है।
+Find scale force.	तुला द्वारा लगाए गए बल को ज्ञात कीजिए।
+Find reading expressed as mass (scale calibrated at g=@).	द्रव्यमान के रूप में व्यक्त पाठ्यांक ज्ञात कीजिए (तुला g=@ पर अंशांकित है)।
+Find excess of scale force over weight.	भार की तुलना में तुला के बल की अधिकता ज्ञात कीजिए।
+An upward acceleration increases apparent weight regardless of direction of motion.	गति की दिशा चाहे कोई भी हो, ऊपर की ओर त्वरण आभासी भार को बढ़ाता है।
+A person of mass @ kg stands in a lift accelerating downward at @ m/s²; g=@ m/s².	@ kg द्रव्यमान का एक व्यक्ति नीचे की ओर @ m/s² से त्वरित होती लिफ्ट में खड़ा है; g=@ m/s²।
+Find normal reaction.	अभिलंब प्रतिक्रिया बल ज्ञात कीजिए।
+Find fractional decrease from true weight.	वास्तविक भार की तुलना में भिन्नात्मक कमी ज्ञात कीजिए।
+Find scale reading in kg if calibrated at g=@.	यदि तुला g=@ पर अंशांकित है, तो kg में उसका पाठ्यांक ज्ञात कीजिए।
+Apparent weight depends on acceleration, not velocity.	आभासी भार त्वरण पर निर्भर करता है, वेग पर नहीं।
+A @ kg block lies on a smooth incline with sinθ = @/@ and cosθ = @/@.	@ kg का एक गुटका चिकने आनत तल पर रखा है, जहाँ sinθ = @/@ और cosθ = @/@ हैं।
+Released from rest; g=@ m/s².	इसे विराम से छोड़ा जाता है; g=@ m/s²।
+Find acceleration down the plane.	तल के नीचे की ओर त्वरण ज्ञात कीजिए।
+Find speed after @ s.	@ s के बाद चाल ज्ञात कीजिए।
+Find distance along plane after @ s.	@ s में तल के अनुदिश तय दूरी ज्ञात कीजिए।
+Normal force balances only the perpendicular component of weight.	अभिलंब बल केवल भार के लंबवत घटक को संतुलित करता है।
+A @ kg block rests on a horizontal surface with μ_s=@.	@ kg का एक गुटका μ_s=@ वाली क्षैतिज सतह पर विराम में है।
+A horizontal force of @ N is applied.	@ N का क्षैतिज बल लगाया जाता है।
+Assume g=@ m/s² and that this force does not exceed limiting friction.	मान लीजिए g=@ m/s² है और यह बल सीमांत घर्षण से अधिक नहीं है।
+Find limiting static friction.	सीमांत स्थैतिक घर्षण ज्ञात कीजिए।
+Find actual static friction magnitude.	वास्तविक स्थैतिक घर्षण का परिमाण ज्ञात कीजिए।
+Find net horizontal force on the stationary block.	स्थिर गुटके पर परिणामी क्षैतिज बल ज्ञात कीजिए।
+Static friction adjusts up to a maximum; it is not always μ_s N.	स्थैतिक घर्षण अधिकतम मान तक आवश्यकतानुसार बदलता है; यह सदैव μ_s N नहीं होता।
+A @ kg block slides right on a level rough surface. μ_k=@.	@ kg का एक गुटका समतल खुरदरी सतह पर दाईं ओर फिसलता है। μ_k=@।
+A @ kg block slides right on a level rough surface.	@ kg का एक गुटका समतल खुरदरी सतह पर दाईं ओर फिसलता है।
+Its initial speed is @ m/s.	इसकी प्रारंभिक चाल @ m/s है।
+No horizontal applied force; g=@ m/s².	कोई बाहरी क्षैतिज बल नहीं लगाया जाता; g=@ m/s²।
+Find friction magnitude.	घर्षण बल का परिमाण ज्ञात कीजिए।
+For level sliding under friction alone, deceleration is μ_k g and is independent of mass.	समतल सतह पर केवल घर्षण के कारण फिसलती वस्तु का मंदन μ_k g है और द्रव्यमान पर निर्भर नहीं करता।
+A @ kg block is sliding right on a level surface with μ_k=@.	@ kg का एक गुटका μ_k=@ वाली समतल सतह पर दाईं ओर फिसल रहा है।
+A rightward force of @ N acts. g=@ m/s².	दाईं ओर @ N का बल लगता है। g=@ m/s²।
+Find kinetic friction force magnitude.	गतिज घर्षण बल का परिमाण ज्ञात कीजिए।
+Find acceleration.	त्वरण ज्ञात कीजिए।
+Find the normal force first, then the friction force and net acceleration.	पहले अभिलंब बल, फिर घर्षण बल और परिणामी त्वरण ज्ञात करें।
+A @ kg block is already sliding downhill.	@ kg का एक गुटका पहले से ही ढलान पर नीचे की ओर फिसल रहा है।
+The incline has sinθ=@/@, cosθ=@/@, μ_k=@.	आनत तल के लिए sinθ=@/@, cosθ=@/@, μ_k=@ हैं।
+Find kinetic friction magnitude.	गतिज घर्षण का परिमाण ज्ञात कीजिए।
+Find downhill acceleration.	ढलान के नीचे की ओर त्वरण ज्ञात कीजिए।
+Find net work on the block over @ m downhill.	ढलान के नीचे की ओर @ m की गति में गुटके पर किया गया कुल कार्य ज्ञात कीजिए।
+While sliding down, friction acts up the incline.	नीचे की ओर फिसलते समय घर्षण आनत तल पर ऊपर की ओर लगता है।
+Two blocks of masses @ kg (left) and @ kg (right) are connected by a light taut horizontal string on a frictionless table.	@ kg (बाएँ) और @ kg (दाएँ) द्रव्यमान के दो गुटके घर्षणरहित मेज पर एक हल्की तनी हुई क्षैतिज डोरी से जुड़े हैं।
+A force @ N pulls the right block rightward.	@ N का बल दाएँ गुटके को दाईं ओर खींचता है।
+Find system acceleration.	निकाय का त्वरण ज्ञात कीजिए।
+Find tension.	तनाव बल ज्ञात कीजिए।
+Find net force on the right block.	दाएँ गुटके पर परिणामी बल ज्ञात कीजिए।
+For tension, isolate one block; for system acceleration, combine both.	तनाव बल के लिए एक गुटके को अलग लें; निकाय के त्वरण के लिए दोनों को साथ लें।
+Two masses @ kg and @ kg hang over a light frictionless pulley with an inextensible light string. g=@ m/s².	@ kg और @ kg के दो द्रव्यमान एक हल्की घर्षणरहित घिरनी पर अवितान्य हल्की डोरी से लटके हैं। g=@ m/s²।
+Find acceleration magnitude.	त्वरण का परिमाण ज्ञात कीजिए।
+Find string tension.	डोरी का तनाव बल ज्ञात कीजिए।
+Find net force magnitude on the heavier mass.	भारी द्रव्यमान पर परिणामी बल का परिमाण ज्ञात कीजिए।
+The same tension acts on both sides only for an ideal massless pulley/string.	दोनों ओर समान तनाव केवल आदर्श द्रव्यमानरहित घिरनी और डोरी में होता है।
+A @ kg block on a smooth table connects over an ideal pulley to a hanging @ kg mass. g=@ m/s².	चिकनी मेज पर रखा @ kg का गुटका एक आदर्श घिरनी के ऊपर से लटकते @ kg के द्रव्यमान से जुड़ा है। g=@ m/s²।
+Find net downward force on hanging mass.	लटके द्रव्यमान पर नीचे की ओर परिणामी बल ज्ञात कीजिए।
+Only the hanging weight drives the ideal combined system.	आदर्श संयुक्त निकाय को केवल लटके द्रव्यमान का भार गति देता है।
+A vehicle of mass @ kg turns on a level circular road of radius @ m with coefficient of static friction @.	@ kg द्रव्यमान का एक वाहन @ m त्रिज्या की समतल वृत्तीय सड़क पर मुड़ता है, जहाँ स्थैतिक घर्षण गुणांक @ है।
+Find maximum safe speed without skidding.	बिना फिसले अधिकतम सुरक्षित चाल ज्ञात कीजिए।
+Find maximum centripetal force.	अधिकतम अभिकेंद्रीय बल ज्ञात कीजिए।
+Find centripetal acceleration at the limiting speed.	सीमांत चाल पर अभिकेंद्रीय त्वरण ज्ञात कीजिए।
+The limiting speed on a level road is independent of vehicle mass.	समतल सड़क पर सीमांत चाल वाहन के द्रव्यमान पर निर्भर नहीं करती।
+A banked road of radius @ m has tanθ=@.	@ m त्रिज्या वाली झुकी हुई सड़क के लिए tanθ=@ है।
+A @ kg vehicle negotiates it without relying on friction. g=@ m/s².	@ kg का एक वाहन घर्षण पर निर्भर किए बिना इसे पार करता है। g=@ m/s²।
+Find design speed.	अभिकल्पित चाल ज्ञात कीजिए।
+Find required centripetal acceleration.	आवश्यक अभिकेंद्रीय त्वरण ज्ञात कीजिए।
+Find horizontal component of normal reaction.	अभिलंब प्रतिक्रिया का क्षैतिज घटक ज्ञात कीजिए।
+On a frictionless bank, N cosθ=mg and N sinθ supplies centripetal acceleration.	घर्षणरहित झुकी सड़क पर N cosθ=mg होता है और N sinθ अभिकेंद्रीय त्वरण प्रदान करता है।
+A body of mass @ kg moves at speed @ m/s on a horizontal circular track of radius @ m.	@ kg द्रव्यमान का एक पिंड @ m/s की चाल से @ m त्रिज्या के क्षैतिज वृत्तीय पथ पर चलता है।
+Find inward resultant force magnitude.	अंदर की ओर परिणामी बल का परिमाण ज्ञात कीजिए।
+Find momentum magnitude.	संवेग का परिमाण ज्ञात कीजिए।
+If radius doubles at unchanged speed, find required inward force.	यदि चाल अपरिवर्तित रहे और त्रिज्या दोगुनी हो जाए, तो आवश्यक अंदर की ओर बल ज्ञात कीजिए।
+Centripetal force is the inward resultant of actual forces, not an extra force.	अभिकेंद्रीय बल वास्तविक बलों का अंदर की ओर परिणामी बल है, कोई अतिरिक्त बल नहीं।
+A steady stream of material flows at mass rate @ kg/s with velocity @ m/s toward a fixed plate.	पदार्थ की एक स्थिर धारा @ kg/s की द्रव्यमान दर और @ m/s के वेग से एक स्थिर प्लेट की ओर बहती है।
+It is brought to rest in the direction of motion.	गति की दिशा में इसे विराम में लाया जाता है।
+Consider @ s.	@ s के अंतराल पर विचार कीजिए।
+Find mean force magnitude on the plate.	प्लेट पर माध्य बल का परिमाण ज्ञात कीजिए।
+Find total incident mass in the interval.	इस अंतराल में प्लेट पर आपतित कुल द्रव्यमान ज्ञात कीजिए।
+Find total impulse magnitude delivered to the plate.	प्लेट को दिए गए कुल आवेग का परिमाण ज्ञात कीजिए।
+For a steady stream, use momentum delivered per unit time.	स्थिर धारा के लिए प्रति इकाई समय दिए गए संवेग का उपयोग करें।
+A constant force of @ N acts on a body through a horizontal displacement @ m.	@ N का एक नियत बल किसी पिंड पर @ m के क्षैतिज विस्थापन के दौरान लगता है।
+The force makes an acute angle with cosθ=@.	बल एक न्यून कोण बनाता है जिसके लिए cosθ=@ है।
+Find work done by the force.	बल द्वारा किया गया कार्य ज्ञात कीजिए।
+Find the component of the force along displacement.	विस्थापन की दिशा में बल का घटक ज्ञात कीजिए।
+Find work if the direction of displacement is reversed.	यदि विस्थापन की दिशा उलट दी जाए, तो कार्य ज्ञात कीजिए।
+Only the force component along displacement contributes to work.	केवल विस्थापन के अनुदिश बल का घटक कार्य में योगदान देता है।
+A body of mass @ kg has linear momentum @ kg m/s.	@ kg द्रव्यमान के एक पिंड का रैखिक संवेग @ kg m/s है।
+Find kinetic energy.	गतिज ऊर्जा ज्ञात कीजिए।
+Find kinetic energy if momentum doubles at unchanged mass.	यदि द्रव्यमान अपरिवर्तित रखते हुए संवेग दोगुना हो, तो गतिज ऊर्जा ज्ञात कीजिए।
+Use K=p²/(@m) when momentum is given.	जब संवेग दिया हो, तो K=p²/(@m) का उपयोग करें।
+A @ kg body moves at @ m/s.	@ kg का एक पिंड @ m/s की चाल से चलता है।
+Net work of @ J is then done on it.	फिर उस पर @ J का कुल कार्य किया जाता है।
+Find final kinetic energy.	अंतिम गतिज ऊर्जा ज्ञात कीजिए।
+Find initial kinetic energy.	प्रारंभिक गतिज ऊर्जा ज्ञात कीजिए।
+Net work changes kinetic energy, not speed directly.	कुल कार्य गतिज ऊर्जा को बदलता है, सीधे चाल को नहीं।
+A @ kg body moving at @ m/s is stopped by a constant opposing force over @ m.	@ kg का एक पिंड @ m/s की चाल से चलता है और @ m में एक नियत विरोधी बल द्वारा रोका जाता है।
+Find the magnitude of the stopping force.	रोकने वाले बल का परिमाण ज्ञात कीजिए।
+Find the signed work done by the stopping force.	रोकने वाले बल द्वारा किया गया चिह्न सहित कार्य ज्ञात कीजिए।
+Find the deceleration magnitude.	मंदन का परिमाण ज्ञात कीजिए।
+The work of a braking force is negative.	ब्रेक लगाने वाले बल का कार्य ऋणात्मक होता है।
+A @ kg object is lifted from a height @ m to @ m.	@ kg की एक वस्तु को @ m की ऊँचाई से @ m तक उठाया जाता है।
+Find the increase in gravitational potential energy.	गुरुत्वीय स्थितिज ऊर्जा में वृद्धि ज्ञात कीजिए।
+Find work done by gravity during the lift.	उठाते समय गुरुत्व बल द्वारा किया गया कार्य ज्ञात कीजिए।
+Find final potential energy taking the ground as zero.	भूमि को शून्य मानते हुए अंतिम स्थितिज ऊर्जा ज्ञात कीजिए।
+Only height change enters ΔU; the zero reference cancels.	ΔU में केवल ऊँचाई में परिवर्तन आता है; शून्य संदर्भ का प्रभाव समाप्त हो जाता है।
+A body of mass @ kg moves downward at @ m/s at height @ m.	@ kg द्रव्यमान का एक पिंड @ m/s की चाल से नीचे की ओर चल रहा है और @ m की ऊँचाई पर है।
+It falls without drag to the ground. g=@ m/s².	यह वायु प्रतिरोध के बिना भूमि तक गिरता है। g=@ m/s²।
+Find its ground-level speed.	भूमि स्तर पर इसकी चाल ज्ञात कीजिए।
+Find kinetic energy at the ground.	भूमि पर गतिज ऊर्जा ज्ञात कीजिए।
+Find mechanical energy initially with ground reference.	भूमि को संदर्भ मानकर प्रारंभिक यांत्रिक ऊर्जा ज्ञात कीजिए।
+When only gravity does work, K+U is constant.	जब केवल गुरुत्व बल कार्य करता है, तब K+U नियत रहता है।
+A @ kg body descends from rest through vertical height @ m while friction dissipates @ J.	@ kg का एक पिंड विराम से @ m की ऊर्ध्वाधर ऊँचाई नीचे उतरता है और घर्षण @ J ऊर्जा का क्षय करता है।
+Find the fraction of initial potential energy dissipated.	प्रारंभिक स्थितिज ऊर्जा का क्षय हुआ भिन्नात्मक भाग ज्ञात कीजिए।
+Subtract dissipated energy from the mechanical energy available.	उपलब्ध यांत्रिक ऊर्जा में से क्षय हुई ऊर्जा घटाएँ।
+An ideal spring has constant @ N/m and is stretched from natural length by @ m.	एक आदर्श स्प्रिंग का नियतांक @ N/m है और इसे प्राकृतिक लंबाई से @ m खींचा जाता है।
+Find the restoring force magnitude.	प्रत्यास्थ पुनर्स्थापन बल का परिमाण ज्ञात कीजिए।
+Find stored energy.	संचित ऊर्जा ज्ञात कीजिए।
+Find stored energy at twice this extension.	इस प्रसार के दोगुने पर संचित ऊर्जा ज्ञात कीजिए।
+Spring energy depends on the square of displacement.	स्प्रिंग की ऊर्जा विस्थापन के वर्ग पर निर्भर करती है।
+A spring of constant @ N/m is compressed by @ m.	@ N/m नियतांक के एक स्प्रिंग को @ m संपीडित किया जाता है।
+It launches a @ kg block on a smooth track and returns to its natural length.	यह चिकने पथ पर @ kg के गुटके को प्रक्षेपित करता है और अपनी प्राकृतिक लंबाई में लौट आता है।
+Find the spring energy before release.	छोड़ने से पहले स्प्रिंग की ऊर्जा ज्ञात कीजिए।
+Find launch speed.	प्रक्षेपण चाल ज्ञात कीजिए।
+Find the maximum spring force magnitude.	स्प्रिंग के अधिकतम बल का परिमाण ज्ञात कीजिए।
+Equate spring energy with kinetic energy at natural length when losses are absent.	ऊर्जा क्षय न होने पर प्राकृतिक लंबाई पर स्प्रिंग की प्रारंभिक ऊर्जा को गतिज ऊर्जा के बराबर रखें।
+A machine performs @ J of useful work in @ s while consuming input energy @ J.	एक मशीन @ J का उपयोगी कार्य @ s में करती है और @ J निवेश ऊर्जा की खपत करती है।
+Find mean useful output power.	माध्य उपयोगी निर्गत शक्ति ज्ञात कीजिए।
+Find input power.	निवेश शक्ति ज्ञात कीजिए।
+Find efficiency as a percentage.	दक्षता प्रतिशत में ज्ञात कीजिए।
+Efficiency compares output energy or power with input over the same interval.	दक्षता समान अंतराल में निर्गत ऊर्जा या शक्ति की तुलना निवेश से करती है।
+A force of magnitude @ N acts on a particle moving at @ m/s.	@ N परिमाण का बल @ m/s की चाल से चलते एक कण पर लगता है।
+Angle between force and velocity has cosθ=@.	बल और वेग के बीच के कोण के लिए cosθ=@ है।
+Find instantaneous power.	तात्क्षणिक शक्ति ज्ञात कीजिए।
+Find force component along velocity.	वेग की दिशा में बल का घटक ज्ञात कीजिए।
+Find power if the same force is perpendicular to velocity.	यदि वही बल वेग के लंबवत हो, तो शक्ति ज्ञात कीजिए।
+Instantaneous power is a dot product, not always force times speed.	तात्क्षणिक शक्ति एक अदिश गुणनफल है, हमेशा बल और चाल का साधारण गुणनफल नहीं।
+A @ kg bob moves on a vertical circle of radius @ m with a light string.	@ kg का एक गोलक हल्की डोरी से बँधा हुआ @ m त्रिज्या के ऊर्ध्वाधर वृत्त में चलता है।
+It just maintains a taut string at the top.	शीर्ष पर इसकी डोरी ठीक तनी रहती है।
+Find the speed at the top.	शीर्ष पर चाल ज्ञात कीजिए।
+Find the speed at the bottom.	सबसे नीचे चाल ज्ञात कीजिए।
+Find the tension at the bottom.	सबसे नीचे तनाव बल ज्ञात कीजिए।
+For a light string at the limiting full loop, bottom speed is √(@gR).	हल्की डोरी से बने सीमांत पूर्ण चक्कर में सबसे नीचे चाल √(@gR) है।
+A @ kg body moving at @ m/s hits a stationary @ kg body on a smooth track.	@ kg का एक पिंड @ m/s की चाल से चलते हुए चिकने पथ पर स्थिर @ kg के पिंड से टकराता है।
+They stick together.	दोनों आपस में चिपक जाते हैं।
+Find common speed.	संयुक्त पिंड की चाल ज्ञात कीजिए।
+Find kinetic energy after collision.	संघट्ट के बाद गतिज ऊर्जा ज्ञात कीजिए।
+Find kinetic energy lost.	क्षय हुई गतिज ऊर्जा ज्ञात कीजिए।
+Momentum is conserved, but kinetic energy decreases in a sticking collision.	चिपकने वाले संघट्ट में संवेग संरक्षित रहता है, लेकिन गतिज ऊर्जा घटती है।
+A @ kg particle moving at @ m/s along +x collides elastically head-on with a stationary @ kg particle.	@ kg का एक कण @ m/s की चाल से +x दिशा में चलते हुए स्थिर @ kg के कण से आमने-सामने प्रत्यास्थ संघट्ट करता है।
+Find signed final velocity of first particle.	पहले कण का चिह्न सहित अंतिम वेग ज्ञात कीजिए।
+Find signed final velocity of second particle.	दूसरे कण का चिह्न सहित अंतिम वेग ज्ञात कीजिए।
+Find total kinetic energy after collision.	संघट्ट के बाद कुल गतिज ऊर्जा ज्ञात कीजिए।
+In elastic collisions, both total momentum and total kinetic energy are conserved.	प्रत्यास्थ संघट्ट में कुल संवेग और कुल गतिज ऊर्जा दोनों संरक्षित रहते हैं।
+Two bodies of masses @ and @ kg move east at @ m/s and north at @ m/s respectively.	@ और @ kg द्रव्यमान के दो पिंड क्रमशः पूर्व की ओर @ m/s और उत्तर की ओर @ m/s से चलते हैं।
+They collide and stick on a smooth horizontal plane.	वे एक चिकने क्षैतिज तल पर टकराते हैं और चिपक जाते हैं।
+Find speed of merged object.	संयुक्त वस्तु की चाल ज्ञात कीजिए।
+Find final x-component of velocity.	वेग का अंतिम x-घटक ज्ञात कीजिए।
+Find final y-component of velocity.	वेग का अंतिम y-घटक ज्ञात कीजिए।
+Conserve momentum independently along x and y.	x और y दिशाओं में स्वतंत्र रूप से संवेग संरक्षण लागू करें।
+A mass @ kg is fixed at x=@ and a mass @ kg at x=@ m.	@ kg का द्रव्यमान x=@ पर और @ kg का द्रव्यमान x=@ m पर स्थिर है।
+Find x-coordinate of the centre of mass.	द्रव्यमान केंद्र का x-निर्देशांक ज्ञात कीजिए।
+Find its distance from the second mass.	दूसरे द्रव्यमान से इसकी दूरी ज्ञात कीजिए।
+Find ratio of centre-of-mass distances from first and second masses.	पहले तथा दूसरे द्रव्यमानों से द्रव्यमान केंद्र की दूरियों का अनुपात ज्ञात कीजिए।
+The centre of mass lies closer to the heavier of two masses.	द्रव्यमान केंद्र दोनों में से भारी द्रव्यमान के अधिक निकट स्थित होता है।
+Particles of masses @ kg and @ kg are at x=@ m and x=@ m, respectively.	@ kg और @ kg द्रव्यमान के कण क्रमशः x=@ m और x=@ m पर हैं।
+Find signed x-coordinate of centre of mass.	द्रव्यमान केंद्र का चिह्न सहित x-निर्देशांक ज्ञात कीजिए।
+Find separation of particles.	कणों के बीच की दूरी ज्ञात कीजिए।
+Find first particle’s distance from centre of mass.	द्रव्यमान केंद्र से पहले कण की दूरी ज्ञात कीजिए।
+Retain negative coordinates in the mass-weighted average.	द्रव्यमान-भारित माध्य में ऋणात्मक निर्देशांकों को बनाए रखें।
+Masses @ kg, @ kg and @ kg are at (@,@), (@,@) and (@,@) m, respectively.	@ kg, @ kg और @ kg के द्रव्यमान क्रमशः (@,@), (@,@) और (@,@) m पर हैं।
+Find y-coordinate of the centre of mass.	द्रव्यमान केंद्र का y-निर्देशांक ज्ञात कीजिए।
+Find its distance from the origin.	मूल बिंदु से इसकी दूरी ज्ञात कीजिए।
+Compute each centre-of-mass coordinate separately.	द्रव्यमान केंद्र के प्रत्येक निर्देशांक की अलग-अलग गणना करें।
+Uniform rods of masses @ and @ kg have lengths @ and @ m.	@ और @ kg द्रव्यमान की एकसमान छड़ों की लंबाइयाँ क्रमशः @ और @ m हैं।
+They lie on the x-axis, joined end-to-end, first rod from x=@ to @ m.	वे x-अक्ष पर सिरों से जुड़ी हुई हैं, पहली छड़ x=@ से @ m तक है।
+Find centre of mass of the first rod.	पहली छड़ का द्रव्यमान केंद्र ज्ञात कीजिए।
+Find centre of mass of second rod.	दूसरी छड़ का द्रव्यमान केंद्र ज्ञात कीजिए।
+Find centre of mass of the assembly.	संयुक्त निकाय का द्रव्यमान केंद्र ज्ञात कीजिए।
+Replace each uniform rod by a mass at its own midpoint for COM calculations.	द्रव्यमान केंद्र की गणना के लिए प्रत्येक एकसमान छड़ के द्रव्यमान को उसके मध्य बिंदु पर केंद्रित मानें।
+Two particles of masses @ and @ kg move along x with velocities @ and @ m/s.	@ और @ kg द्रव्यमान के दो कण x-अक्ष के अनुदिश क्रमशः @ और @ m/s के वेग से चलते हैं।
+Find total signed momentum.	चिह्न सहित कुल संवेग ज्ञात कीजिए।
+Find signed centre-of-mass velocity.	द्रव्यमान केंद्र का चिह्न सहित वेग ज्ञात कीजिए।
+Find kinetic energy associated only with centre-of-mass translation.	केवल द्रव्यमान केंद्र के स्थानांतरण से संबंधित गतिज ऊर्जा ज्ञात कीजिए।
+The system’s total momentum is M times its COM velocity.	निकाय का कुल संवेग उसके द्रव्यमान केंद्र के वेग का M गुना है।
+Two particles of masses @ and @ kg interact internally.	@ और @ kg द्रव्यमान के दो कण आपस में आंतरिक बल लगाते हैं।
+External forces @ N and @ N act along x on the system.	निकाय पर x-अक्ष के अनुदिश @ N और @ N के बाहरी बल लगते हैं।
+Find signed net external force.	चिह्न सहित परिणामी बाहरी बल ज्ञात कीजिए।
+Find signed centre-of-mass acceleration.	द्रव्यमान केंद्र का चिह्न सहित त्वरण ज्ञात कीजिए।
+Find change in total momentum in @ s.	@ s में कुल संवेग में परिवर्तन ज्ञात कीजिए।
+Internal forces cancel in the equation for total momentum.	कुल संवेग के समीकरण में आंतरिक बल एक-दूसरे को निरस्त कर देते हैं।
+A point at radius @ m rotates through @ radians in @ s at constant angular speed.	@ m त्रिज्या पर स्थित एक बिंदु नियत कोणीय चाल से @ रेडियन कोण @ s में घूमता है।
+Find arc length.	चाप की लंबाई ज्ञात कीजिए।
+Find linear speed.	रैखिक चाल ज्ञात कीजिए।
+The relation s=rθ assumes θ is in radians.	संबंध s=rθ में θ को रेडियन में माना जाता है।
+A wheel starts from rest with angular acceleration @ rad/s² for @ s.	एक पहिया विराम से @ rad/s² के कोणीय त्वरण से @ s तक घूमता है।
+A point on it is @ m from the axis.	उस पर एक बिंदु अक्ष से @ m दूर है।
+Find final angular velocity.	अंतिम कोणीय वेग ज्ञात कीजिए।
+Find angular displacement.	कोणीय विस्थापन ज्ञात कीजिए।
+Find final tangential speed at the point.	बिंदु पर अंतिम स्पर्शरेखीय चाल ज्ञात कीजिए।
+Find its tangential acceleration.	इसका स्पर्शरेखीय त्वरण ज्ञात कीजिए।
+Angular and linear kinematics are related by a factor of radius.	कोणीय और रैखिक गतिकी त्रिज्या के गुणक द्वारा संबंधित हैं।
+A rotor begins at @ rad/s and accelerates uniformly at @ rad/s² for @ s.	एक घूर्णक @ rad/s से शुरू होता है और @ rad/s² के एकसमान कोणीय त्वरण से @ s तक घूमता है।
+Find final angular speed.	अंतिम कोणीय चाल ज्ञात कीजिए।
+Find number of turns in this interval.	इस अंतराल में चक्करों की संख्या ज्ञात कीजिए।
+Use @π radians per complete revolution.	प्रत्येक पूरे चक्कर के लिए @π रेडियन का उपयोग करें।
+A force of @ N acts perpendicular to a rigid lever at distance @ m from its pivot.	@ N का बल किसी दृढ़ उत्तोलक पर उसकी धुरी से @ m की दूरी पर लंबवत लगता है।
+Find torque magnitude.	बल आघूर्ण का परिमाण ज्ञात कीजिए।
+Find perpendicular force needed for the same torque at double this lever arm.	इस बल भुजा के दोगुने पर समान बल आघूर्ण के लिए आवश्यक लंबवत बल ज्ञात कीजिए।
+Find torque if lever arm is tripled and force unchanged.	यदि बल भुजा तीन गुनी कर दी जाए और बल अपरिवर्तित रहे, तो बल आघूर्ण ज्ञात कीजिए।
+Torque is force times the perpendicular moment arm.	बल आघूर्ण बल और लंबवत बल भुजा का गुणनफल है।
+A force of magnitude @ N is applied @ m from an axis.	@ N परिमाण का बल एक अक्ष से @ m की दूरी पर लगाया जाता है।
+The acute angle between radius and force has sinθ=@.	त्रिज्या और बल के बीच के न्यून कोण के लिए sinθ=@ है।
+Find tangential force component.	बल का स्पर्शरेखीय घटक ज्ञात कीजिए।
+Find radial force component magnitude.	बल के त्रिज्यीय घटक का परिमाण ज्ञात कीजिए।
+The radial component produces zero torque about the centre.	त्रिज्यीय घटक केंद्र के सापेक्ष शून्य बल आघूर्ण उत्पन्न करता है।
+A force F=(@,@,@) N acts at position r=(@,@,@) m.	एक बल F=(@,@,@) N स्थिति r=(@,@,@) m पर लगता है।
+Find signed z-component of torque.	बल आघूर्ण का चिह्न सहित z-घटक ज्ञात कीजिए।
+Find torque z-component if the force is reversed.	यदि बल की दिशा उलट दी जाए, तो बल आघूर्ण का z-घटक ज्ञात कीजिए।
+A signed torque is a cross product, not a dot product.	चिह्न सहित बल आघूर्ण सदिश गुणनफल है, अदिश गुणनफल नहीं।
+A particle of mass @ kg travels tangentially at speed @ m/s at radius @ m from a fixed axis.	@ kg द्रव्यमान का कण @ m/s की चाल से स्थिर अक्ष से @ m की त्रिज्या पर स्पर्शरेखीय दिशा में चलता है।
+Find angular momentum magnitude about the axis.	अक्ष के सापेक्ष कोणीय संवेग का परिमाण ज्ञात कीजिए।
+Find moment of inertia about the axis.	अक्ष के सापेक्ष जड़त्व आघूर्ण ज्ञात कीजिए।
+For tangential motion, L=mvr=Iω.	स्पर्शरेखीय गति के लिए L=mvr=Iω है।
+A rotating system has initial moment of inertia @ kg m² and angular velocity @ rad/s.	घूमते निकाय का प्रारंभिक जड़त्व आघूर्ण @ kg m² और कोणीय वेग @ rad/s है।
+With zero external torque, its inertia is reduced to @ kg m².	शून्य बाहरी बल आघूर्ण पर इसका जड़त्व आघूर्ण घटाकर @ kg m² कर दिया जाता है।
+Find conserved angular momentum.	संरक्षित कोणीय संवेग ज्ञात कीजिए।
+Find ratio of final to initial rotational kinetic energy.	अंतिम और प्रारंभिक घूर्णी गतिज ऊर्जा का अनुपात ज्ञात कीजिए।
+At constant angular momentum, decreasing I increases ω and rotational energy.	नियत कोणीय संवेग पर I घटाने से ω और घूर्णी ऊर्जा बढ़ते हैं।
+A light beam balances horizontally on a pivot.	एक हल्की छड़ धुरी पर क्षैतिज संतुलन में है।
+A @ kg mass hangs @ m left of the pivot; an unknown mass hangs @ m right. g=@ m/s².	@ kg का द्रव्यमान धुरी से @ m बाईं ओर लटका है; अज्ञात द्रव्यमान @ m दाईं ओर लटका है। g=@ m/s²।
+Find the unknown mass.	अज्ञात द्रव्यमान ज्ञात कीजिए।
+Find clockwise torque magnitude due to the unknown mass.	अज्ञात द्रव्यमान के कारण दक्षिणावर्त बल आघूर्ण का परिमाण ज्ञात कीजिए।
+Find upward support force at the pivot.	धुरी पर ऊपर की ओर आधार बल ज्ञात कीजिए।
+Equilibrium requires both zero net torque and zero net force.	संतुलन के लिए परिणामी बल आघूर्ण और परिणामी बल दोनों शून्य होने चाहिए।
+A uniform horizontal rod of mass @ kg and length @ m rests on supports at both ends.	@ kg द्रव्यमान और @ m लंबाई की एकसमान क्षैतिज छड़ दोनों सिरों पर आधारों पर टिकी है।
+A @ kg load is placed @ m from the left end. g=@ m/s².	@ kg का भार बाएँ सिरे से @ m की दूरी पर रखा है। g=@ m/s²।
+Find right support reaction.	दाएँ आधार की प्रतिक्रिया ज्ञात कीजिए।
+Find left support reaction.	बाएँ आधार की प्रतिक्रिया ज्ञात कीजिए।
+Find total upward support force.	ऊपर की ओर कुल आधार बल ज्ञात कीजिए।
+Take moments about one support to eliminate its unknown reaction.	एक आधार के सापेक्ष बल आघूर्ण लें ताकि उसकी अज्ञात प्रतिक्रिया समीकरण से हट जाए।

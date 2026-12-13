@@ -1,0 +1,19 @@
+{
+  "status": "PASS",
+  "sourceRecords": 52439,
+  "productionQuestions": 52409,
+  "runtimeDemoCount": 30,
+  "unchangedQuestionPacks": 217,
+  "staticSets": 1985,
+  "englishPracticePages": 4194,
+  "hindiRecords": 50698,
+  "hindiStaticSets": 996,
+  "jsonParts": 15,
+  "largestJsonBytes": 14999846,
+  "sitemapUrls": 5203,
+  "localReferencesChecked": 315165,
+  "missingReferences": 0,
+  "maxFileBytes": 14999846,
+  "filesInspected": 10426,
+  "maxRelativePathLength": 135
+}

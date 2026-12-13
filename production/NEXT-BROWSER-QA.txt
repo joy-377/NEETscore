@@ -1,0 +1,57 @@
+PASS First language popup appears
+PASS Home two install entry points
+PASS Study picks four cards
+PASS Laptop five top navigation links
+PASS Home loads without bank
+PASS Globe toggles Hindi directly
+PASS Hindi UI language attribute
+PASS No developer language banner
+PASS Globe toggles English directly
+PASS Install fallback instructions
+PASS Install buttons hide after simulated installation event
+PASS Home 320px no horizontal overflow
+PASS Home 320px five visible nav items
+PASS Home 390px no horizontal overflow
+PASS Home 390px five visible nav items
+PASS Home 768px no horizontal overflow
+PASS Home 768px five visible nav items
+PASS Home 1024px no horizontal overflow
+PASS Home 1024px five visible nav items
+PASS Home 1440px no horizontal overflow
+PASS Home 1440px five visible nav items
+PASS Mobile drawer language control at bottom
+PASS Static English one question interactive
+PASS Static set all 15 questions retained
+PASS English static has real Hindi alternate link
+PASS Locale target exists
+PASS Hindi static actual translated question
+PASS Hindi four options
+PASS Hindi route sets locale on direct entry
+PASS Hindi answer reveal
+PASS Hindi static uses shared progress
+PASS Hindi route has English alternate
+PASS Hindi static five mobile nav links
+PASS Hindi static mobile no overflow
+PASS Daily Dose direct lightweight quiz
+PASS Daily five dates intact
+PASS Custom six visible subjects
+PASS Default 20 questions
+PASS Default All attempts
+PASS Attempt collapsed by default
+PASS Attempt expands four options
+PASS Custom count editable
+PASS Preset count changes
+PASS Exam marking expands
+PASS Custom mobile no horizontal overflow
+PASS Flashcard starts with focused selector
+PASS Flashcard subject-specific chapters
+PASS Flashcard chapter-specific topics
+PASS Filtered deck opens
+PASS Answer changes card style
+PASS Answer text replaces question
+PASS Next card starts unrevealed
+PASS Mock and mini have distinct style classes
+PASS Test subject icons match home icons
+PASS Article placeholder only
+PASS PYQ placeholder only
+PASS No browser page errors in completed embedded checks

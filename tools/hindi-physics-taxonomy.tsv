@@ -1,0 +1,228 @@
+Physics and Measurement	भौतिकी और मापन
+Units and Measurements	मात्रक और मापन
+SI and derived units	SI और व्युत्पन्न मात्रक
+Unit conversion	मात्रक रूपांतरण
+Length and time conversions	लंबाई और समय का रूपांतरण
+Mass and density	द्रव्यमान और घनत्व
+Mass-volume conversions	द्रव्यमान और आयतन का रूपांतरण
+Derived quantities	व्युत्पन्न राशियाँ
+Speed and acceleration conversions	चाल और त्वरण का रूपांतरण
+Power of ten	दस की घात
+Area and volume scales	क्षेत्रफल और आयतन के मात्रक
+Dimensional analysis	विमीय विश्लेषण
+Powers in a mechanical law	यांत्रिक नियम में घातें
+Dimensions of force and energy products	बल और ऊर्जा के गुणनफल की विमाएँ
+Dimensions of momentum and pressure products	संवेग और दाब के गुणनफल की विमाएँ
+Dimensions of power and density products	शक्ति और घनत्व के गुणनफल की विमाएँ
+Coefficient dimensions	गुणांकों की विमाएँ
+Polynomial in time	समय का बहुपद
+Scaling laws	माप परिवर्तन के नियम
+Scaling of an area-dependent quantity	क्षेत्रफल पर निर्भर राशि का परिवर्तन
+Changing base units	मूल मात्रक बदलना
+Numerical value under new units	नए मात्रकों में संख्यात्मक मान
+Measurement uncertainty	मापन की अनिश्चितता
+Absolute and relative uncertainty	निरपेक्ष और सापेक्ष अनिश्चितता
+Relative errors of measured quantities	मापी गई राशियों की सापेक्ष त्रुटियाँ
+Error propagation	त्रुटि संचरण
+Sums and differences with absolute errors	निरपेक्ष त्रुटियों सहित योग और अंतर
+Product and quotient fractional errors	गुणनफल और भागफल की भिन्नात्मक त्रुटियाँ
+Geometry	ज्यामिति
+Uncertainty in circular and spherical measurements	वृत्तीय और गोलीय मापों में अनिश्चितता
+Repeated readings	बार-बार लिए गए पाठ्यांक
+Mean and spread	माध्य और फैलाव
+Significant figures	सार्थक अंक
+Scientific notation and significant digits	वैज्ञानिक संकेतन और सार्थक अंक
+Rounding to instrument resolution	उपकरण की विभेदन क्षमता तक पूर्णांकन
+Decimal place limits in sums	योग में दशमलव स्थान की सीमा
+Experimental Skills	प्रायोगिक कौशल
+Experimental skills	प्रायोगिक कौशल
+Vernier calipers	वर्नियर कैलिपर
+Least count and positive zero error	अल्पतमांक और धनात्मक शून्य त्रुटि
+Negative zero error	ऋणात्मक शून्य त्रुटि
+Screw gauge	स्क्रू गेज
+Pitch and circular scale reading	पिच और वृत्तीय स्केल पाठ्यांक
+Negative zero and wire diameter	ऋणात्मक शून्य त्रुटि और तार का व्यास
+Metre scale	मीटर स्केल
+Mass by balance of moments	बल आघूर्णों के संतुलन से द्रव्यमान
+Simple pendulum	सरल लोलक
+Amplitude-squared decay data	आयाम के वर्ग में कमी के आँकड़े
+Kinematics	गतिकी
+Motion in a Straight Line	सरल रेखा में गति
+Position and displacement	स्थिति और विस्थापन
+Signed positions	चिह्न सहित स्थितियाँ
+Out-and-back journey	जाने और लौटने की यात्रा
+Speed and velocity	चाल और वेग
+Average quantities	औसत राशियाँ
+Two legs with opposite directions	विपरीत दिशाओं में गति के दो चरण
+Equal distances at different speeds	विभिन्न चालों से समान दूरियाँ
+Equal times at different speeds	विभिन्न चालों पर समान समय
+Uniform acceleration	एकसमान त्वरण
+Kinematic equations	गति के समीकरण
+Motion from rest	विराम से गति
+Nonzero initial velocity	अशून्य प्रारंभिक वेग
+Braking	ब्रेक लगाना
+Stopping under constant deceleration	नियत मंदन से रुकना
+Vertical free fall	ऊर्ध्वाधर मुक्त पतन
+Fall from rest	विराम से गिरना
+Vertical motion	ऊर्ध्वाधर गति
+Upward throw returning to launch level	ऊपर फेंकी गई वस्तु का प्रारंभिक स्तर पर लौटना
+Relative motion	सापेक्ष गति
+Same direction	समान दिशा
+Pursuit with constant velocities	नियत वेग से पीछा करना
+Opposite direction	विपरीत दिशा
+Meeting from opposite ends	विपरीत सिरों से आकर मिलना
+Piecewise motion	चरणबद्ध गति
+Acceleration followed by cruise	त्वरण के बाद नियत चाल
+Motion in a Plane	समतल में गति
+Motion in a plane	समतल में गति
+Vectors	सदिश
+Rectangular components	समकोणीय घटक
+Vector magnitude and direction ratios	सदिश का परिमाण और दिशा अनुपात
+Addition and subtraction	योग और घटाव
+Two non-parallel vector sums	दो असमांतर सदिशों का योग
+Scalar product	अदिश गुणनफल
+Dot product and projection	अदिश गुणनफल और प्रक्षेप
+Vector product	सदिश गुणनफल
+Cross product in the plane	समतल में सदिश गुणनफल
+Resolution	घटकों में विभाजन
+Resolution using 3–4–5 direction	3–4–5 दिशा अनुपात से घटकों में विभाजन
+Constant acceleration	नियत त्वरण
+Perpendicular initial velocity and acceleration	परस्पर लंबवत प्रारंभिक वेग और त्वरण
+Relative velocity	सापेक्ष वेग
+River crossing	नदी पार करना
+Boat aimed across current	धारा के आर-पार निर्देशित नाव
+Two-dimensional relative motion	द्विविमीय सापेक्ष गति
+Perpendicular moving objects	परस्पर लंबवत गतिमान वस्तुएँ
+Projectile motion	प्रक्षेप्य गति
+Horizontal projection	क्षैतिज प्रक्षेपण
+Horizontal launch from elevation	ऊँचाई से क्षैतिज प्रक्षेपण
+Oblique projection	तिर्यक प्रक्षेपण
+Given launch components	प्रक्षेपण के दिए गए घटक
+Comparison	तुलना
+Complementary angles with exchanged components	अदला-बदली किए गए घटकों वाले पूरक कोण
+Circular motion	वृत्तीय गति
+Angular kinematics	कोणीय गतिकी
+Frequency and period	आवृत्ति और आवर्तकाल
+Velocity and acceleration	वेग और त्वरण
+Speed and centripetal acceleration	चाल और अभिकेंद्रीय त्वरण
+Displacement over arcs	चापों पर विस्थापन
+Quarter and half turns	चौथाई और आधे चक्कर
+Laws of Motion	गति के नियम
+Newton’s laws	न्यूटन के नियम
+Net force	परिणामी बल
+Collinear forces on a cart	गाड़ी पर संरेखीय बल
+Momentum and impulse	संवेग और आवेग
+A steady force changes velocity	नियत बल वेग बदलता है
+Rebound with change of direction	दिशा बदलकर वापस उछलना
+Conservation of momentum	संवेग संरक्षण
+Recoil	प्रतिक्रमण
+Two bodies separate from rest	विराम से दो पिंडों का अलग होना
+Equilibrium	संतुलन
+Concurrent forces	समवर्ती बल
+Balancing two perpendicular forces	दो लंबवत बलों का संतुलन
+Common forces	सामान्य बल
+Normal reaction	अभिलंब प्रतिक्रिया
+Elevator accelerating upward	ऊपर की ओर त्वरित लिफ्ट
+Elevator accelerating downward	नीचे की ओर त्वरित लिफ्ट
+Inclined plane	आनत तल
+Smooth incline with given trigonometry	दिए गए त्रिकोणमितीय मानों वाला चिकना आनत तल
+Friction	घर्षण
+Static friction	स्थैतिक घर्षण
+Friction below its limiting value	सीमांत मान से कम घर्षण
+Kinetic friction	गतिज घर्षण
+Sliding on a horizontal surface	क्षैतिज सतह पर फिसलना
+Applied force	आरोपित बल
+Driven block with kinetic friction	गतिज घर्षण के साथ बल से चलता गुटका
+Rough incline	खुरदरा आनत तल
+Downhill slide on a rough incline	खुरदरे आनत तल पर नीचे फिसलना
+Connected bodies	जुड़े हुए पिंड
+Tension on smooth plane	चिकने तल पर तनाव
+Two connected carts	दो जुड़ी हुई गाड़ियाँ
+Ideal pulley	आदर्श घिरनी
+Atwood machine with unequal masses	असमान द्रव्यमानों वाली एटवुड मशीन
+Table and hanging mass	मेज और लटकता द्रव्यमान
+Smooth table-pulley system	चिकनी मेज और घिरनी का निकाय
+Circular dynamics	वृत्तीय गति की गतिकी
+Level road	समतल सड़क
+Friction supplies centripetal force	घर्षण से अभिकेंद्रीय बल
+Banking	सड़क का झुकाव
+Frictionless banked turn	घर्षणरहित झुका मोड़
+Radial force	त्रिज्यीय बल
+Mass on horizontal circular track	क्षैतिज वृत्तीय पथ पर द्रव्यमान
+Impulse and momentum	आवेग और संवेग
+Average force for a steady stream	स्थिर धारा के लिए औसत बल
+Work, Energy and Power	कार्य, ऊर्जा और शक्ति
+Work	कार्य
+Constant force	नियत बल
+Oblique constant force	तिर्यक नियत बल
+Kinetic energy	गतिज ऊर्जा
+Momentum relation	संवेग से संबंध
+Kinetic energy from mass and momentum	द्रव्यमान और संवेग से गतिज ऊर्जा
+Work-energy theorem	कार्य-ऊर्जा प्रमेय
+Net work	कुल कार्य
+Speed increase from net work	कुल कार्य से चाल में वृद्धि
+Stopping work	रोकने का कार्य
+Braking from work-energy	कार्य-ऊर्जा से ब्रेक लगाना
+Potential energy	स्थितिज ऊर्जा
+Gravitational potential	गुरुत्वीय विभव
+Energy changes with elevation	ऊँचाई के साथ ऊर्जा में परिवर्तन
+Mechanical conservation	यांत्रिक ऊर्जा का संरक्षण
+Falling with nonzero initial speed	अशून्य प्रारंभिक चाल से गिरना
+Non-conservative work	असंरक्षी बल का कार्य
+Energy lost to kinetic friction	गतिज घर्षण से ऊर्जा क्षय
+Spring energy	स्प्रिंग की ऊर्जा
+Hooke’s law	हुक का नियम
+Elastic spring extension	स्प्रिंग का प्रत्यास्थ प्रसार
+Spring to kinetic energy	स्प्रिंग ऊर्जा से गतिज ऊर्जा
+Spring launch on a smooth track	चिकने पथ पर स्प्रिंग से प्रक्षेपण
+Power	शक्ति
+Constant rate	नियत दर
+Work done per time	प्रति इकाई समय किया गया कार्य
+Instantaneous power	तात्क्षणिक शक्ति
+Force at given velocity	दिए गए वेग पर बल
+Vertical circular motion	ऊर्ध्वाधर वृत्तीय गति
+Energy and tension	ऊर्जा और तनाव
+Minimum-speed loop for a string	डोरी वाले चक्कर की न्यूनतम चाल
+Collisions	संघट्ट
+Completely inelastic	पूर्णतः अप्रत्यास्थ
+Sticking collision in one dimension	एकविमीय चिपकने वाला संघट्ट
+Elastic collision	प्रत्यास्थ संघट्ट
+Elastic one-dimensional target at rest	एकविमीय प्रत्यास्थ संघट्ट में स्थिर लक्ष्य
+Two dimensions	दो विमाएँ
+Perpendicular momenta merge	लंबवत संवेग वाले पिंडों का मिलना
+Rotational Motion	घूर्णी गति
+System of Particles and Rotational Motion	कणों का निकाय और घूर्णी गति
+Centre of mass	द्रव्यमान केंद्र
+Two-particle system	दो कणों का निकाय
+Two masses on the x-axis	x-अक्ष पर दो द्रव्यमान
+Signed centre-of-mass position	चिह्न सहित द्रव्यमान केंद्र की स्थिति
+Multiple particles	अनेक कण
+Three masses at orthogonal locations	परस्पर लंबवत स्थितियों पर तीन द्रव्यमान
+Composite rigid body	संयुक्त दृढ़ पिंड
+Two rods sharing an end	एक सिरे से जुड़ी दो छड़ें
+Motion of a system	निकाय की गति
+Velocity and momentum of two bodies	दो पिंडों का वेग और संवेग
+External force	बाहरी बल
+Centre-of-mass acceleration	द्रव्यमान केंद्र का त्वरण
+Angle and arc	कोण और चाप
+Converting angular displacement to arc length	कोणीय विस्थापन से चाप की लंबाई
+Constant angular acceleration	नियत कोणीय त्वरण
+Rotational acceleration from rest	विराम से घूर्णी त्वरण
+Nonzero initial angular speed	अशून्य प्रारंभिक कोणीय चाल
+Torque	बल आघूर्ण
+Lever arm	बल भुजा
+Perpendicular force on a lever	उत्तोलक पर लंबवत बल
+Components	घटक
+Torque due to oblique force	तिर्यक बल से बल आघूर्ण
+Vector form	सदिश रूप
+Signed torque about origin	मूल बिंदु के सापेक्ष चिह्न सहित बल आघूर्ण
+Angular momentum	कोणीय संवेग
+Point particle	बिंदु कण
+Angular momentum from tangential motion	स्पर्शरेखीय गति से कोणीय संवेग
+Conservation	संरक्षण
+Change in inertia at zero external torque	शून्य बाहरी बल आघूर्ण पर जड़त्व में परिवर्तन
+Rigid-body equilibrium	दृढ़ पिंड का संतुलन
+Balanced torque	संतुलित बल आघूर्ण
+Masses balancing a light beam	हल्की छड़ को संतुलित करते द्रव्यमान
+Supported uniform rod	आधारों पर टिकी एकसमान छड़
+Reactions on a supported beam	आधारों पर टिकी छड़ की प्रतिक्रियाएँ

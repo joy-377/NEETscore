@@ -1,0 +1,13 @@
+name = "neetsakha-daily-push"
+main = "src/index.js"
+compatibility_date = "2026-01-01"
+compatibility_flags = ["nodejs_compat"]
+[vars]
+SITE_ORIGIN = "https://neetsakha.pages.dev"
+VAPID_SUBJECT = "mailto:YOUR_REAL_CONTACT_EMAIL"
+[triggers]
+crons = ["30 12 * * *"]
+[[d1_databases]]
+binding = "DB"
+database_name = "neetsakha-push"
+database_id = "REPLACE_WITH_D1_DATABASE_ID"

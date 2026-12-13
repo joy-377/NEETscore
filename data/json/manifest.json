@@ -1,0 +1,113 @@
+{
+  "schema": "neetsakha-json-parts-v1",
+  "maxBytes": 15000000,
+  "productionCount": 52409,
+  "demoCount": 30,
+  "parts": [
+    {
+      "file": "questions-bio11-part-001.json",
+      "subject": "BIO11",
+      "count": 4706,
+      "bytes": 14998212,
+      "sha256": "791383b3fbcccdb6261180f21628913e176c588b55cadfbed62c885a287dd1fc"
+    },
+    {
+      "file": "questions-bio11-part-002.json",
+      "subject": "BIO11",
+      "count": 4167,
+      "bytes": 14998854,
+      "sha256": "f215dff58e0f5332a98f149cce9840376571bf8d3fb1024e0e5b1c09e8236a44"
+    },
+    {
+      "file": "questions-bio11-part-003.json",
+      "subject": "BIO11",
+      "count": 4249,
+      "bytes": 14999770,
+      "sha256": "0c820a370e25f87fae5f5a82b1861ae2c4290db82fb59c4108b2915fa0864c63"
+    },
+    {
+      "file": "questions-bio11-part-004.json",
+      "subject": "BIO11",
+      "count": 1664,
+      "bytes": 4867411,
+      "sha256": "915a71c4fcf3808167b3dbb98f457d84cf72b1b924d1dfc127b514022aaccd45"
+    },
+    {
+      "file": "questions-bio12-part-001.json",
+      "subject": "BIO12",
+      "count": 4356,
+      "bytes": 14998000,
+      "sha256": "d93d48ee259e4e392b2ee0caf462899d74e0b3da91594491be0fbdb7c9cb93e0"
+    },
+    {
+      "file": "questions-bio12-part-002.json",
+      "subject": "BIO12",
+      "count": 4722,
+      "bytes": 14997792,
+      "sha256": "f23ec85edb808ef3fb20e2f4d47006c73fd498cccb66e7cb1c3fe779778797ae"
+    },
+    {
+      "file": "questions-bio12-part-003.json",
+      "subject": "BIO12",
+      "count": 3136,
+      "bytes": 9451151,
+      "sha256": "95a2cb9eb250ebb0c6bcaed65cbbb50f2ea892113be68f88365eb308afe3b61a"
+    },
+    {
+      "file": "questions-chm11-part-001.json",
+      "subject": "CHM11",
+      "count": 5347,
+      "bytes": 14997342,
+      "sha256": "31afde9325caaa225e74c917bfa1dae813301c829043fb66fc6629d4dd983fde"
+    },
+    {
+      "file": "questions-chm11-part-002.json",
+      "subject": "CHM11",
+      "count": 914,
+      "bytes": 2610794,
+      "sha256": "d35eff31c58e7baa2bd38a53c29aa159c309be3f8015924618154880d51e854c"
+    },
+    {
+      "file": "questions-chm12-part-001.json",
+      "subject": "CHM12",
+      "count": 4946,
+      "bytes": 14998059,
+      "sha256": "414d6331925bdde71740d700662ed0bfe17061dfef879f4dca80c3d5d7020511"
+    },
+    {
+      "file": "questions-chm12-part-002.json",
+      "subject": "CHM12",
+      "count": 1702,
+      "bytes": 5123328,
+      "sha256": "4d0c351ef1d333ad09c8519fa16424113ccda0c6262cc4edb218e7c6ebbbc330"
+    },
+    {
+      "file": "questions-demo-part-001.json",
+      "subject": "DEMO",
+      "count": 30,
+      "bytes": 12958,
+      "sha256": "3ce0eef6ae44497782b57491167e2983e9b0b65fd796d425413214ffe467cf59"
+    },
+    {
+      "file": "questions-phy11-part-001.json",
+      "subject": "PHY11",
+      "count": 6250,
+      "bytes": 14520505,
+      "sha256": "3d6e593aa71690cfd83cb57a26199c5db633aaed00341ac2d9e63d62ebf4a521"
+    },
+    {
+      "file": "questions-phy12-part-001.json",
+      "subject": "PHY12",
+      "count": 5642,
+      "bytes": 14999846,
+      "sha256": "a733383b58593384fd90571bb967a9a54d4a617e047136e1f42486397219a345"
+    },
+    {
+      "file": "questions-phy12-part-002.json",
+      "subject": "PHY12",
+      "count": 608,
+      "bytes": 1752551,
+      "sha256": "333196d24a399b2bdbec0d15b837fbeb285356b6183bc0850e3b9dea3b7eb741"
+    }
+  ]
+}

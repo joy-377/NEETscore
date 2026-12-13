@@ -1,0 +1,62 @@
+{
+  "batch": 15,
+  "target": 2465,
+  "newRecords": 754,
+  "sourceRecords": 52409,
+  "uniqueHindiDraftRecords": 50698,
+  "remaining": 1711,
+  "newBySubject": {
+    "BIO11": 99,
+    "BIO12": 184,
+    "CHM11": 170,
+    "CHM12": 301
+  },
+  "translatedBySubject": {
+    "BIO11": 13977,
+    "BIO12": 11881,
+    "CHM11": 6167,
+    "CHM12": 6479,
+    "PHY11": 6089,
+    "PHY12": 6105
+  },
+  "remainingBySubject": {
+    "BIO11": 809,
+    "BIO12": 333,
+    "CHM11": 94,
+    "CHM12": 169,
+    "PHY11": 161,
+    "PHY12": 145
+  },
+  "duplicateIDs": 0,
+  "answerKeysChanged": 0,
+  "structurallyInvalid": 0,
+  "completeHindiSets": 996,
+  "parts": [
+    {
+      "file": "part-039.json",
+      "count": 64,
+      "bytes": 79375
+    },
+    {
+      "file": "part-040.json",
+      "count": 132,
+      "bytes": 146168
+    },
+    {
+      "file": "part-041.json",
+      "count": 170,
+      "bytes": 235538
+    },
+    {
+      "file": "part-042.json",
+      "count": 291,
+      "bytes": 531198
+    },
+    {
+      "file": "part-043.json",
+      "count": 97,
+      "bytes": 193577
+    }
+  ],
+  "review": "Draft translations, no independent linguistic or academic review. Figure labels unchanged. 1711 original production questions still lack Hindi translations. No runtime or English bank changes."
+}

@@ -1,0 +1,7 @@
+CREATE TABLE IF NOT EXISTS subscriptions (
+ endpoint TEXT PRIMARY KEY,
+ subscription TEXT NOT NULL,
+ language TEXT NOT NULL DEFAULT 'en',
+ last_day TEXT NOT NULL DEFAULT '',
+ created_at TEXT NOT NULL DEFAULT CURRENT_TIMESTAMP
+);

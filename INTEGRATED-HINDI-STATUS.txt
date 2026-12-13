@@ -1,0 +1,15 @@
+NEETSAKHA - INTEGRATED HINDI REVIEW BUILD
+
+Original selected MCQs: 52,409; original historical demo records: 30.
+Hindi draft translation records: 50,698; missing: 1,711; coverage 96.74%.
+Batch 15 updated: 754 records (replaces the earlier 657-record Batch 15).
+Complete translated micro-topic HTML sets: 996.
+Only those complete, labeled sets get Hindi static pages and reciprocal hreflang. Other questions may have individual Hindi overlays; untranslated records remain English. Diagram labels remain original.
+Independent academic, linguistic and live browser review remain pending. No live deployment.
+
+Cloudflare Pages build command: python tools/build-cloudflare.py
+Build output directory: dist
+Root directory: repository root. Remove old tracked data/questions.json. Do not merge JSON parts. Every shipped file must be <=15,000,000 bytes.
+SEO is intentionally still in review mode (noindex, candidate sitemap) per original base; do not publish until editorial approval. Verify actual host and Firebase configuration.
+
+Structural QA: PASS. 315,165 local references checked, zero missing; 217 original pack scripts identical; 5,203 real sitemap URLs. Cloudflare output preflight passed. Previous embedded browser QA is historical; no current live browser test.
