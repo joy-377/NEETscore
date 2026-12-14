@@ -1,0 +1,81 @@
+Embedded Chromium QA; network navigation prohibited in test environment. Local file paths validated separately.
+PASS eight Home toolkit tiles
+PASS eight distinct light toolkit colors
+PASS six home subjects
+PASS Home Hindi switch
+PASS Home English switch
+PASS mobile Home no horizontal overflow
+PASS BIO11 group count
+PASS BIO11 one open question and four options
+PASS BIO11 instant Hindi toggle
+PASS BIO11 actual Hindi stem
+PASS BIO11 answer and correct option
+PASS BIO11 palette and flag
+PASS BIO11 next question
+PASS BIO11 return to English
+PASS BIO11 Back targets parent micro-topic list
+PASS BIO11 dark mode
+PASS BIO11 mobile no overflow
+PASS PHY11 group count
+PASS PHY11 one open question and four options
+PASS PHY11 instant Hindi toggle
+PASS PHY11 actual Hindi stem
+PASS PHY11 answer and correct option
+PASS PHY11 palette and flag
+PASS PHY11 next question
+PASS PHY11 return to English
+PASS PHY11 Back targets parent micro-topic list
+PASS PHY11 dark mode
+PASS PHY11 mobile no overflow
+PASS CHM11 group count
+PASS CHM11 one open question and four options
+PASS CHM11 instant Hindi toggle
+PASS CHM11 actual Hindi stem
+PASS CHM11 answer and correct option
+PASS CHM11 palette and flag
+PASS CHM11 next question
+PASS CHM11 return to English
+PASS CHM11 Back targets parent micro-topic list
+PASS CHM11 dark mode
+PASS CHM11 mobile no overflow
+PASS BIO12 group count
+PASS BIO12 one open question and four options
+PASS BIO12 instant Hindi toggle
+PASS BIO12 actual Hindi stem
+PASS BIO12 answer and correct option
+PASS BIO12 palette and flag
+PASS BIO12 next question
+PASS BIO12 return to English
+PASS BIO12 Back targets parent micro-topic list
+PASS BIO12 dark mode
+PASS BIO12 mobile no overflow
+PASS PHY12 group count
+PASS PHY12 one open question and four options
+PASS PHY12 instant Hindi toggle
+PASS PHY12 actual Hindi stem
+PASS PHY12 answer and correct option
+PASS PHY12 palette and flag
+PASS PHY12 next question
+PASS PHY12 return to English
+PASS PHY12 Back targets parent micro-topic list
+PASS PHY12 dark mode
+PASS PHY12 mobile no overflow
+PASS CHM12 group count
+PASS CHM12 one open question and four options
+PASS CHM12 instant Hindi toggle
+PASS CHM12 actual Hindi stem
+PASS CHM12 answer and correct option
+PASS CHM12 palette and flag
+PASS CHM12 next question
+PASS CHM12 return to English
+PASS CHM12 Back targets parent micro-topic list
+PASS CHM12 dark mode
+PASS CHM12 mobile no overflow
+PASS missing Hindi explicitly marked English fallback
+PASS fallback has all four options
+PASS Daily real pool and five dates
+PASS Daily answer feedback
+PASS Custom six subjects from real bank sample
+PASS Custom chapter expansion
+PASS Custom selected leaf counts
+PASS no JS errors in embedded browser checks

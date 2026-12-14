@@ -5,4 +5,4 @@ Disallow: /production/
 Disallow: /tools/
 Disallow: /config/
 Disallow: /qa-screenshots/
-# Sitemap submission disabled until actual domain and public-page approval are configured.
+# Complete candidate sitemap is present; do not submit before publication approval.

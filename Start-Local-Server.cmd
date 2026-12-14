@@ -1,15 +1,6 @@
 @echo off
 cd /d "%~dp0"
-where py >nul 2>nul
-if %errorlevel%==0 (
-  py -3 "%~dp0tools\serve-local.py"
-  goto end
-)
-where python >nul 2>nul
-if %errorlevel%==0 (
-  python "%~dp0tools\serve-local.py"
-  goto end
-)
-echo Python 3 was not found. Open index.html directly or install Python 3 if you need a local server.
+start "NeetSakha" http://localhost:8000/index.html
+py -3 -m http.server 8000
+if errorlevel 1 python -m http.server 8000
 pause
-:end
