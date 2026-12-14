@@ -1,49 +1,21 @@
-NEETScore V1.0 — COMPLETE 50,000-MCQ REVIEW EDITION
+NEET SAKHA | Version 2 | 14 December 2026
 ===================================================
-This is the complete website for functional testing BEFORE academic approval.
-50,000 production draft questions + 30 retained demos = 50,030 loaded records.
-All fifteen production batches are included. No academic question was rewritten in integration.
+DEPLOYMENT (existing GitHub repository / Cloudflare Pages)
+1. Extract the ZIP. Its root contains index.html, app.js, assets/, css/, data/, practice/, subjects/, hi/ and other site files.
+2. Back up existing repository and export your study progress (Settings) before replacing it. Keep the Git repository name NEETscore and its .git directory unchanged.
+3. Replace the OLD website files with the extracted files; remove stale old data/packs, data/catalogs, data/extensions, data/json, data/i18n, old practice/ and old hi/ before copying. Do not merely merge old and new builds.
+4. Commit and push to the existing deployment branch. In Cloudflare Pages use framework preset None, no build command, and the folder containing index.html as the output/root directory (normally the repository root, or '.' for the output directory). Do not upload this ZIP as one website asset.
+5. Open the deployed URL in a new private window, then reload your usual browser. Old service-worker cache is versioned and invalidated on the new installation. Export progress before manually clearing site data; progress is browser-local.
+For local testing: extract the entire folder, use Start-Local-Server.cmd (Python required) and open http://localhost:8000/index.html. Static practice pages also work directly from extracted files; full-bank tools use HTTP JSON fetch.
 
-প্রথমে কী করবে
---------------
-১. পুরোনো Website-এ progress থাকলে Settings > Export progress দিয়ে JSON backup রাখো।
-২. নতুন ZIP-এ Right-click > Extract All করো। ZIP-এর ভিতর থেকে index.html খুলো না।
-৩. Extract করা NEETScore ফোল্ডারের index.html অথবা Open-NEETScore.cmd চালাও। Chrome/Edge ব্যবহার করো।
-৪. Home-এ 50,030 loaded MCQs / 50,000 production drafts দেখবে। প্রথম load-এ ২০৫টি data part পড়া হয়।
-৫. পুরোনো folder-এর সঙ্গে বদলানোর আগে সেটি backup হিসাবে rename করে রাখো। নতুন folder-টি আগের একই path-এ রাখতে পারো।
-৬. যদি local file loading browser-এ blocked হয় এবং Python 3 থাকে, Start-Local-Server.cmd চালাও। Browser-এ http://127.0.0.1:8765/ খুলবে। Server window বন্ধ করলে server বন্ধ হবে।
-৭. Browser storage origin বদলালে পুরোনো progress স্বয়ংক্রিয়ভাবে নাও আসতে পারে; Settings > Import backup ব্যবহার করো।
+DATA
+52,409 unique production MCQs, 5,212 visual questions, 1,985 micro-topic practice sets (15–44 questions per set). No production IDs removed; old 30 demonstration-only records are not counted or included. 52,009 existing Hindi records are integrated; 400 missing translations are explicitly marked and retain their full original English content. No new translations are invented. All answer indices and option order preserved. Core English/Hindi records in data/v2/*.json; English, Hindi, index and manifests split into bounded files. QUESTION-BANK-AUDIT.json contains exact missing IDs and counts. BROWSER-QA.txt documents embedded browser tests. Technical taxonomy labels without verified Hindi equivalents may remain English. Scientific notation and source references retained.
 
-FUTURE QUESTIONS — COPY / PASTE ONLY
------------------------------------
-1. Send the current full bank register or current installed website to the question-pack creator. State which of the 32 update slots are already occupied (Content Manager).
-2. A new additive update ZIP will contain ONLY new data/packs/X... files, one previously unused data/extensions/slot-NNN.js and any new assets/questions images. It will have the same relative paths as this website.
-3. Close the website tabs. Extract the update ZIP. Copy its CONTENTS into this existing NEETScore folder, not an extra nested NEETScore folder. Merge folders; replace only the specified EMPTY slot file. Do NOT replace any occupied slot or old question pack.
-4. Reopen/refresh the app. Sidebar > Content Manager lists the new pack and increased totals. It also lists rejected/missing update packs.
-5. Backup before applying. Never edit app.js, CSS, questions.js or base catalogs for an addition. Do not rename existing question IDs. If a pack is missing/corrupt, the base remains usable. Restore the complete pack or revert its slot to the original empty file.
-6. The 32 slots are preinstalled. One update pack may hold thousands of questions and multiple 250-question files. Each slot takes one class-specific subject pack. When all slots are occupied, ask for a slot expansion, not a replacement of existing packs.
-See UPDATE-PACKS.md for details, rollback and the optional pack creator utility.
+NAVIGATION
+Home -> subject -> chapter -> topic -> subtopic -> micro-topic -> practice. Back takes one level. One bilingual HTML page per micro-topic, with direct links and pre-rendered questions in both available languages. The language toggle preserves the question, option order, answer and progress. The practice page does not fetch the entire bank. Daily uses a small pool; Custom/Test/Insight/library tools use versioned JSON shards on demand. Static practice records attempts, saves and reports in the same local storage as the main application. Older Hindi review URLs are redirected to the same bilingual page.
 
-WHAT IS INCLUDED
-----------------
-index.html: existing MedSpore-derived application shell. app.js: existing learning engine with loader compatibility and full practice mock.
-styles.css, css/, medspore-icons.js, assets/ui-art/: approved previous design and imagery.
-data/catalogs/: seven base manifests (six subject catalogs and demos).
-data/packs/: 15 production packs plus original demos. Each part-NNN.js contains up to 250 original question records, including their original source/taxonomy/review metadata. pack-info.json contains counts, metadata, taxonomy and checksums.
-data/extensions/: 32 reserved update slots. data/bank-loader.js validates, loads and commits pack records independently.
-assets/questions/: all 2,618 distinct referenced SVG assets (2,803 production visual MCQs; 3 additional built-in demo illustrations). Future authorized PNG/JPEG/WebP and SVG assets are supported.
-production/: per-batch validation reports, available source registers, master production register, master bank audit and structural integration manifest.
-config/: AdSense reference, deployment configuration and placeholder authentication configuration.
-about.html, privacy-policy.html, terms.html, editorial-policy.html, contact.html, study.html, subjects/: static supporting pages, not 50,000 static question pages. All default to noindex for private review.
-ads.txt, robots.txt, sitemap.xml, manifest.webmanifest, sw.js, _headers: deployment foundation. See DEPLOYMENT.md. sitemap.xml has no live URLs yet because the NEETScore domain is not specified.
-tools/: optional Python scripts for verification, exporting source JSON, generating additive update ZIPs, SEO setup and local server. No Python or Node installation is required to open index.html in a browser that permits local scripts.
-qa-screenshots/, browser-test-log.txt, INTEGRATION-QA.md: evidence from integration testing.
+LIMITS
+Original MCQs and translation drafts have been structurally checked, not independently academically/linguistically approved. Public indexing/ads remain in previous review configuration. The existing PYQ and articles placeholders, optional Firebase authentication and push-service configuration are retained; no external backend has been configured or deployed. Browser test environment prohibits real network navigation; embedded Chromium tests and full-bank simulated fetch tests were run instead. Production deployment is not performed by this package.
 
-IMPORTANT LIMITATIONS
----------------------
-All 50,000 production records remain review drafts. Academic factual review, difficulty rebalancing, semantic duplication, latest-year syllabus verification and NCERT Biology image rights remain pending. Test scores in this build are for functionality testing only. Real PYQs are not included.
-Guest mode is functional. Google Sign-in is visibly disabled until a separate NEETScore auth project is configured. No MedSpore account database, Firebase identity configuration, site-verification token or private credentials were copied.
-The exact MedSpore publisher ID / ads.txt entry is retained as requested. No live ad script executes by default. Site approval and consent setup are required before enabling advertising. No final domain or publisher contact was supplied; configure them before public launch.
-The browser sandbox prevented direct file:// and localhost navigation. Actual bundled code and images passed embedded Chromium functional tests using simulated resource reads/storage. Native Windows local opening, browser restart persistence, real-device performance, hosting/PWA behavior and live Google services still require owner testing. Initial loading of the full bank can be slower on older/low-memory devices.
-
-Revision candidate: read REVIEW-START.md before using or deploying. Old documentation describes baseline.
+FUTURE UPDATES
+Keep Question IDs stable. Update matching English and Hindi JSON shards and regenerate corresponding static practice pages, subject totals, registry and manifest together. Do not edit counts separately or add duplicate IDs. Keep each file below 25,000,000 bytes. Use the audit JSON to locate original questions and verify coverage. Preserve unchanged routes where possible.

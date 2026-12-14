@@ -2,25 +2,22 @@
   Cache-Control: no-cache
 /sw.js
   Cache-Control: no-cache
-/data/catalogs/*
+/*.js
+  Cache-Control: no-cache
+/css/*
+  Cache-Control: no-cache
+/data/v2/*
+  Cache-Control: public, max-age=3600
+  X-Robots-Tag: noindex
+/data/daily/*
   Cache-Control: no-cache
   X-Robots-Tag: noindex
-/data/extensions/*
-  Cache-Control: no-cache
-  X-Robots-Tag: noindex
-/data/packs/*
+/assets/questions/*
   Cache-Control: public, max-age=31536000, immutable
-  X-Robots-Tag: noindex
-/production/*
-  X-Robots-Tag: noindex
-/tools/*
-  X-Robots-Tag: noindex
+/practice/*
+  Cache-Control: no-cache
 /config/*
   Cache-Control: no-cache
   X-Robots-Tag: noindex
-/ads.txt
-  Cache-Control: no-cache
-/robots.txt
-  Cache-Control: no-cache
-/sitemap.xml
-  Cache-Control: no-cache
+/QUESTION-BANK-AUDIT.json
+  X-Robots-Tag: noindex

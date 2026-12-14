@@ -1,0 +1,21 @@
+{
+  "status": "PASS",
+  "unique_original_questions": 52409,
+  "original_question_content_and_answer_key_preserved": true,
+  "hindi_records": 52009,
+  "english_fallback": 400,
+  "practice_pages": 1985,
+  "min_per_group": 15,
+  "max_per_group": 44,
+  "static_question_count": 52409,
+  "static_hindi_count": 52009,
+  "broken_local_html_links": 0,
+  "json_files": 222,
+  "max_json_bytes": 2121296,
+  "max_json_file": "data/v2/bio11-019-hi.json",
+  "max_asset_bytes": 3170085,
+  "files": 10157,
+  "visual_questions": 5212,
+  "loader_test": "52,409 records loaded in simulated DOM/fetch with actual JSON files",
+  "browser_QA": "Embedded Chromium, six subjects plus Daily and Custom sample; live navigation not available"
+}

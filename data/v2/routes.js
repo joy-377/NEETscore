@@ -1,0 +1,1 @@
+window.SAKHA_ROUTES={"BIO11":"practice/bio11-d0a80f/index.html","BIO12":"practice/bio12-757069/index.html","CHM11":"practice/chm11-1ff651/index.html","CHM12":"practice/chm12-039b4c/index.html","PHY11":"practice/phy11-c2a546/index.html","PHY12":"practice/phy12-739432/index.html"};
